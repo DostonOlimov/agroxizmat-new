@@ -1,7 +1,8 @@
 <?php
 
 return [
-    'name' => 'Agrosanoat majmuida xizmatlar ko‘rsatish markazi',
+    'name' => 'Qishloq xo‘jaligi mahsulotlari sifatini baholash markazi',
+    'status' => '“O‘zagroinspeksiya” qoshidagi davlat muassasasi',
     'news' => 'Yangiliklar',
     'latest_news' => 'So‘nggi yangiliklar',
     'all_news' => 'Barcha yangiliklar',

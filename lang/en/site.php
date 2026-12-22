@@ -1,7 +1,8 @@
 <?php
 
 return [
-    'name' => 'Service Center in the Agro-Industrial Complex',
+    'name' => 'Center for Evaluation of Agricultural Product Quality',
+    'status' => 'State Institution under “Uzagroinspection”',
     'news' => 'News',
     'latest_news' => 'Latest news',
     'all_news' => 'All news',

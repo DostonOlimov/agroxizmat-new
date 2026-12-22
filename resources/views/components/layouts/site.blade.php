@@ -39,7 +39,10 @@
             <div class="flex flex-wrap items-center justify-between gap-4">
             <a href="{{ route('home') }}" class="flex items-center gap-4">
                 <img src="{{ asset('logo_new.png') }}" alt="" width="64" height="64" class="rounded-full">
-                <span class="max-w-md text-lg font-semibold leading-snug">{{ __('site.name') }}</span>
+                <span class="max-w-md leading-snug">
+                    <span class="block text-lg font-semibold">{{ __('site.name') }}</span>
+                    <span class="block text-sm opacity-80">{{ __('site.status') }}</span>
+                </span>
             </a>
             <a href="{{ route('appeal') }}" class="rounded bg-green-800 px-4 py-2 font-medium text-white hover:bg-green-900">{{ __('site.send_appeal') }}</a>
             </div>
