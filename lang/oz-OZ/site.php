@@ -72,6 +72,15 @@ return [
     ],
     'work_hours' => 'Dushanba–juma 09:00–18:00, tushlik 13:00–14:00',
     'landmark' => 'Mo‘ljal: Toshkent sirki, “Xadra” bekati',
+    'errors' => [
+        403 => 'Bu sahifaga ruxsat yo‘q',
+        404 => 'Sahifa topilmadi',
+        419 => 'Sahifa eskirdi. Orqaga qaytib, qayta yuboring',
+        429 => 'So‘rovlar juda ko‘p. Birozdan keyin urinib ko‘ring',
+        500 => 'Saytda xatolik yuz berdi. Birozdan keyin urinib ko‘ring',
+        503 => 'Saytda texnik ishlar ketmoqda. Tez orada qaytamiz',
+    ],
+    'description' => 'Paxta, don va urug‘larni sinovdan o‘tkazish hamda sertifikatlashtirish: xizmatlar, narxlar, me’yoriy hujjatlar va hududiy filiallar.',
     'form' => [
         'name' => 'F.I.Sh.',
         'phone' => 'Telefon',

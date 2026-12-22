@@ -72,6 +72,15 @@ return [
     ],
     'work_hours' => 'Monday–Friday 09:00–18:00, lunch 13:00–14:00',
     'landmark' => 'Landmark: Tashkent Circus, “Khadra” stop',
+    'errors' => [
+        403 => 'You do not have access to this page',
+        404 => 'Page not found',
+        419 => 'This page has expired. Go back and submit again',
+        429 => 'Too many requests. Try again shortly',
+        500 => 'Something went wrong on the site. Try again shortly',
+        503 => 'The site is under maintenance. We will be back soon',
+    ],
+    'description' => 'Testing and certification of cotton, grain and seeds: services, prices, regulations and regional branches.',
     'form' => [
         'name' => 'Full name',
         'phone' => 'Phone',

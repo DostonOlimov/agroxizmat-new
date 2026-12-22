@@ -23,6 +23,8 @@
 /public/storage
 /storage/*.key
 /storage/pail
+/storage/app/backups
+/storage/app/backup-temp
 /vendor
 _ide_helper.php
 Homestead.json

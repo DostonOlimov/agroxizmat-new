@@ -1,4 +1,4 @@
-<x-layouts.site :title="$section->title">
+<x-layouts.site :title="$section->title" :description="$section->description">
     <div class="max-w-4xl">
         <p><a class="text-green-800 hover:underline" href="{{ route('documents') }}">{{ __('site.documents') }}</a></p>
         <h1 class="mt-1 text-2xl font-semibold">{{ $section->title }}</h1>

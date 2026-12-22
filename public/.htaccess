@@ -5,6 +5,12 @@
 
     RewriteEngine On
 
+    # Yuklangan fayllar orasida skript bo'lsa ham ishlamasin (eski sayt shu yo'l bilan buzilgan).
+    RewriteRule ^storage/.*\.(?:php\d?|phtml|phar|phps|cgi|pl|py|sh|htaccess)(?:/|$) - [F,NC,L]
+
+    # Yashirin fayllar (.env, .git), Let's Encrypt papkasidan tashqari.
+    RewriteRule (?:^|/)\.(?!well-known/) - [F,L]
+
     # Handle Authorization Header
     RewriteCond %{HTTP:Authorization} .
     RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]

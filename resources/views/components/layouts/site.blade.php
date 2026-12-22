@@ -1,4 +1,4 @@
-@props(['title' => null])
+@props(['title' => null, 'description' => null, 'image' => null, 'type' => 'website'])
 @php
     use App\Enums\MenuLocation;
     use App\Models\MenuItem;
@@ -7,18 +7,30 @@
     $current = app()->getLocale();
     $path = Str::after(request()->path(), $current);
     $social = MenuItem::tree(MenuLocation::Social);
+    $fullTitle = $title ? $title.' — '.__('site.name') : __('site.name');
+    $description = Str::limit(Str::squish(html_entity_decode(strip_tags(str_replace('<', ' <', (string) $description)))), 160) ?: __('site.description');
+    $page = (int) request()->query('page');
+    $canonical = url()->current().($page > 1 ? "?page={$page}" : '');
 @endphp
 <!DOCTYPE html>
 <html lang="{{ $locales[$current]['hreflang'] ?? 'uz' }}">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>{{ $title ? $title.' — '.__('site.name') : __('site.name') }}</title>
+    <title>{{ $fullTitle }}</title>
+    <meta name="description" content="{{ $description }}">
+    <link rel="canonical" href="{{ $canonical }}">
+    <meta property="og:type" content="{{ $type }}">
+    <meta property="og:title" content="{{ $title ?? __('site.name') }}">
+    <meta property="og:description" content="{{ $description }}">
+    <meta property="og:url" content="{{ $canonical }}">
+    <meta property="og:site_name" content="{{ __('site.name') }}">
+    <meta property="og:image" content="{{ url($image ?: 'logo_new.png') }}">
     @foreach ($locales as $code => $locale)
         <link rel="alternate" hreflang="{{ $locale['hreflang'] }}" href="{{ url($code.$path) }}">
     @endforeach
     {{-- Sahifa chizilishidan oldin ishlashi kerak, aks holda matn hajmi ko'z oldida o'zgaradi. --}}
-    <script>
+    <script nonce="{{ Vite::cspNonce() }}">
         try {
             document.documentElement.dataset.text = localStorage.getItem('text') || '0';
             document.documentElement.classList.toggle('contrast', localStorage.getItem('contrast') === '1');

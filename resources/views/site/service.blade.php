@@ -1,4 +1,4 @@
-<x-layouts.site :title="$service->title">
+<x-layouts.site :title="$service->title" :description="$service->summary">
     <div class="max-w-4xl">
         <p><a class="text-green-800 hover:underline" href="{{ route('services') }}">{{ __('site.services') }}</a></p>
         <h1 class="mt-1 text-2xl font-semibold">{{ $service->title }}</h1>

@@ -12,7 +12,9 @@ use App\Http\Controllers\PollController;
 use App\Http\Controllers\SearchController;
 use App\Http\Controllers\ServiceController;
 use App\Http\Controllers\SitemapController;
+use App\Http\Controllers\SitemapXmlController;
 use App\Http\Controllers\StructureController;
+use App\Http\Middleware\ContentSecurityPolicy;
 use App\Http\Middleware\SetLocale;
 use App\Rules\UniqueContentSlug;
 use Illuminate\Support\Facades\Route;
@@ -23,9 +25,14 @@ Route::get('/', fn () => redirect('/'.config('locales.default')));
 Route::get('/uploads/{path}', fn (string $path) => redirect('/storage/uploads/'.implode('/', array_map(rawurlencode(...), explode('/', $path))), 301))
     ->where('path', '.+');
 
+Route::get('/sitemap.xml', SitemapXmlController::class);
+Route::get('/robots.txt', fn () => response(app()->isProduction()
+    ? "User-agent: *\nDisallow: /admin\nDisallow: /*/search\n\nSitemap: ".url('sitemap.xml')."\n"
+    : "User-agent: *\nDisallow: /\n")->header('Content-Type', 'text/plain'));
+
 Route::prefix('{locale}')
     ->whereIn('locale', array_keys(config('locales.supported')))
-    ->middleware(SetLocale::class)
+    ->middleware([SetLocale::class, ContentSecurityPolicy::class])
     ->group(function () {
         Route::get('/', HomeController::class)->name('home');
         Route::get('/news', NewsController::class)->name('news');
