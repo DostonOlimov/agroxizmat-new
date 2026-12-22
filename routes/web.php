@@ -8,6 +8,8 @@ use App\Http\Controllers\GalleryController;
 use App\Http\Controllers\HomeController;
 use App\Http\Controllers\MessageController;
 use App\Http\Controllers\NewsController;
+use App\Http\Controllers\PollController;
+use App\Http\Controllers\SearchController;
 use App\Http\Controllers\ServiceController;
 use App\Http\Controllers\SitemapController;
 use App\Http\Controllers\StructureController;
@@ -28,6 +30,10 @@ Route::prefix('{locale}')
         Route::get('/', HomeController::class)->name('home');
         Route::get('/news', NewsController::class)->name('news');
         Route::get('/category/{category:slug}', CategoryController::class)->name('category');
+
+        Route::get('/search', SearchController::class)->name('search')->middleware('throttle:60,1');
+        Route::post('/poll', PollController::class)->name('poll')->middleware('throttle:10,60');
+        Route::get('/kontakty', fn () => redirect()->route('contact', status: 301));
 
         // Slug'lar eski saytdagi bilan bir xil, shu jumladan "hududif" yozuvi ham.
         Route::get('/rukovodstvo', [StructureController::class, 'leadership'])->name('leadership');

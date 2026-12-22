@@ -17,7 +17,7 @@ use Illuminate\Database\Eloquent\Model;
  */
 class UniqueContentSlug implements ValidationRule
 {
-    public const RESERVED = ['news', 'category', 'contact', 'appeal', 'rukovodstvo', 'hududif-filliallar', 'documents', 'nd', 'opendata', 'davxarid', 'pryamoy', 'konstituciya', 'sapiente_delectus', 'uslugi reestr', 'aboutegov', 'about2', 'centeroffice', 'map', 'service', 'album', 'video', 'site', 'admin', 'storage', 'up'];
+    public const RESERVED = ['news', 'category', 'contact', 'appeal', 'rukovodstvo', 'hududif-filliallar', 'documents', 'nd', 'opendata', 'davxarid', 'pryamoy', 'konstituciya', 'sapiente_delectus', 'uslugi reestr', 'aboutegov', 'about2', 'centeroffice', 'map', 'search', 'poll', 'kontakty', 'service', 'album', 'video', 'site', 'admin', 'storage', 'up'];
 
     public const PATTERN = '[\pL\pN_ \-]+';
 

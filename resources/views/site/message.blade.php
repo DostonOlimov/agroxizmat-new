@@ -41,7 +41,8 @@
         </div>
         <aside class="space-y-4 text-stone-700">
             <h2 class="text-lg font-semibold text-stone-900">{{ __('site.contact') }}</h2>
-            <p>{{ __('site.address') }}</p>
+            <p>{{ __('site.address') }}<br>{{ __('site.landmark') }}</p>
+            <p>{{ __('site.work_hours') }}</p>
             <p><a class="text-green-800 hover:underline" href="tel:{{ preg_replace('/[^+\d]/', '', config('site.phone')) }}">{{ config('site.phone') }}</a></p>
             <p><a class="text-green-800 hover:underline" href="mailto:{{ config('site.email') }}">{{ config('site.email') }}</a></p>
             @unless ($isAppeal)

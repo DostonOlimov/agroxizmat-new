@@ -14,6 +14,7 @@ use App\Models\MenuItem;
 use App\Models\Page;
 use App\Models\Post;
 use App\Models\ServicePrice;
+use App\Models\Slide;
 use App\Models\User;
 use App\Models\Video;
 use Database\Seeders\DatabaseSeeder;
@@ -57,6 +58,7 @@ class AdminPanelTest extends TestCase
         Document::factory()->create();
         ServicePrice::factory()->create();
         Album::factory()->create();
+        Slide::factory()->create();
         Video::factory()->create();
         Employee::factory()->for(Branch::factory())->create();
         $this->get("/admin$path")->assertOk();
@@ -71,6 +73,7 @@ class AdminPanelTest extends TestCase
             '/documents', '/documents/create', '/documents/1/edit', '/document-sections', '/document-sections/create', '/document-sections/1/edit',
             '/services', '/services/create', '/services/1/edit', '/service-prices', '/service-prices/create', '/service-prices/1/edit',
             '/albums', '/albums/create', '/albums/1/edit', '/videos', '/videos/create', '/videos/1/edit',
+            '/slides', '/slides/create', '/slides/1/edit',
         ]);
     }
 

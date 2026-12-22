@@ -3,6 +3,7 @@
 namespace App\Models;
 
 use App\Enums\MenuLocation;
+use App\Models\Concerns\HasLocalizedUrl;
 use App\Models\Concerns\LogsChanges;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Collection;
@@ -15,7 +16,7 @@ use Spatie\Translatable\HasTranslations;
 #[Fillable(['location', 'parent_id', 'label', 'url', 'is_visible', 'sort'])]
 class MenuItem extends Model
 {
-    use HasFactory, HasTranslations, LogsChanges;
+    use HasFactory, HasLocalizedUrl, HasTranslations, LogsChanges;
 
     /** Ichki yo'l, langar, http(s), tel yoki mailto; javascript: va //host rad etiladi. */
     public const URL_PATTERN = '~^(#.*|/(?!/).*|https?://.+|tel:.+|mailto:.+)$~i';
@@ -50,13 +51,5 @@ class MenuItem extends Model
             ->with('children')
             ->orderBy('sort')
             ->get();
-    }
-
-    /** Ichki yo'llarga joriy til prefiksini qo'shadi: /news -> /uz-UZ/news. */
-    public function href(): string
-    {
-        return str_starts_with($this->url, '/')
-            ? url(app()->getLocale().rtrim($this->url, '/'))
-            : $this->url;
     }
 }

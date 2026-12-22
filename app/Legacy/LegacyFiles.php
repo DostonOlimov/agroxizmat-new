@@ -36,7 +36,10 @@ class LegacyFiles
         'mov' => ['video/quicktime'],
     ];
 
-    private readonly string|false $root;
+    /** @var list<string> */
+    private readonly array $roots;
+
+    private readonly bool $available;
 
     private readonly Filesystem $disk;
 
@@ -47,14 +50,16 @@ class LegacyFiles
         string $root,
         private readonly ImportReport $report,
         private readonly bool $dryRun = false,
+        ?string $extraRoot = null,
     ) {
-        $this->root = realpath($root);
+        $this->available = realpath($root) !== false;
+        $this->roots = array_values(array_filter([realpath($root), $extraRoot ? realpath($extraRoot) : false]));
         $this->disk = Storage::disk('public');
     }
 
     public function available(): bool
     {
-        return $this->root !== false;
+        return $this->available;
     }
 
     /**
@@ -79,13 +84,19 @@ class LegacyFiles
 
     private function source(string $path): ?string
     {
-        if ($this->root === false || ! str_starts_with($path, '/uploads/')) {
+        if (! str_starts_with($path, '/uploads/')) {
             return null;
         }
 
-        $real = realpath($this->root.'/'.substr($path, strlen('/uploads/')));
+        foreach ($this->roots as $root) {
+            $real = realpath($root.'/'.substr($path, strlen('/uploads/')));
 
-        return $real !== false && is_file($real) && str_starts_with($real, $this->root.DIRECTORY_SEPARATOR) ? $real : null;
+            if ($real !== false && is_file($real) && str_starts_with($real, $root.DIRECTORY_SEPARATOR)) {
+                return $real;
+            }
+        }
+
+        return null;
     }
 
     private function copy(string $path): ?string

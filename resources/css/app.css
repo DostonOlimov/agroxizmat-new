@@ -18,3 +18,34 @@
         & :is(td, th) { border: 1px solid var(--color-stone-300); padding: 0.5rem 0.75rem; }
     }
 }
+
+[hidden] { display: none !important; }
+
+/* Barcha o'lchamlar rem'da, shuning uchun ildiz shrifti butun sahifani kattalashtiradi. */
+html[data-text='1'] { font-size: 115%; }
+html[data-text='2'] { font-size: 130%; }
+html[data-text='3'] { font-size: 150%; }
+
+/* Yuqori kontrast: ranglar qora, oq va sariqqa almashadi. */
+html.contrast {
+    color-scheme: dark;
+    --color-white: #000;
+    --color-stone-50: #000;
+    --color-stone-200: #fff;
+    --color-stone-300: #fff;
+    --color-stone-500: #fff;
+    --color-stone-600: #fff;
+    --color-stone-700: #fff;
+    --color-stone-900: #fff;
+    --color-green-50: #000;
+    --color-green-100: #fff;
+    --color-green-500: #fff;
+    --color-green-700: #ff0;
+    --color-green-800: #ff0;
+    --color-green-900: #ff0;
+    --color-green-950: #000;
+    --color-red-50: #000;
+    --color-red-700: #ff9c9c;
+
+    & img { filter: grayscale(1); }
+}

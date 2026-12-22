@@ -17,6 +17,13 @@
     @foreach ($locales as $code => $locale)
         <link rel="alternate" hreflang="{{ $locale['hreflang'] }}" href="{{ url($code.$path) }}">
     @endforeach
+    {{-- Sahifa chizilishidan oldin ishlashi kerak, aks holda matn hajmi ko'z oldida o'zgaradi. --}}
+    <script>
+        try {
+            document.documentElement.dataset.text = localStorage.getItem('text') || '0';
+            document.documentElement.classList.toggle('contrast', localStorage.getItem('contrast') === '1');
+        } catch (e) {}
+    </script>
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
 <body class="flex min-h-screen flex-col bg-stone-50 text-stone-900">
@@ -27,11 +34,18 @@
                     <a class="hover:underline" href="{{ $item->href() }}">{{ $item->label }}</a>
                 @endforeach
             </nav>
+            <div class="flex flex-wrap items-center gap-x-6 gap-y-2">
+            <div role="group" aria-label="{{ __('site.accessibility') }}" class="flex gap-1" data-accessibility hidden>
+                <button type="button" class="px-2 hover:underline" data-text-step="-1" aria-label="{{ __('site.text_smaller') }}" title="{{ __('site.text_smaller') }}">A−</button>
+                <button type="button" class="px-2 hover:underline" data-text-step="1" aria-label="{{ __('site.text_larger') }}" title="{{ __('site.text_larger') }}">A+</button>
+                <button type="button" class="px-2 hover:underline" data-contrast aria-pressed="false" aria-label="{{ __('site.contrast') }}" title="{{ __('site.contrast') }}">◐</button>
+            </div>
             <nav class="flex flex-wrap gap-4">
                 @foreach ($locales as $code => $locale)
                     <a href="{{ url($code.$path) }}" hreflang="{{ $locale['hreflang'] }}" @class(['hover:underline', 'font-semibold underline' => $code === $current]) @if ($code === $current) aria-current="true" @endif>{{ $locale['name'] }}</a>
                 @endforeach
             </nav>
+            </div>
         </div>
     </div>
     <header class="border-b border-stone-200 bg-white">
@@ -44,6 +58,10 @@
                     <span class="block text-sm opacity-80">{{ __('site.status') }}</span>
                 </span>
             </a>
+            <form action="{{ route('search') }}" role="search" class="flex">
+                <input type="search" name="q" required minlength="3" maxlength="100" aria-label="{{ __('site.search') }}" placeholder="{{ __('site.search') }}" class="w-44 rounded-l border border-stone-300 bg-white px-3 py-2">
+                <button type="submit" class="rounded-r border border-l-0 border-stone-300 px-3 py-2 hover:bg-green-50">{{ __('site.search_button') }}</button>
+            </form>
             <a href="{{ route('appeal') }}" class="rounded bg-green-800 px-4 py-2 font-medium text-white hover:bg-green-900">{{ __('site.send_appeal') }}</a>
             </div>
             <nav class="mt-4 flex flex-wrap gap-x-6 gap-y-2" aria-label="{{ __('site.menu') }}">
