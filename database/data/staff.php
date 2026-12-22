@@ -11,7 +11,6 @@ return [
             'latitude' => 42.45874, 'longitude' => 59.61135,
             'name' => ['uz-UZ' => 'Қорақалпоғистон Республикаси', 'oz-OZ' => 'Qoraqalpog‘iston Respublikasi', 'ru-RU' => 'Республика Каракалпакстан', 'en' => 'Republic of Karakalpakstan'],
             'address' => ['uz-UZ' => 'Нукус шаҳри, С. Камалов кўчаси, 32-уй', 'oz-OZ' => 'Nukus shahri, S. Kamalov ko‘chasi, 32-uy', 'en' => 'Nukus shahri, S. Kamalov ko‘chasi, 32-uy'],
-            'building' => '/uploads/2019/10/uoldgldsrnos.jpg',
             'head' => ['name' => ['uz-UZ' => 'Мамутов Иномжон Алишербекович', 'oz-OZ' => 'Mamutov Inomjon Alisherbekovich', 'en' => 'Mamutov Inomjon Alisherbekovich'], 'acting' => false, 'photo' => '/uploads/2021/03/fff.jpg'],
         ],
         [
@@ -19,7 +18,6 @@ return [
             'latitude' => 40.75158, 'longitude' => 72.34995,
             'name' => ['uz-UZ' => 'Андижон вилояти', 'oz-OZ' => 'Andijon viloyati', 'ru-RU' => 'Андижанская область', 'en' => 'Andijan Region'],
             'address' => ['uz-UZ' => 'Андижон шаҳри, Машраб кўчаси, 38-а уй', 'oz-OZ' => 'Andijon shahri, Mashrab ko‘chasi, 38-a uy', 'en' => 'Andijon shahri, Mashrab ko‘chasi, 38-a uy'],
-            'building' => '/uploads/2019/08/bezymannyj.jpg',
             'head' => ['name' => ['uz-UZ' => 'Тўхтабоев Темур Тўлқинжон ўғли', 'oz-OZ' => 'To‘xtaboyev Temur To‘lqinjon o‘g‘li', 'en' => 'To‘xtaboyev Temur To‘lqinjon o‘g‘li'], 'acting' => false, 'photo' => '/uploads/2025/03/img8858.jpg'],
         ],
         [
@@ -27,7 +25,6 @@ return [
             'latitude' => 39.76355, 'longitude' => 64.40394,
             'name' => ['uz-UZ' => 'Бухоро вилояти', 'oz-OZ' => 'Buxoro viloyati', 'ru-RU' => 'Бухарская область', 'en' => 'Bukhara Region'],
             'address' => ['uz-UZ' => 'Бухоро шаҳри, Жуборий кўчаси, 88-уй', 'oz-OZ' => 'Buxoro shahri, Juboriy ko‘chasi, 88-uy', 'en' => 'Buxoro shahri, Juboriy ko‘chasi, 88-uy'],
-            'building' => '/uploads/2019/09/buxor.jpg',
             'head' => ['name' => ['uz-UZ' => 'Садуллоев Санжар Яхёевич', 'oz-OZ' => 'Sadulloyev Sanjar Yaxyoyevich', 'en' => 'Sadulloyev Sanjar Yaxyoyevich'], 'acting' => false, 'photo' => '/uploads/2021/03/ssfg.jpg'],
         ],
         [
@@ -35,7 +32,6 @@ return [
             'latitude' => 40.11426, 'longitude' => 67.84272,
             'name' => ['uz-UZ' => 'Жиззах вилояти', 'oz-OZ' => 'Jizzax viloyati', 'ru-RU' => 'Джизакская область', 'en' => 'Jizzakh Region'],
             'address' => ['uz-UZ' => 'Жиззах шаҳри, Тўқимачилар кўчаси, 1-уй', 'oz-OZ' => 'Jizzax shahri, To‘qimachilar ko‘chasi, 1-uy', 'en' => 'Jizzax shahri, To‘qimachilar ko‘chasi, 1-uy'],
-            'building' => '/uploads/2020/09/ggg.jpg',
             'head' => ['name' => ['uz-UZ' => 'Базарбаев Алишер Акромович', 'oz-OZ' => 'Bazarbayev Alisher Akromovich', 'en' => 'Bazarbayev Alisher Akromovich'], 'acting' => false, 'photo' => '/uploads/2022/09/photo2022-09-2808-57-17.jpg'],
         ],
         [
@@ -43,7 +39,6 @@ return [
             'latitude' => 38.84089, 'longitude' => 65.8107,
             'name' => ['uz-UZ' => 'Қашқадарё вилояти', 'oz-OZ' => 'Qashqadaryo viloyati', 'ru-RU' => 'Кашкадарьинская область', 'en' => 'Kashkadarya Region'],
             'address' => ['uz-UZ' => 'Қарши шаҳри, Навоий кўчаси, 26-уй', 'oz-OZ' => 'Qarshi shahri, Navoiy ko‘chasi, 26-uy', 'en' => 'Qarshi shahri, Navoiy ko‘chasi, 26-uy'],
-            'building' => '/uploads/2019/10/kkkhujh.jpg',
             'head' => ['name' => ['uz-UZ' => 'Омонтурдиев Санжарбек Нурбобоевич', 'oz-OZ' => 'Omonturdiyev Sanjarbek Nurboboyevich', 'en' => 'Omonturdiyev Sanjarbek Nurboboyevich'], 'acting' => false, 'photo' => '/uploads/2021/03/photo2021-03-0922-46-46.jpg'],
         ],
         [
@@ -51,7 +46,6 @@ return [
             'latitude' => 40.09159, 'longitude' => 65.37112,
             'name' => ['uz-UZ' => 'Навоий вилояти', 'oz-OZ' => 'Navoiy viloyati', 'ru-RU' => 'Навоийская область', 'en' => 'Navoi Region'],
             'address' => ['uz-UZ' => 'Навоий шаҳри, Навоий кўчаси, 41-а уй', 'oz-OZ' => 'Navoiy shahri, Navoiy ko‘chasi, 41-a uy', 'en' => 'Navoiy shahri, Navoiy ko‘chasi, 41-a uy'],
-            'building' => '/uploads/2019/10/zxzxzxx.jpg',
             'head' => ['name' => ['uz-UZ' => 'Носиров Суннат', 'oz-OZ' => 'Nosirov Sunnat', 'en' => 'Nosirov Sunnat'], 'acting' => false, 'photo' => '/uploads/2021/06/photo2021-06-0109-56-41.jpg'],
         ],
         [
@@ -59,7 +53,6 @@ return [
             'latitude' => 41.00134, 'longitude' => 71.67077,
             'name' => ['uz-UZ' => 'Наманган вилояти', 'oz-OZ' => 'Namangan viloyati', 'ru-RU' => 'Наманганская область', 'en' => 'Namangan Region'],
             'address' => ['uz-UZ' => 'Наманган шаҳри, И. Каримов кўчаси, 37-а уй', 'oz-OZ' => 'Namangan shahri, I. Karimov ko‘chasi, 37-a uy', 'en' => 'Namangan shahri, I. Karimov ko‘chasi, 37-a uy'],
-            'building' => '/uploads/2019/10/cvcvcdcv.jpg',
             'head' => ['name' => ['uz-UZ' => 'Уринов Хамидулло Акбаралиевич', 'oz-OZ' => 'Urinov Xamidullo Akbaraliyevich', 'en' => 'Urinov Xamidullo Akbaraliyevich'], 'acting' => false, 'photo' => null],
         ],
         [
@@ -67,7 +60,6 @@ return [
             'latitude' => 39.65679, 'longitude' => 66.97598,
             'name' => ['uz-UZ' => 'Самарқанд вилояти', 'oz-OZ' => 'Samarqand viloyati', 'ru-RU' => 'Самаркандская область', 'en' => 'Samarkand Region'],
             'address' => ['uz-UZ' => 'Самарқанд шаҳри, М. Улуғбек кўчаси, 50-уй', 'oz-OZ' => 'Samarqand shahri, M. Ulug‘bek ko‘chasi, 50-uy', 'en' => 'Samarqand shahri, M. Ulug‘bek ko‘chasi, 50-uy'],
-            'building' => '/uploads/2020/09/ucuk.jpg',
             'head' => ['name' => ['uz-UZ' => 'Тураев Рахмонкул Юлдашевич', 'oz-OZ' => 'Turayev Rahmonqul Yuldashevich', 'en' => 'Turayev Rahmonqul Yuldashevich'], 'acting' => false, 'photo' => '/uploads/2021/05/hghhhfgh.jpg'],
         ],
         [
@@ -75,7 +67,6 @@ return [
             'latitude' => 40.50365, 'longitude' => 68.7715,
             'name' => ['uz-UZ' => 'Сирдарё вилояти', 'oz-OZ' => 'Sirdaryo viloyati', 'ru-RU' => 'Сырдарьинская область', 'en' => 'Syrdarya Region'],
             'address' => ['uz-UZ' => 'Гулистон шаҳри, Н. Зокиров кўчаси', 'oz-OZ' => 'Guliston shahri, N. Zokirov ko‘chasi', 'en' => 'Guliston shahri, N. Zokirov ko‘chasi'],
-            'building' => '/uploads/2019/08/z.jpg',
             'head' => ['name' => ['uz-UZ' => 'Атамуратов Хожабай Муратбаевич', 'oz-OZ' => 'Atamuratov Xojabay Muratbayevich', 'en' => 'Atamuratov Xojabay Muratbayevich'], 'acting' => false, 'photo' => '/uploads/2021/03/photo2021-03-0920-47-04.jpg'],
         ],
         [
@@ -83,7 +74,6 @@ return [
             'latitude' => 37.24065, 'longitude' => 67.27991,
             'name' => ['uz-UZ' => 'Сурхондарё вилояти', 'oz-OZ' => 'Surxondaryo viloyati', 'ru-RU' => 'Сурхандарьинская область', 'en' => 'Surkhandarya Region'],
             'address' => ['uz-UZ' => 'Термиз шаҳри, Ч. Сафаров кўчаси, 4-уй', 'oz-OZ' => 'Termiz shahri, Ch. Safarov ko‘chasi, 4-uy', 'en' => 'Termiz shahri, Ch. Safarov ko‘chasi, 4-uy'],
-            'building' => '/uploads/2019/10/sadsdfgdgd.jpg',
             'head' => ['name' => ['uz-UZ' => 'Маматкулов Бекзод Ботирович', 'oz-OZ' => 'Mamatqulov Bekzod Botirovich', 'en' => 'Mamatqulov Bekzod Botirovich'], 'acting' => false, 'photo' => '/uploads/2021/06/6965.jpg'],
         ],
         [
@@ -91,7 +81,6 @@ return [
             'latitude' => null, 'longitude' => null,
             'name' => ['uz-UZ' => 'Тошкент вилояти', 'oz-OZ' => 'Toshkent viloyati', 'ru-RU' => 'Ташкентская область', 'en' => 'Tashkent Region'],
             'address' => ['uz-UZ' => 'Қибрай тумани, Бобур кўчаси, 1-уй', 'oz-OZ' => 'Qibray tumani, Bobur ko‘chasi, 1-uy', 'en' => 'Qibray tumani, Bobur ko‘chasi, 1-uy'],
-            'building' => '/uploads/2019/10/lokl.jpg',
             'head' => ['name' => ['uz-UZ' => 'Халмуминов Хамза Мамурович', 'oz-OZ' => 'Xalmuminov Xamza Mamurovich', 'en' => 'Xalmuminov Xamza Mamurovich'], 'acting' => false, 'photo' => null],
         ],
         [
@@ -99,7 +88,6 @@ return [
             'latitude' => 40.38571, 'longitude' => 71.77651,
             'name' => ['uz-UZ' => 'Фарғона вилояти', 'oz-OZ' => 'Farg‘ona viloyati', 'ru-RU' => 'Ферганская область', 'en' => 'Fergana Region'],
             'address' => ['uz-UZ' => 'Фарғона шаҳри, Баҳор кўчаси, 13-уй', 'oz-OZ' => 'Farg‘ona shahri, Bahor ko‘chasi, 13-uy', 'en' => 'Farg‘ona shahri, Bahor ko‘chasi, 13-uy'],
-            'building' => '/uploads/2019/10/lljjhjhg.jpg',
             'head' => ['name' => ['uz-UZ' => 'Ўринбаев Яшин Олимович', 'oz-OZ' => 'O‘rinbayev Yashin Olimovich', 'en' => 'O‘rinbayev Yashin Olimovich'], 'acting' => false, 'photo' => '/uploads/2021/03/photo2021-03-1011-23-05.jpg'],
         ],
         [
@@ -107,7 +95,6 @@ return [
             'latitude' => 41.54326, 'longitude' => 60.63044,
             'name' => ['uz-UZ' => 'Хоразм вилояти', 'oz-OZ' => 'Xorazm viloyati', 'ru-RU' => 'Хорезмская область', 'en' => 'Khorezm Region'],
             'address' => ['uz-UZ' => 'Урганч шаҳри, Ёғду кўчаси, 2-уй', 'oz-OZ' => 'Urganch shahri, Yog‘du ko‘chasi, 2-uy', 'en' => 'Urganch shahri, Yog‘du ko‘chasi, 2-uy'],
-            'building' => '/uploads/2019/08/scsc.jpg',
             'head' => ['name' => ['uz-UZ' => 'Нуруллаев Мурод Кадамович', 'oz-OZ' => 'Nurullayev Murod Kadamovich', 'en' => 'Nurullayev Murod Kadamovich'], 'acting' => true, 'photo' => '/uploads/2022/09/photo2022-09-2917-37-39.jpg'],
         ],
     ],

@@ -8,7 +8,7 @@
                 <title>{{ $branch->name }}</title>
                 <path d="{{ $region['d'] }}" @class([
                     'transition-colors group-data-active:fill-gold-400 hover:fill-gold-400',
-                    'fill-green-800' => $active?->is($branch),
+                    $onDark ? 'fill-gold-400' : 'fill-green-800' => $active?->is($branch),
                     'fill-green-500' => ! $active?->is($branch),
                 ]) />
             </a>

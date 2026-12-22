@@ -51,8 +51,7 @@ class StaffSeeder extends Seeder
             }
 
             foreach ($data['branches'] as $sort => $row) {
-                $branch = Branch::create([...collect($row)->except(['building', 'head'])->all(), 'working_hours' => self::HOURS, 'sort' => $sort]);
-                $this->attach($branch, 'building', $row['building'], $files);
+                $branch = Branch::create([...collect($row)->except('head')->all(), 'working_hours' => self::HOURS, 'sort' => $sort]);
 
                 $head = $branch->employees()->create([
                     'name' => $row['head']['name'],

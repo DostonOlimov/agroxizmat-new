@@ -12,6 +12,7 @@ use App\Support\RegionMap;
 use Database\Seeders\DatabaseSeeder;
 use Database\Seeders\StaffSeeder;
 use Illuminate\Foundation\Testing\RefreshDatabase;
+use Illuminate\Http\UploadedFile;
 use Illuminate\Support\Facades\Storage;
 use Livewire\Livewire;
 use Tests\TestCase;
@@ -56,6 +57,16 @@ class StructureTest extends TestCase
         }
         $this->get('/ru-RU/navoi')->assertSee('Навоийская область')->assertSee('Начальник филиала')->assertSee('mlat=40.09159', false);
         $this->get('/uz-UZ/tashkent')->assertDontSee('openstreetmap');
+    }
+
+    public function test_uploaded_building_photo_replaces_the_field_photo(): void
+    {
+        $branch = Branch::factory()->create(['sort' => 5]);
+        $this->assertFileExists(public_path('images/branches/2.webp'));
+        $this->get("/uz-UZ/{$branch->slug}")->assertOk()->assertSee('images/branches/2.webp');
+
+        $branch->addMedia(UploadedFile::fake()->image('bino.jpg', 1200, 800))->toMediaCollection('building');
+        $this->get("/uz-UZ/{$branch->slug}")->assertOk()->assertSee('bino-card.webp')->assertDontSee('images/branches');
     }
 
     public function test_hidden_branch_and_employee_are_not_shown(): void

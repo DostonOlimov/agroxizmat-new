@@ -1,5 +1,5 @@
 @props(['branches', 'active' => null])
-<ul {{ $attributes->merge(['class' => 'grid gap-x-2 rounded-xl border border-stone-200 bg-white p-2 sm:grid-cols-2 lg:grid-cols-1']) }}>
+<ul {{ $attributes->merge(['class' => 'grid gap-x-2 rounded-xl border border-stone-200 bg-white p-2 sm:grid-cols-2']) }}>
     @foreach ($branches as $item)
         <li>
             <a href="{{ route('content', $item->slug) }}" data-branch="{{ $item->slug }}" @if ($active?->is($item)) aria-current="page" @endif @class([

@@ -20,6 +20,9 @@ class Branch extends Model implements HasMedia
 {
     use HasFactory, HasTranslations, InteractsWithMedia, LogsChanges;
 
+    /** public/images/branches ichidagi suratlar soni. */
+    private const FIELD_PHOTOS = 4;
+
     public array $translatable = ['name', 'address', 'working_hours'];
 
     protected function casts(): array
@@ -48,6 +51,13 @@ class Branch extends Model implements HasMedia
         return $this->latitude && $this->longitude
             ? "https://www.openstreetmap.org/?mlat={$this->latitude}&mlon={$this->longitude}#map=16/{$this->latitude}/{$this->longitude}"
             : null;
+    }
+
+    /** Bino surati yuklanmagan bo'lsa, o'rniga dala suratlaridan biri chiqadi. */
+    public function coverUrl(): string
+    {
+        return $this->getFirstMediaUrl('building', 'card')
+            ?: asset('images/branches/'.($this->sort % self::FIELD_PHOTOS + 1).'.webp');
     }
 
     public function registerMediaCollections(): void

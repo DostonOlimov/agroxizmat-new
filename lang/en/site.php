@@ -61,6 +61,8 @@ return [
     'search_empty' => 'Nothing found for “:query”.',
     'pages' => 'Pages',
     'links' => 'Useful links',
+    'branches_prev' => 'Previous branches',
+    'branches_next' => 'Next branches',
     'slide_prev' => 'Previous photo',
     'slide_next' => 'Next photo',
     'slide_pause' => 'Pause the slideshow',

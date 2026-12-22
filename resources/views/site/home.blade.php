@@ -103,7 +103,7 @@
                 <h2 class="text-2xl font-semibold sm:text-3xl"><a class="hover:text-gold-400" href="{{ route('branches') }}">{{ __('site.branches') }}</a></h2>
                 <div class="mt-7 grid items-center gap-10 lg:grid-cols-3">
                     <x-region-map :branches="$branches" on-dark class="lg:col-span-2" />
-                    <x-branch-list :branches="$branches" class="text-stone-900" />
+                    <x-branch-list :branches="$branches" class="text-stone-900 lg:grid-cols-1" />
                 </div>
             </div>
         </section>

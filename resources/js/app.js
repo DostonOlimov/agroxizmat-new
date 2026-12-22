@@ -116,14 +116,48 @@ document.addEventListener('keydown', (event) => {
     }
 });
 
+// Filiallar 4 tadan ko'rsatiladi; xaritada tanlangan hududning kartasi bor sahifa o'zi ochiladi.
+const pager = document.querySelector('[data-pager]');
+let showCard = () => {};
+
+if (pager) {
+    const size = Number(pager.dataset.pager);
+    const list = pager.querySelector('[data-pager-list]');
+    const cards = [...list.children];
+    const range = pager.querySelector('[data-pager-range]');
+    const pages = Math.ceil(cards.length / size);
+    let current = 0;
+    const show = (page) => {
+        if (page === current) return;
+        // Oxirgi sahifada karta kam bo'lsa ham, tugmalar joyidan siljimaydi.
+        if ((current + 1) * size <= cards.length) list.style.setProperty('--list-height', `${list.offsetHeight}px`);
+        current = page;
+        const first = page * size;
+        const last = Math.min(first + size, cards.length);
+        cards.forEach((card, index) => card.toggleAttribute('data-shown', index >= first && index < last));
+        range.textContent = last - first > 1 ? `${first + 1}–${last}` : last;
+    };
+    showCard = (card) => show(Math.floor(cards.indexOf(card) / size));
+    pager.querySelectorAll('[data-pager-step]').forEach((button) => button.addEventListener('click', () => {
+        show((current + Number(button.dataset.pagerStep) + pages) % pages);
+    }));
+}
+
 // Ro'yxatdagi filial va xaritadagi hududi birga ajralib turadi, qaysi biriga borilishidan qat'i nazar.
+const mapLabel = document.querySelector('[data-map-label]');
+const mapLabelDefault = mapLabel?.textContent;
+
 document.querySelectorAll('[data-branch]').forEach((link) => {
     const region = document.querySelector(`[data-region="${CSS.escape(link.dataset.branch)}"]`);
     if (!region) return;
     const pair = [link, region];
-    const setActive = (active) => pair.forEach((element) => element.toggleAttribute('data-active', active));
+    const setActive = (active) => {
+        if (active && pager?.contains(link)) showCard(link);
+        pair.forEach((element) => element.toggleAttribute('data-active', active));
+        if (mapLabel) mapLabel.textContent = active ? link.dataset.branchName : mapLabelDefault;
+    };
     pair.forEach((element) => {
-        ['mouseenter', 'focus'].forEach((type) => element.addEventListener(type, () => setActive(true)));
-        ['mouseleave', 'blur'].forEach((type) => element.addEventListener(type, () => setActive(false)));
+        ['mouseenter', 'focusin'].forEach((type) => element.addEventListener(type, () => setActive(true)));
+        ['mouseleave', 'focusout'].forEach((type) => element.addEventListener(type, () => setActive(false)));
     });
 });

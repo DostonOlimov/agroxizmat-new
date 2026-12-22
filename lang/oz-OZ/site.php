@@ -61,6 +61,8 @@ return [
     'search_empty' => '“:query” bo‘yicha hech narsa topilmadi.',
     'pages' => 'Sahifalar',
     'links' => 'Foydali havolalar',
+    'branches_prev' => 'Avvalgi filiallar',
+    'branches_next' => 'Keyingi filiallar',
     'slide_prev' => 'Avvalgi rasm',
     'slide_next' => 'Keyingi rasm',
     'slide_pause' => 'Rasmlar harakatini to‘xtatish',
