@@ -836,10 +836,10 @@ return [
                 'en' => 'Testing the sowing quality of seeds and saplings, certification and monitoring of seed fields.',
             ],
             'price_note' => [
-                'uz-UZ' => 'Нархнома 2023 йилда эълон қилинган. Айрим нархлар базавий ҳисоблаш миқдорига боғлиқ, шунинг учун амалдаги нархни буюртма беришдан олдин телефон орқали аниқлаштиринг.',
-                'oz-OZ' => 'Narxnoma 2023-yilda e’lon qilingan. Ayrim narxlar bazaviy hisoblash miqdoriga bog‘liq, shuning uchun amaldagi narxni buyurtma berishdan oldin telefon orqali aniqlashtiring.',
-                'ru-RU' => 'Прейскурант опубликован в 2023 году. Часть цен зависит от базовой расчётной величины, поэтому перед заказом уточните действующую цену по телефону.',
-                'en' => 'This price list was published in 2023. Some prices depend on the base calculation value, so please confirm the current price by phone before ordering.',
+                'uz-UZ' => 'Нархнома 2023 йилда эълон қилинган. Базавий ҳисоблаш миқдорига (БҲМ) боғлиқ нархлар 2026 йил 1 сентябрдан амалдаги 440 000 сўм бўйича қайта ҳисобланган. Буюртма беришдан олдин нархни телефон орқали аниқлаштиринг.',
+                'oz-OZ' => 'Narxnoma 2023-yilda e’lon qilingan. Bazaviy hisoblash miqdoriga (BHM) bog‘liq narxlar 2026-yil 1-sentabrdan amaldagi 440 000 so‘m bo‘yicha qayta hisoblangan. Buyurtma berishdan oldin narxni telefon orqali aniqlashtiring.',
+                'ru-RU' => 'Прейскурант опубликован в 2023 году. Цены, привязанные к базовой расчётной величине (БРВ), пересчитаны исходя из 440 000 сумов, действующих с 1 сентября 2026 года. Перед заказом уточните цену по телефону.',
+                'en' => 'This price list was published in 2023. Prices tied to the base calculation value (BCV) are recalculated at UZS 440,000, in force since 1 September 2026. Please confirm the price by phone before ordering.',
             ],
             'content' => [
                 'uz-UZ' => '<h2>Ариза бериш</h2><p>Уруғлар 7-чизма бўйича сертификатлаштирилади. Аризани Ягона интерактив давлат хизматлари портали орқали бериш мумкин:</p><ul><li><a href="https://my.gov.uz/uz/service/709">Қишлоқ хўжалиги экинлари уруғларини сертификатлаш</a></li><li><a href="https://my.gov.uz/uz/service/713">Уруғлик пахта чигитини услубий таҳлил қилиш ва тупроқда нав тозалигини баҳолаш</a></li><li><a href="https://my.gov.uz/uz/service/714">Донли экинлар уруғларини услубий таҳлил қилиш ва тупроқда нав тозалигини баҳолаш</a></li><li><a href="https://my.gov.uz/uz/service/715">Уруғлар, дуккакли, мойли экинлар ва бошқа дон экинларини қайта ишлашни сертификатлаш</a></li></ul><p><img src="/uploads/2023/09/asa.jpg" alt=""></p><h2>Сертификатлаштириш идораси ва марказий синов лабораторияси</h2><ul><li>Манзил: Тошкент вилояти, Қибрай тумани, Бобур МФЙ, Бобур кўчаси, 1-уй</li><li>Телефон: +998 97 777-14-31, +998 97 104-00-77</li><li>Электрон почта: <a href="mailto:urugsert@agroxizmat.uz">urugsert@agroxizmat.uz</a></li></ul>',
@@ -932,7 +932,7 @@ return [
                         'ru-RU' => 'контрольная единица: 40 т',
                         'en' => 'control lot: 40 t',
                     ],
-                    'amount' => '2640000',
+                    'amount' => '3520000',
                 ],
                 [
                     'heading' => [
@@ -953,7 +953,7 @@ return [
                         'ru-RU' => 'контрольная единица: 10 т',
                         'en' => 'control lot: 10 t',
                     ],
-                    'amount' => '2970000',
+                    'amount' => '3960000',
                 ],
                 [
                     'heading' => [
@@ -974,7 +974,7 @@ return [
                         'ru-RU' => 'контрольная единица: 60 т',
                         'en' => 'control lot: 60 t',
                     ],
-                    'amount' => '6600000',
+                    'amount' => '8800000',
                 ],
                 [
                     'heading' => [
@@ -995,7 +995,7 @@ return [
                         'ru-RU' => 'контрольная единица: 60 т',
                         'en' => 'control lot: 60 t',
                     ],
-                    'amount' => '3300000',
+                    'amount' => '4400000',
                 ],
                 [
                     'heading' => [
@@ -1016,7 +1016,7 @@ return [
                         'ru-RU' => 'контрольная единица: 10 т',
                         'en' => 'control lot: 10 t',
                     ],
-                    'amount' => '3300000',
+                    'amount' => '4400000',
                 ],
                 [
                     'heading' => [
@@ -1037,7 +1037,7 @@ return [
                         'ru-RU' => 'контрольная единица: 20 т',
                         'en' => 'control lot: 20 t',
                     ],
-                    'amount' => '3300000',
+                    'amount' => '4400000',
                 ],
                 [
                     'heading' => [
@@ -1058,7 +1058,7 @@ return [
                         'ru-RU' => 'контрольная единица: 2 / 1 т',
                         'en' => 'control lot: 2 / 1 t',
                     ],
-                    'amount' => '6930000',
+                    'amount' => '9240000',
                 ],
                 [
                     'heading' => [
@@ -1079,7 +1079,7 @@ return [
                         'ru-RU' => 'контрольная единица: 10 т',
                         'en' => 'control lot: 10 t',
                     ],
-                    'amount' => '3795000',
+                    'amount' => '5060000',
                 ],
                 [
                     'heading' => [
@@ -1100,7 +1100,7 @@ return [
                         'ru-RU' => 'контрольная единица: 10 т',
                         'en' => 'control lot: 10 t',
                     ],
-                    'amount' => '3465000',
+                    'amount' => '4620000',
                 ],
                 [
                     'heading' => [
@@ -1121,7 +1121,7 @@ return [
                         'ru-RU' => 'контрольная единица: 25 т',
                         'en' => 'control lot: 25 t',
                     ],
-                    'amount' => '3300000',
+                    'amount' => '4400000',
                 ],
                 [
                     'heading' => [
@@ -1142,7 +1142,7 @@ return [
                         'ru-RU' => 'контрольная единица: 25 т',
                         'en' => 'control lot: 25 t',
                     ],
-                    'amount' => '2310000',
+                    'amount' => '3080000',
                 ],
                 [
                     'heading' => [
@@ -1163,7 +1163,7 @@ return [
                         'ru-RU' => 'контрольная единица: 10 т',
                         'en' => 'control lot: 10 t',
                     ],
-                    'amount' => '2640000',
+                    'amount' => '3520000',
                 ],
                 [
                     'heading' => [
@@ -1184,7 +1184,7 @@ return [
                         'ru-RU' => 'контрольная единица: 20 т',
                         'en' => 'control lot: 20 t',
                     ],
-                    'amount' => '3300000',
+                    'amount' => '4400000',
                 ],
                 [
                     'heading' => [
@@ -1205,7 +1205,7 @@ return [
                         'ru-RU' => 'контрольная единица: 20 т',
                         'en' => 'control lot: 20 t',
                     ],
-                    'amount' => '3300000',
+                    'amount' => '4400000',
                 ],
                 [
                     'heading' => [
@@ -1226,7 +1226,7 @@ return [
                         'ru-RU' => 'контрольная единица: 10 т',
                         'en' => 'control lot: 10 t',
                     ],
-                    'amount' => '3630000',
+                    'amount' => '4840000',
                 ],
                 [
                     'heading' => [
@@ -1247,7 +1247,7 @@ return [
                         'ru-RU' => 'контрольная единица: 25 т',
                         'en' => 'control lot: 25 t',
                     ],
-                    'amount' => '3300000',
+                    'amount' => '4400000',
                 ],
                 [
                     'heading' => [
@@ -1268,7 +1268,7 @@ return [
                         'ru-RU' => 'контрольная единица: 10 т',
                         'en' => 'control lot: 10 t',
                     ],
-                    'amount' => '3300000',
+                    'amount' => '4400000',
                 ],
                 [
                     'heading' => [
@@ -1289,7 +1289,7 @@ return [
                         'ru-RU' => 'контрольная единица: 10 т',
                         'en' => 'control lot: 10 t',
                     ],
-                    'amount' => '3300000',
+                    'amount' => '4400000',
                 ],
                 [
                     'heading' => [
@@ -1310,7 +1310,7 @@ return [
                         'ru-RU' => 'контрольная единица: 5 т',
                         'en' => 'control lot: 5 t',
                     ],
-                    'amount' => '3300000',
+                    'amount' => '4400000',
                 ],
                 [
                     'heading' => [
@@ -1331,7 +1331,7 @@ return [
                         'ru-RU' => 'контрольная единица зависит от вида культуры',
                         'en' => 'control lot depends on the crop',
                     ],
-                    'amount' => '3300000',
+                    'amount' => '4400000',
                 ],
                 [
                     'heading' => [

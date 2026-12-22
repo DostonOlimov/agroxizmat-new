@@ -63,7 +63,7 @@ class AboutTest extends TestCase
         $this->assertSame(['/maininfo', '/centeroffice', '/financing', '/vacancy'], $about->children()->pluck('url')->all());
 
         foreach (['uz-UZ', 'oz-OZ', 'ru-RU', 'en'] as $locale) {
-            foreach (['maininfo', 'asosij-vazifa-va-funksialar', 'taskilij-tuzulma', 'financing', 'e-gov', 'centeroffice', 'rukovodstvo', 'map', 'yer', 'filiallar-tuzilmasi'] as $slug) {
+            foreach (['maininfo', 'asosij-vazifa-va-funksialar', 'taskilij-tuzulma', 'financing', 'e-gov', 'centeroffice', 'rukovodstvo', 'map', 'yer', 'filiallar-tuzilmasi', 'reestr_uslug'] as $slug) {
                 $this->get("/{$locale}/{$slug}")->assertOk()->assertDontSee('Pellentesque');
             }
         }
@@ -97,6 +97,7 @@ class AboutTest extends TestCase
     public function test_old_addresses_redirect(): void
     {
         $this->get('/uz-UZ/aboutegov')->assertStatus(301)->assertRedirect('/uz-UZ/e-gov');
+        $this->get('/uz-UZ/openreestr')->assertStatus(301)->assertRedirect('/uz-UZ/reestr_uslug');
         $this->get('/ru-RU/about2')->assertStatus(301)->assertRedirect('/ru-RU/maininfo');
     }
 

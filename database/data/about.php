@@ -471,6 +471,54 @@ return [
             ],
         ],
         [
+            'slug' => 'reestr_uslug',
+            'group' => 'activity',
+            'title' => [
+                'uz-UZ' => 'Давлат хизматлари бўйича мурожаатлар реестри',
+                'oz-OZ' => 'Davlat xizmatlari bo‘yicha murojaatlar reestri',
+                'ru-RU' => 'Реестр обращений по государственным услугам',
+                'en' => 'Register of public service applications',
+            ],
+            'documents' => [
+                [
+                    'title' => [
+                        'uz-UZ' => 'Мурожаатлар реестри: 2022 йил, 7 ноябрь – 27 декабрь',
+                        'oz-OZ' => 'Murojaatlar reestri: 2022-yil, 7-noyabr – 27-dekabr',
+                        'ru-RU' => 'Реестр обращений: 2022 год, 7 ноября – 27 декабря',
+                        'en' => 'Register of applications: 2022, 7 November – 27 December',
+                    ],
+                    'file' => '/uploads/2022/12/reestr-zaavok-duk-oktabr-noabr-7--27-dekabr.xlsx',
+                ],
+                [
+                    'title' => [
+                        'uz-UZ' => 'Мурожаатлар реестри: 2022 йил, 1 октябрь – 7 ноябрь',
+                        'oz-OZ' => 'Murojaatlar reestri: 2022-yil, 1-oktabr – 7-noyabr',
+                        'ru-RU' => 'Реестр обращений: 2022 год, 1 октября – 7 ноября',
+                        'en' => 'Register of applications: 2022, 1 October – 7 November',
+                    ],
+                    'file' => '/uploads/2022/11/reestr-zaavok-duk-oktabr-noabr-7.xlsx',
+                ],
+                [
+                    'title' => [
+                        'uz-UZ' => 'Мурожаатлар реестри: 2022 йил, 1–28 сентябрь',
+                        'oz-OZ' => 'Murojaatlar reestri: 2022-yil, 1–28-sentabr',
+                        'ru-RU' => 'Реестр обращений: 2022 год, 1–28 сентября',
+                        'en' => 'Register of applications: 2022, 1–28 September',
+                    ],
+                    'file' => '/uploads/2022/09/reestr-zaavok-duk-sentabr-1-28.xlsx',
+                ],
+                [
+                    'title' => [
+                        'uz-UZ' => 'Мурожаатлар реестри: 2022 йил, 1–20 сентябрь',
+                        'oz-OZ' => 'Murojaatlar reestri: 2022-yil, 1–20-sentabr',
+                        'ru-RU' => 'Реестр обращений: 2022 год, 1–20 сентября',
+                        'en' => 'Register of applications: 2022, 1–20 September',
+                    ],
+                    'file' => '/uploads/2022/09/reestr-zaavok-duk-sentabr.xlsx',
+                ],
+            ],
+        ],
+        [
             'slug' => 'byudjet',
             'group' => 'activity',
             'title' => [

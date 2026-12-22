@@ -59,7 +59,7 @@ Route::prefix('{locale}')
             'nd' => 'documents', 'opendata' => 'documents', 'konstituciya' => 'konunlar',
             'davxarid' => 'xaridlar', 'pryamoy' => 'xaridlar', 'sapiente_delectus' => 'paxta_nd',
             'uslugi reestr' => 'davlat-xizmatlari',
-            'aboutegov' => 'e-gov', 'about2' => 'maininfo',
+            'aboutegov' => 'e-gov', 'about2' => 'maininfo', 'openreestr' => 'reestr_uslug',
         ] as $old => $new) {
             Route::get("/{$old}", fn () => redirect()->route('content', $new, 301));
         }
