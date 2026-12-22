@@ -64,6 +64,9 @@ class AdminPanelProvider extends PanelProvider
                 AuthenticateSession::class,
                 SubstituteBindings::class,
                 DispatchServingFilamentEvent::class,
+            ])
+            // Livewire so'rovida faqat shu qayta ishlaydi. Sessiya va cookie middleware'lari qayta ishlasa, foydalanuvchi tizimdan chiqib ketadi.
+            ->middleware([
                 SetAdminLocale::class,
             ], isPersistent: true)
             ->authMiddleware([

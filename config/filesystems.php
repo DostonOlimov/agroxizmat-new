@@ -41,7 +41,8 @@ return [
         'public' => [
             'driver' => 'local',
             'root' => storage_path('app/public'),
-            'url' => rtrim(env('APP_URL', 'http://localhost'), '/').'/storage',
+            // Domensiz: http, https yoki www orqali ochilsa ham rasm shu manzilning o'zidan yuklanadi.
+            'url' => '/storage',
             'visibility' => 'public',
             'throw' => false,
             'report' => false,
