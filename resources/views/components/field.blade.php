@@ -8,7 +8,7 @@
         'required' => $required,
         'aria-invalid' => $error ? 'true' : null,
         'aria-describedby' => $describedBy ?: null,
-        'class' => 'mt-1 block w-full rounded border bg-white px-3 py-2 '.($error ? 'border-red-700' : 'border-stone-400'),
+        'class' => 'mt-1 block w-full rounded-md border bg-white px-3 py-2.5 '.($error ? 'border-red-700' : 'border-stone-400'),
     ]);
 @endphp
 <div>

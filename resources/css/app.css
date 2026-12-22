@@ -2,20 +2,111 @@
 
 @source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
 
+/* Laravel sahifalagichidagi dark: sinflari tizim mavzusiga emas, yuqori kontrastga bog'lanadi. */
+@custom-variant dark (&:where(html.contrast, html.contrast *));
+@custom-variant js (html.js &);
+@custom-variant zoomed (html:is([data-text='1'], [data-text='2'], [data-text='3']) &);
+
+@font-face {
+    font-family: 'Onest';
+    font-weight: 100 900;
+    font-display: swap;
+    src: url('../fonts/onest/onest-cyrillic-ext-wght-normal.woff2') format('woff2');
+    unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+
+@font-face {
+    font-family: 'Onest';
+    font-weight: 100 900;
+    font-display: swap;
+    src: url('../fonts/onest/onest-cyrillic-wght-normal.woff2') format('woff2');
+    unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+@font-face {
+    font-family: 'Onest';
+    font-weight: 100 900;
+    font-display: swap;
+    src: url('../fonts/onest/onest-latin-ext-wght-normal.woff2') format('woff2');
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+20A0-20AB, U+20AD-20C0;
+}
+
+@font-face {
+    font-family: 'Onest';
+    font-weight: 100 900;
+    font-display: swap;
+    src: url('../fonts/onest/onest-latin-wght-normal.woff2') format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* Ranglar logotipdan: dala yashili va bug'doy oltini. */
+@theme {
+    --font-sans: 'Onest', ui-sans-serif, system-ui, sans-serif;
+
+    --color-green-50: #f0f6f1;
+    --color-green-100: #dcebdf;
+    --color-green-200: #bdd8c3;
+    --color-green-500: #8fbd9b;
+    --color-green-700: #28754a;
+    --color-green-800: #1b5e3a;
+    --color-green-900: #144a2d;
+    --color-green-950: #0c3420;
+
+    --color-gold-400: #e9b949;
+    --color-gold-500: #d9a32b;
+    --color-gold-700: #8a6110;
+}
+
+@layer base {
+    /* Langarga o'tilganda yopishqoq menyu sarlavhani to'sib qo'ymasin. */
+    html { scroll-padding-top: 5rem; }
+    :focus-visible { outline: 3px solid var(--color-gold-500); outline-offset: 2px; }
+    h1, h2, h3 { text-wrap: balance; }
+    summary { list-style: none; }
+    /* Yopiq menyu ko'rinmasa ham joy egallab, sahifani yonga surilmasin. */
+    details:not([open]) > :not(summary) { display: none; }
+    summary::-webkit-details-marker { display: none; }
+    input[type='radio'] { accent-color: var(--color-green-800); }
+}
+
 @layer components {
+    .button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem;
+        border-radius: var(--radius-lg);
+        background: var(--color-green-800);
+        padding: 0.625rem 1.25rem;
+        font-weight: 600;
+        color: var(--color-white);
+        transition: background-color 0.15s;
+
+        &:hover { background: var(--color-green-950); color: var(--color-gold-400); }
+    }
+
+    .button-gold {
+        background: var(--color-gold-400);
+        color: var(--color-green-950);
+
+        &:hover { background: var(--color-gold-500); color: var(--color-green-950); }
+    }
+
     .rich-text {
         overflow-wrap: anywhere;
         line-height: 1.7;
 
         & :is(p, ul, ol, table, blockquote, figure) { margin-block: 1rem; }
+        & > :first-child { margin-top: 0; }
         & h2 { margin-top: 2rem; font-size: 1.5rem; font-weight: 600; }
         & h3 { margin-top: 1.5rem; font-size: 1.25rem; font-weight: 600; }
         & ul { list-style: disc; padding-left: 1.5rem; }
         & ol { list-style: decimal; padding-left: 1.5rem; }
-        & a { color: var(--color-green-800); text-decoration: underline; }
-        & img { max-width: 100%; height: auto; }
+        & a { color: var(--color-green-800); text-decoration: underline; text-underline-offset: 3px; }
+        & img { max-width: 100%; height: auto; border-radius: var(--radius-lg); }
         & table { display: block; max-width: 100%; overflow-x: auto; overflow-wrap: break-word; }
         & :is(td, th) { border: 1px solid var(--color-stone-300); padding: 0.5rem 0.75rem; }
+        & th { background: var(--color-green-50); font-weight: 600; text-align: left; }
     }
 }
 
@@ -25,25 +116,34 @@
 html[data-text='1'] { font-size: 115%; }
 html[data-text='2'] { font-size: 130%; }
 html[data-text='3'] { font-size: 150%; }
+/* Kattalashgan uzun so'zlar ustunlarni ekrandan tashqariga surib chiqarmaydi. */
+html:is([data-text='2'], [data-text='3']) body { overflow-wrap: anywhere; }
 
 /* Yuqori kontrast: ranglar qora, oq va sariqqa almashadi. */
 html.contrast {
     color-scheme: dark;
     --color-white: #000;
     --color-stone-50: #000;
+    --color-stone-100: #000;
     --color-stone-200: #fff;
     --color-stone-300: #fff;
+    --color-stone-400: #fff;
     --color-stone-500: #fff;
     --color-stone-600: #fff;
     --color-stone-700: #fff;
     --color-stone-900: #fff;
     --color-green-50: #000;
     --color-green-100: #fff;
+    --color-green-200: #fff;
     --color-green-500: #fff;
     --color-green-700: #ff0;
     --color-green-800: #ff0;
     --color-green-900: #ff0;
     --color-green-950: #000;
+    --color-gold-400: #ff0;
+    --color-gold-500: #ff0;
+    --color-gold-700: #ff0;
+    --color-amber-50: #000;
     --color-red-50: #000;
     --color-red-700: #ff9c9c;
 

@@ -56,6 +56,15 @@ class HomeTest extends TestCase
             ->assertDontSee('Яширин слайд')->assertDontSee('Расмсиз слайд');
     }
 
+    public function test_home_links_published_quick_pages_in_order(): void
+    {
+        DocumentSection::factory()->create(['slug' => 'blanka', 'title' => ['uz-UZ' => 'Ариза бланкалари']]);
+        Page::factory()->create(['slug' => 'portal', 'title' => ['uz-UZ' => 'Портал орқали ариза']]);
+        Page::factory()->create(['slug' => 'sertificates', 'title' => ['uz-UZ' => 'Ёпиқ саҳифа'], 'is_published' => false]);
+
+        $this->get('/uz-UZ')->assertOk()->assertSeeInOrder(['Портал орқали ариза', 'Ариза бланкалари'])->assertDontSee('Ёпиқ саҳифа');
+    }
+
     public function test_poll_counts_one_vote_per_browser(): void
     {
         $this->get('/uz-UZ')->assertSee('Овоз бериш');

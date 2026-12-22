@@ -38,6 +38,11 @@ class ContentController extends Controller
         $entry = Page::published()->where('slug', $slug)->first()
             ?? Post::published()->with('media')->where('slug', $slug)->firstOrFail();
 
-        return view('site.content', ['entry' => $entry]);
+        return view('site.content', [
+            'entry' => $entry,
+            'latest' => $entry instanceof Post
+                ? Post::published()->whereKeyNot($entry->getKey())->latest('published_at')->limit(5)->get()
+                : collect(),
+        ]);
     }
 }

@@ -6,16 +6,16 @@
     $title = __($isAppeal ? 'site.appeal' : 'site.contact');
 @endphp
 <x-layouts.site :title="$title">
-    <h1 class="text-2xl font-semibold">{{ $title }}</h1>
-    <div class="mt-6 grid gap-10 lg:grid-cols-3">
+    <x-slot:header><x-page-header :title="$title" /></x-slot:header>
+    <div class="grid gap-10 lg:grid-cols-3">
         <div class="lg:col-span-2">
             @if (session('message_number'))
-                <div role="status" class="mb-6 rounded border border-green-700 bg-green-50 p-4">
+                <div role="status" class="mb-6 rounded-lg border border-green-700 bg-green-50 p-4">
                     <p class="font-semibold">{{ __('site.form.sent') }}</p>
                     <p class="mt-1">{{ __('site.form.number') }}: <strong>{{ session('message_number') }}</strong></p>
                 </div>
             @elseif ($errors->any())
-                <p role="alert" class="mb-6 rounded border border-red-700 bg-red-50 p-4">{{ __('site.form.has_errors') }}</p>
+                <p role="alert" class="mb-6 rounded-lg border border-red-700 bg-red-50 p-4">{{ __('site.form.has_errors') }}</p>
             @endif
 
             <form method="POST" action="{{ route($type->value.'.store') }}" enctype="multipart/form-data" class="space-y-5">
@@ -36,17 +36,17 @@
                 <div class="absolute -left-[9999px]" aria-hidden="true">
                     <input type="text" name="{{ StoreMessageRequest::HONEYPOT }}" tabindex="-1" autocomplete="off">
                 </div>
-                <button type="submit" class="rounded bg-green-800 px-5 py-2.5 font-medium text-white hover:bg-green-900">{{ __('site.form.send') }}</button>
+                <button type="submit" class="button cursor-pointer">{{ __('site.form.send') }}</button>
             </form>
         </div>
-        <aside class="space-y-4 text-stone-700">
-            <h2 class="text-lg font-semibold text-stone-900">{{ __('site.contact') }}</h2>
+        <aside class="space-y-4 self-start rounded-xl border border-green-950 bg-green-950 p-6 text-green-100 dark:border-stone-200">
+            <h2 class="text-lg font-semibold text-gold-400">{{ __('site.contact') }}</h2>
             <p>{{ __('site.address') }}<br>{{ __('site.landmark') }}</p>
             <p>{{ __('site.work_hours') }}</p>
-            <p><a class="text-green-800 hover:underline" href="tel:{{ preg_replace('/[^+\d]/', '', config('site.phone')) }}">{{ config('site.phone') }}</a></p>
-            <p><a class="text-green-800 hover:underline" href="mailto:{{ config('site.email') }}">{{ config('site.email') }}</a></p>
+            <p><a class="font-medium text-gold-400 hover:underline" href="tel:{{ preg_replace('/[^+\d]/', '', config('site.phone')) }}">{{ config('site.phone') }}</a></p>
+            <p><a class="font-medium text-gold-400 hover:underline" href="mailto:{{ config('site.email') }}">{{ config('site.email') }}</a></p>
             @unless ($isAppeal)
-                <p><a class="text-green-800 underline" href="{{ route('appeal') }}">{{ __('site.send_appeal') }}</a></p>
+                <p><a class="font-medium text-gold-400 underline" href="{{ route('appeal') }}">{{ __('site.send_appeal') }}</a></p>
             @endunless
         </aside>
     </div>

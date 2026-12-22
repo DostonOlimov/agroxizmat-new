@@ -1,6 +1,6 @@
 <x-layouts.site :title="__('site.map')">
-    <h1 class="text-2xl font-semibold">{{ __('site.map') }}</h1>
-    <div class="mt-6 gap-10 sm:columns-2 lg:columns-3">
+    <x-slot:header><x-page-header :title="__('site.map')" /></x-slot:header>
+    <div class="gap-10 sm:columns-2 lg:columns-3">
         @foreach ($menu as $item)
             <section class="mb-8 break-inside-avoid">
                 <h2 class="text-lg font-semibold">

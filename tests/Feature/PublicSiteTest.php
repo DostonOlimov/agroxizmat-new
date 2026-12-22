@@ -92,4 +92,14 @@ class PublicSiteTest extends TestCase
 
         $this->get('/ru-RU')->assertSee('/ru-RU/rukovodstvo')->assertSee('Раҳбарият')->assertDontSee('Яширин');
     }
+
+    public function test_post_page_lists_other_published_posts(): void
+    {
+        $post = Post::factory()->create(['title' => ['uz-UZ' => 'Очилган янгилик']]);
+        $other = Post::factory()->create(['title' => ['uz-UZ' => 'Бошқа янгилик']]);
+        Post::factory()->create(['title' => ['uz-UZ' => 'Қоралама янгилик'], 'is_published' => false]);
+
+        $this->get("/uz-UZ/{$post->slug}")->assertOk()->assertSee('Бошқа янгилик')->assertDontSee('Қоралама янгилик')
+            ->assertViewHas('latest', fn ($latest): bool => $latest->modelKeys() === [$other->id]);
+    }
 }

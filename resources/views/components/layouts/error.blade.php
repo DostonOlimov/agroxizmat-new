@@ -16,10 +16,10 @@
 </head>
 <body class="grid min-h-screen place-items-center bg-stone-50 px-4 text-center text-stone-900">
     <main>
-        <img src="{{ asset('logo_new.png') }}" alt="" width="96" height="96" class="mx-auto rounded-full">
-        <p class="mt-6 text-stone-500">{{ $code }}</p>
-        <h1 class="mt-1 text-2xl font-semibold">{{ $text }}</h1>
-        <p class="mt-6"><a class="text-green-800 underline" href="{{ url($locale) }}">{{ __('site.home', locale: $locale) }}</a></p>
+        <img src="{{ asset('logo_new-192.webp') }}" alt="" width="96" height="96" class="mx-auto rounded-full">
+        <p class="mt-6 text-5xl font-semibold text-gold-700">{{ $code }}</p>
+        <h1 class="mt-3 text-2xl font-semibold">{{ $text }}</h1>
+        <p class="mt-6"><a class="button" href="{{ url($locale) }}">{{ __('site.home', locale: $locale) }}</a></p>
     </main>
 </body>
 </html>

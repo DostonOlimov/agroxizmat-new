@@ -1,12 +1,11 @@
 <x-layouts.site :title="$branch->name">
+    <x-slot:header><x-page-header :title="$branch->name" :parent="__('site.branches')" :parent-url="route('branches')" /></x-slot:header>
     <div class="grid gap-10 lg:grid-cols-3">
         <div class="space-y-8 lg:col-span-2">
             <div>
-                <p><a class="text-green-800 hover:underline" href="{{ route('branches') }}">{{ __('site.branches') }}</a></p>
-                <h1 class="mt-1 text-3xl font-semibold">{{ $branch->name }}</h1>
-                <x-contact-list class="mt-4" :phone="$branch->phone" :email="$branch->email" :rows="[__('site.address_label') => $branch->address, __('site.hours') => $branch->working_hours]" />
+                <x-contact-list class="text-lg" :phone="$branch->phone" :email="$branch->email" :rows="[__('site.address_label') => $branch->address, __('site.hours') => $branch->working_hours]" />
                 @if ($mapUrl = $branch->mapUrl())
-                    <p class="mt-2"><a class="text-green-800 underline" href="{{ $mapUrl }}" target="_blank" rel="noopener">{{ __('site.show_on_map') }}</a></p>
+                    <p class="mt-5"><a class="button" href="{{ $mapUrl }}" target="_blank" rel="noopener"><x-heroicon-o-map-pin class="size-5" aria-hidden="true" />{{ __('site.show_on_map') }}</a></p>
                 @endif
             </div>
             @foreach ($employees as $employee)
