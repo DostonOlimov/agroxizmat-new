@@ -31,6 +31,14 @@ return [
         'resolve disputes about product quality within its authority',
         'cooperate with local enterprises and organizations',
     ],
+    'documents' => 'Documents',
+    'document_groups' => [
+        'normative' => 'Normative documents',
+        'activity' => 'Activities of the Center and open data',
+        'announcements' => 'Announcements',
+    ],
+    'deadline' => 'Deadline',
+    'archive' => 'Archive',
     'form' => [
         'name' => 'Full name',
         'phone' => 'Phone',

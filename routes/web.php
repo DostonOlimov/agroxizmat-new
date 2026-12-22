@@ -3,6 +3,7 @@
 use App\Enums\MessageType;
 use App\Http\Controllers\CategoryController;
 use App\Http\Controllers\ContentController;
+use App\Http\Controllers\DocumentController;
 use App\Http\Controllers\HomeController;
 use App\Http\Controllers\MessageController;
 use App\Http\Controllers\NewsController;
@@ -28,6 +29,16 @@ Route::prefix('{locale}')
         // Slug'lar eski saytdagi bilan bir xil, shu jumladan "hududif" yozuvi ham.
         Route::get('/rukovodstvo', [StructureController::class, 'leadership'])->name('leadership');
         Route::get('/hududif-filliallar', [StructureController::class, 'branches'])->name('branches');
+
+        Route::get('/documents', DocumentController::class)->name('documents');
+
+        // Eski saytda takrorlangan yoki bo'sh turgan bo'limlar.
+        foreach ([
+            'nd' => 'documents', 'opendata' => 'documents', 'konstituciya' => 'konunlar',
+            'davxarid' => 'xaridlar', 'pryamoy' => 'xaridlar', 'sapiente_delectus' => 'paxta_nd',
+        ] as $old => $new) {
+            Route::get("/{$old}", fn () => redirect()->route('content', $new, 301));
+        }
 
         foreach (MessageType::cases() as $type) {
             Route::get("/{$type->value}", [MessageController::class, 'create'])

@@ -31,6 +31,14 @@ return [
         'vakolat doirasida mahsulot sifatiga tegishli munozarali masalalarni hal qilish',
         'joylardagi tegishli korxonalar va tashkilotlar bilan hamkorlik qilish',
     ],
+    'documents' => 'Hujjatlar',
+    'document_groups' => [
+        'normative' => 'Me’yoriy hujjatlar',
+        'activity' => 'Markaz faoliyati va ochiq ma’lumotlar',
+        'announcements' => 'E’lonlar',
+    ],
+    'deadline' => 'Muddati',
+    'archive' => 'Arxiv',
     'form' => [
         'name' => 'F.I.Sh.',
         'phone' => 'Telefon',

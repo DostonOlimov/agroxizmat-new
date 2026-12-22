@@ -3,6 +3,7 @@
 namespace App\Rules;
 
 use App\Models\Branch;
+use App\Models\DocumentSection;
 use App\Models\Page;
 use App\Models\Post;
 use Closure;
@@ -10,12 +11,12 @@ use Illuminate\Contracts\Validation\ValidationRule;
 use Illuminate\Database\Eloquent\Model;
 
 /**
- * Filial, sahifa va yangiliklar bitta /{til}/{slug} manzilini bo'lishadi,
- * shuning uchun slug uchala jadvalda ham takrorlanmasligi kerak.
+ * Filial, hujjat bo'limi, sahifa va yangiliklar bitta /{til}/{slug} manzilini bo'lishadi,
+ * shuning uchun slug to'rtala jadvalda ham takrorlanmasligi kerak.
  */
 class UniqueContentSlug implements ValidationRule
 {
-    public const RESERVED = ['news', 'category', 'contact', 'appeal', 'rukovodstvo', 'hududif-filliallar', 'site', 'admin', 'storage', 'up'];
+    public const RESERVED = ['news', 'category', 'contact', 'appeal', 'rukovodstvo', 'hududif-filliallar', 'documents', 'nd', 'opendata', 'davxarid', 'pryamoy', 'konstituciya', 'sapiente_delectus', 'site', 'admin', 'storage', 'up'];
 
     public const PATTERN = '[\pL\pN_ \-]+';
 
@@ -35,7 +36,7 @@ class UniqueContentSlug implements ValidationRule
             return;
         }
 
-        foreach ([Branch::class, Page::class, Post::class] as $model) {
+        foreach ([Branch::class, DocumentSection::class, Page::class, Post::class] as $model) {
             $query = $model::query()->where('slug', $value);
 
             if ($this->ignore instanceof $model) {
@@ -43,7 +44,7 @@ class UniqueContentSlug implements ValidationRule
             }
 
             if ($query->exists()) {
-                $fail('Bu slug boshqa sahifa, filial yoki yangilikda ishlatilgan.');
+                $fail("Bu slug boshqa sahifa, filial, hujjat bo'limi yoki yangilikda ishlatilgan.");
 
                 return;
             }
