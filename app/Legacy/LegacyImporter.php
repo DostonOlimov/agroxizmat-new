@@ -3,6 +3,7 @@
 namespace App\Legacy;
 
 use App\Enums\MenuLocation;
+use App\Models\Branch;
 use App\Models\Category;
 use App\Models\MenuItem;
 use App\Models\Page;
@@ -110,9 +111,9 @@ class LegacyImporter
         $label = "{$section} #{$row->id} ({$row->slug})";
         $slug = trim($row->slug);
 
-        if (in_array(mb_strtolower($slug), UniqueContentSlug::RESERVED, true)) {
+        if (in_array(mb_strtolower($slug), UniqueContentSlug::RESERVED, true) || Branch::where('slug', $slug)->exists()) {
             $this->report->count($section, "o'tkazib yuborilgan");
-            $this->report->warn("{$label}: slug tizim sahifasiga tegishli, ko'chirilmadi");
+            $this->report->warn("{$label}: bu manzilda tizim yoki filial sahifasi bor, ko'chirilmadi");
 
             return null;
         }
@@ -267,7 +268,7 @@ class LegacyImporter
     {
         $categories = Category::pluck('slug')->map(fn (string $slug): string => "/category/{$slug}");
         $known = Page::pluck('slug')->concat(Post::pluck('slug'))->map(fn (string $slug): string => "/{$slug}")
-            ->concat($categories)->push('/', '/news', '/contact', '/appeal')->map(fn (string $path): string => mb_strtolower($path))->flip();
+            ->concat($categories)->concat(Branch::pluck('slug')->concat(UniqueContentSlug::RESERVED)->map(fn (string $slug): string => "/{$slug}"))->push('/')->map(fn (string $path): string => mb_strtolower($path))->flip();
 
         foreach (MenuItem::whereNotNull('legacy_id')->where('url', 'like', '/%')->get() as $item) {
             $path = mb_strtolower(rawurldecode((string) parse_url($item->url, PHP_URL_PATH)));

@@ -2,6 +2,7 @@
 
 namespace Tests\Feature;
 
+use App\Models\Branch;
 use App\Models\Category;
 use App\Models\MenuItem;
 use App\Models\Page;
@@ -183,6 +184,8 @@ class LegacyImportTest extends TestCase
     {
         $this->legacyPage(1, 'bir', ['uz-UZ' => 'Саҳифа']);
         $this->legacyPage(2, 'news', ['uz-UZ' => 'Янгиликлар']);
+        $this->legacyPage(3, 'navoi', ['uz-UZ' => 'Навоий']);
+        Branch::factory()->create(['slug' => 'navoi']);
         foreach ([7, 8] as $id) {
             $this->legacy('post', ['id' => $id, 'slug' => 'bir']);
         }

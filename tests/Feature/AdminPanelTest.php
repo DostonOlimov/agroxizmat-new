@@ -6,6 +6,8 @@ use App\Filament\Resources\MenuItems\Pages\CreateMenuItem;
 use App\Filament\Resources\Pages\Pages\CreatePage;
 use App\Filament\Resources\Posts\Pages\CreatePost;
 use App\Filament\Resources\Posts\Pages\EditPost;
+use App\Models\Branch;
+use App\Models\Employee;
 use App\Models\MenuItem;
 use App\Models\Page;
 use App\Models\Post;
@@ -48,6 +50,7 @@ class AdminPanelTest extends TestCase
     {
         $this->signIn();
         Post::factory()->create();
+        Employee::factory()->for(Branch::factory())->create();
         $this->get("/admin$path")->assertOk();
     }
 
@@ -56,6 +59,7 @@ class AdminPanelTest extends TestCase
         return array_map(fn (string $path) => [$path], [
             '', '/profile', '/posts', '/posts/create', '/posts/1/edit', '/pages', '/pages/create',
             '/categories', '/categories/create', '/categories/1/edit', '/menu-items', '/menu-items/create', '/menu-items/1/edit',
+            '/branches', '/branches/create', '/branches/1/edit', '/employees', '/employees/create', '/employees/1/edit',
         ]);
     }
 

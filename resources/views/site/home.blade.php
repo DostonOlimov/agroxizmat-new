@@ -10,4 +10,13 @@
             <p class="text-stone-600">{{ __('site.empty') }}</p>
         @endforelse
     </div>
+    @if ($branches->isNotEmpty())
+        <section class="mt-14">
+            <h2 class="text-2xl font-semibold"><a class="hover:text-green-800 hover:underline" href="{{ route('branches') }}">{{ __('site.branches') }}</a></h2>
+            <div class="mt-6 grid items-center gap-8 lg:grid-cols-3">
+                <x-region-map :branches="$branches" class="lg:col-span-2" />
+                <x-branch-list :branches="$branches" />
+            </div>
+        </section>
+    @endif
 </x-layouts.site>

@@ -6,6 +6,7 @@ use App\Http\Controllers\ContentController;
 use App\Http\Controllers\HomeController;
 use App\Http\Controllers\MessageController;
 use App\Http\Controllers\NewsController;
+use App\Http\Controllers\StructureController;
 use App\Http\Middleware\SetLocale;
 use App\Rules\UniqueContentSlug;
 use Illuminate\Support\Facades\Route;
@@ -23,6 +24,10 @@ Route::prefix('{locale}')
         Route::get('/', HomeController::class)->name('home');
         Route::get('/news', NewsController::class)->name('news');
         Route::get('/category/{category:slug}', CategoryController::class)->name('category');
+
+        // Slug'lar eski saytdagi bilan bir xil, shu jumladan "hududif" yozuvi ham.
+        Route::get('/rukovodstvo', [StructureController::class, 'leadership'])->name('leadership');
+        Route::get('/hududif-filliallar', [StructureController::class, 'branches'])->name('branches');
 
         foreach (MessageType::cases() as $type) {
             Route::get("/{$type->value}", [MessageController::class, 'create'])
