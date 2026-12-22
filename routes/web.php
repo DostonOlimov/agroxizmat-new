@@ -4,9 +4,11 @@ use App\Enums\MessageType;
 use App\Http\Controllers\CategoryController;
 use App\Http\Controllers\ContentController;
 use App\Http\Controllers\DocumentController;
+use App\Http\Controllers\GalleryController;
 use App\Http\Controllers\HomeController;
 use App\Http\Controllers\MessageController;
 use App\Http\Controllers\NewsController;
+use App\Http\Controllers\ServiceController;
 use App\Http\Controllers\StructureController;
 use App\Http\Middleware\SetLocale;
 use App\Rules\UniqueContentSlug;
@@ -31,11 +33,16 @@ Route::prefix('{locale}')
         Route::get('/hududif-filliallar', [StructureController::class, 'branches'])->name('branches');
 
         Route::get('/documents', DocumentController::class)->name('documents');
+        Route::get('/service', ServiceController::class)->name('services');
+        Route::get('/album', [GalleryController::class, 'albums'])->name('albums');
+        Route::get('/album/{album}', [GalleryController::class, 'album'])->whereNumber('album')->name('album');
+        Route::get('/video', [GalleryController::class, 'videos'])->name('videos');
 
         // Eski saytda takrorlangan yoki bo'sh turgan bo'limlar.
         foreach ([
             'nd' => 'documents', 'opendata' => 'documents', 'konstituciya' => 'konunlar',
             'davxarid' => 'xaridlar', 'pryamoy' => 'xaridlar', 'sapiente_delectus' => 'paxta_nd',
+            'uslugi reestr' => 'davlat-xizmatlari',
         ] as $old => $new) {
             Route::get("/{$old}", fn () => redirect()->route('content', $new, 301));
         }

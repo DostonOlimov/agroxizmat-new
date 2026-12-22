@@ -49,10 +49,10 @@ class PublicSiteTest extends TestCase
 
     public function test_legacy_urls_keep_working(): void
     {
-        Page::factory()->create(['slug' => 'uslugi reestr']);
+        Page::factory()->create(['slug' => 'eski sahifa']);
         Page::factory()->create(['slug' => 'Center']);
 
-        $this->get('/uz-UZ/uslugi%20reestr')->assertOk();
+        $this->get('/uz-UZ/eski%20sahifa')->assertOk();
         $this->get('/uz-UZ/Center')->assertOk();
         $this->get('/uz-UZ/site/Center')->assertStatus(301)->assertRedirect('/uz-UZ/Center');
     }

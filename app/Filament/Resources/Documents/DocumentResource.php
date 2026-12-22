@@ -48,13 +48,13 @@ class DocumentResource extends Resource
                 ->helperText("Fayl yuklansa, saytda fayl ko'rsatiladi. Har bir til uchun alohida havola berish mumkin."),
             SpatieMediaLibraryFileUpload::make('file')->label('Fayl')->collection('file')
                 ->acceptedFileTypes(Document::FILE_TYPES)->rule('extensions:'.implode(',', Document::EXTENSIONS))->maxSize(10240)
-                ->helperText('PDF, Word yoki Excel, 10 MB gacha.')->columnSpanFull(),
+                ->helperText('PDF, Word, Excel yoki skaner rasmi (JPG, PNG), 10 MB gacha.')->columnSpanFull(),
             Textarea::make('description')->label('Izoh yoki shartlar')->maxLength(5000)->rows(4)->columnSpanFull()
                 // Boshqa tilda to'ldirilgan bo'lsa ($record orqali) qayta so'ralmaydi.
                 ->required(fn (Get $get, ?Document $record): bool => blank($get('file')) && blank($get('url')) && blank($record?->url) && blank($record?->description))
                 ->validationMessages(['required' => 'Fayl, havola yoki izohdan kamida bittasini kiriting.']),
             DatePicker::make('issued_on')->label('Hujjat sanasi'),
-            DatePicker::make('closes_on')->label('Muddati')->helperText("Tender va vakansiyalar uchun: shu kundan keyin arxivga o'tadi."),
+            DatePicker::make('closes_on')->label('Muddati')->helperText("Tender, vakansiya va guvohnomalar uchun: shu kundan keyin arxivga o'tadi."),
             Toggle::make('is_published')->label('Chop etilgan')->default(true),
         ]);
     }

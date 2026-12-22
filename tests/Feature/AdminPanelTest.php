@@ -6,13 +6,16 @@ use App\Filament\Resources\MenuItems\Pages\CreateMenuItem;
 use App\Filament\Resources\Pages\Pages\CreatePage;
 use App\Filament\Resources\Posts\Pages\CreatePost;
 use App\Filament\Resources\Posts\Pages\EditPost;
+use App\Models\Album;
 use App\Models\Branch;
 use App\Models\Document;
 use App\Models\Employee;
 use App\Models\MenuItem;
 use App\Models\Page;
 use App\Models\Post;
+use App\Models\ServicePrice;
 use App\Models\User;
+use App\Models\Video;
 use Database\Seeders\DatabaseSeeder;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Http\UploadedFile;
@@ -52,6 +55,9 @@ class AdminPanelTest extends TestCase
         $this->signIn();
         Post::factory()->create();
         Document::factory()->create();
+        ServicePrice::factory()->create();
+        Album::factory()->create();
+        Video::factory()->create();
         Employee::factory()->for(Branch::factory())->create();
         $this->get("/admin$path")->assertOk();
     }
@@ -63,6 +69,8 @@ class AdminPanelTest extends TestCase
             '/categories', '/categories/create', '/categories/1/edit', '/menu-items', '/menu-items/create', '/menu-items/1/edit',
             '/branches', '/branches/create', '/branches/1/edit', '/employees', '/employees/create', '/employees/1/edit',
             '/documents', '/documents/create', '/documents/1/edit', '/document-sections', '/document-sections/create', '/document-sections/1/edit',
+            '/services', '/services/create', '/services/1/edit', '/service-prices', '/service-prices/create', '/service-prices/1/edit',
+            '/albums', '/albums/create', '/albums/1/edit', '/videos', '/videos/create', '/videos/1/edit',
         ]);
     }
 

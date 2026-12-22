@@ -3,13 +3,13 @@
 namespace App\Http\Controllers;
 
 use App\Models\Branch;
-use App\Models\Document;
 use App\Models\DocumentSection;
 use App\Models\Page;
 use App\Models\Post;
+use App\Models\Service;
 use Illuminate\Contracts\View\View;
 
-/** /{til}/{slug}: filial, hujjatlar bo'limi, keyin sahifa, keyin yangilik. */
+/** /{til}/{slug}: filial, xizmat, hujjatlar bo'limi, keyin sahifa, keyin yangilik. */
 class ContentController extends Controller
 {
     public function __invoke(string $slug): View
@@ -22,9 +22,15 @@ class ContentController extends Controller
             ]);
         }
 
+        if ($service = Service::visible()->with(['prices', 'documentSection', 'normsSection'])->firstWhere('slug', $slug)) {
+            return view('site.service', [
+                'service' => $service,
+                'documents' => $service->documentSection?->is_visible ? $service->documentSection->publishedDocuments()[0] : collect(),
+            ]);
+        }
+
         if ($section = DocumentSection::visible()->firstWhere('slug', $slug)) {
-            [$closed, $open] = $section->documents()->published()->with('media')->get()
-                ->partition(fn (Document $document): bool => $document->isClosed());
+            [$open, $closed] = $section->publishedDocuments();
 
             return view('site.document-section', compact('section', 'open', 'closed'));
         }

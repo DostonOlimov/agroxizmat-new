@@ -19,7 +19,7 @@ class Document extends Model implements HasMedia
 {
     use HasFactory, HasTranslations, InteractsWithMedia, LogsChanges;
 
-    public const EXTENSIONS = ['pdf', 'doc', 'docx', 'xls', 'xlsx'];
+    public const EXTENSIONS = ['pdf', 'doc', 'docx', 'xls', 'xlsx', 'jpg', 'jpeg', 'png'];
 
     public const FILE_TYPES = [
         'application/pdf',
@@ -27,6 +27,8 @@ class Document extends Model implements HasMedia
         'application/vnd.ms-excel',
         'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
         'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
+        'image/jpeg',
+        'image/png',
     ];
 
     public array $translatable = ['title', 'description', 'url'];
