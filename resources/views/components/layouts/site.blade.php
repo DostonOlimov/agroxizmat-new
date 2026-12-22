@@ -1,0 +1,76 @@
+@props(['title' => null])
+@php
+    use App\Enums\MenuLocation;
+    use App\Models\MenuItem;
+
+    $locales = config('locales.supported');
+    $current = app()->getLocale();
+    $path = Str::after(request()->path(), $current);
+    $social = MenuItem::tree(MenuLocation::Social);
+@endphp
+<!DOCTYPE html>
+<html lang="{{ $locales[$current]['hreflang'] ?? 'uz' }}">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ $title ? $title.' — '.__('site.name') : __('site.name') }}</title>
+    @foreach ($locales as $code => $locale)
+        <link rel="alternate" hreflang="{{ $locale['hreflang'] }}" href="{{ url($code.$path) }}">
+    @endforeach
+    @vite(['resources/css/app.css', 'resources/js/app.js'])
+</head>
+<body class="flex min-h-screen flex-col bg-stone-50 text-stone-900">
+    <div class="bg-green-900 text-sm text-green-50">
+        <div class="mx-auto flex max-w-6xl flex-wrap justify-between gap-x-6 gap-y-2 px-4 py-2">
+            <nav class="flex flex-wrap gap-4">
+                @foreach (MenuItem::tree(MenuLocation::Top) as $item)
+                    <a class="hover:underline" href="{{ $item->href() }}">{{ $item->label }}</a>
+                @endforeach
+            </nav>
+            <nav class="flex flex-wrap gap-4">
+                @foreach ($locales as $code => $locale)
+                    <a href="{{ url($code.$path) }}" hreflang="{{ $locale['hreflang'] }}" @class(['hover:underline', 'font-semibold underline' => $code === $current]) @if ($code === $current) aria-current="true" @endif>{{ $locale['name'] }}</a>
+                @endforeach
+            </nav>
+        </div>
+    </div>
+    <header class="border-b border-stone-200 bg-white">
+        <div class="mx-auto max-w-6xl px-4 py-4">
+            <div class="flex flex-wrap items-center justify-between gap-4">
+            <a href="{{ route('home') }}" class="flex items-center gap-4">
+                <img src="{{ asset('logo_new.png') }}" alt="" width="64" height="64" class="rounded-full">
+                <span class="max-w-md text-lg font-semibold leading-snug">{{ __('site.name') }}</span>
+            </a>
+            <a href="{{ route('appeal') }}" class="rounded bg-green-800 px-4 py-2 font-medium text-white hover:bg-green-900">{{ __('site.send_appeal') }}</a>
+            </div>
+            <nav class="mt-4 flex flex-wrap gap-x-6 gap-y-2" aria-label="{{ __('site.menu') }}">
+                @foreach (MenuItem::tree(MenuLocation::Main) as $item)
+                    @if ($item->children->isEmpty())
+                        <a class="hover:text-green-800 hover:underline" href="{{ $item->href() }}">{{ $item->label }}</a>
+                    @else
+                        <details class="relative" name="main-menu">
+                            <summary class="cursor-pointer hover:text-green-800">{{ $item->label }}</summary>
+                            <div class="absolute left-0 z-10 mt-2 w-72 max-w-[80vw] rounded border border-stone-200 bg-white py-2 shadow-lg">
+                                @foreach ($item->children as $child)
+                                    <a class="block px-4 py-2 hover:bg-green-50" href="{{ $child->href() }}">{{ $child->label }}</a>
+                                @endforeach
+                            </div>
+                        </details>
+                    @endif
+                @endforeach
+            </nav>
+        </div>
+    </header>
+    <main class="mx-auto w-full max-w-6xl grow px-4 py-8">{{ $slot }}</main>
+    <footer class="bg-green-950 text-sm text-green-100">
+        <div class="mx-auto flex max-w-6xl flex-wrap justify-between gap-4 px-4 py-6">
+            <p>{{ date('Y') }} | {{ __('site.name') }}</p>
+            <nav class="flex gap-4">
+                @foreach ($social as $item)
+                    <a class="hover:underline" href="{{ $item->href() }}" rel="noopener">{{ $item->label }}</a>
+                @endforeach
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>

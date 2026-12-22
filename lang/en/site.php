@@ -1,0 +1,31 @@
+<?php
+
+return [
+    'name' => 'Service Center in the Agro-Industrial Complex',
+    'news' => 'News',
+    'latest_news' => 'Latest news',
+    'all_news' => 'All news',
+    'empty' => 'Nothing here yet.',
+    'not_found' => 'Page not found',
+    'home' => 'Home',
+    'menu' => 'Menu',
+    'contact' => 'Contact',
+    'appeal' => 'Submit an appeal',
+    'send_appeal' => 'Appeal to the Center',
+    'address' => '27, M-14, Tashkent, Uzbekistan',
+    'form' => [
+        'name' => 'Full name',
+        'phone' => 'Phone',
+        'email' => 'Email',
+        'address' => 'Home address',
+        'subject' => 'Subject',
+        'body' => 'Message',
+        'attachment' => 'Attach a file',
+        'attachment_hint' => 'PDF, Word, JPG or PNG, up to 10 MB',
+        'send' => 'Send',
+        'sent' => 'Your message has been received.',
+        'number' => 'Number',
+        'has_errors' => 'Your message was not sent. Correct the marked fields. If you chose a file, choose it again.',
+        'too_many' => 'Too many messages sent. Try again in an hour or call us.',
+    ],
+];

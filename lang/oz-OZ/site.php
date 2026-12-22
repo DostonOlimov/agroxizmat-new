@@ -1,0 +1,31 @@
+<?php
+
+return [
+    'name' => 'Agrosanoat majmuida xizmatlar ko‘rsatish markazi',
+    'news' => 'Yangiliklar',
+    'latest_news' => 'So‘nggi yangiliklar',
+    'all_news' => 'Barcha yangiliklar',
+    'empty' => 'Hozircha ma’lumot yo‘q.',
+    'not_found' => 'Sahifa topilmadi',
+    'home' => 'Bosh sahifa',
+    'menu' => 'Menyu',
+    'contact' => 'Aloqa',
+    'appeal' => 'Murojaat yuborish',
+    'send_appeal' => 'Markazga murojaat',
+    'address' => 'Toshkent shahri, M-14, 27-uy',
+    'form' => [
+        'name' => 'F.I.Sh.',
+        'phone' => 'Telefon',
+        'email' => 'Elektron pochta',
+        'address' => 'Yashash manzili',
+        'subject' => 'Murojaat mavzusi',
+        'body' => 'Matn',
+        'attachment' => 'Fayl biriktirish',
+        'attachment_hint' => 'PDF, Word, JPG yoki PNG, 10 MB gacha',
+        'send' => 'Yuborish',
+        'sent' => 'Xabaringiz qabul qilindi.',
+        'number' => 'Raqami',
+        'has_errors' => 'Xabar yuborilmadi. Belgilangan maydonlarni to‘g‘rilang. Fayl tanlagan bo‘lsangiz, uni qayta tanlang.',
+        'too_many' => 'Juda ko‘p xabar yuborildi. Bir soatdan keyin qayta urinib ko‘ring yoki telefon qiling.',
+    ],
+];

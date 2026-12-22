@@ -1,0 +1,5 @@
+# Yuklangan fayllar hech qachon skript sifatida bajarilmasin (eski sayt shu yo'l bilan buzilgan bo'lishi mumkin).
+<FilesMatch "(?i)\.(php\d?|phtml|phar|pl|cgi|py|sh|root|htaccess)$">
+    Require all denied
+</FilesMatch>
+Options -ExecCGI -Indexes

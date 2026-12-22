@@ -1,0 +1,42 @@
+<?php
+
+use App\Enums\MessageType;
+use App\Http\Controllers\CategoryController;
+use App\Http\Controllers\ContentController;
+use App\Http\Controllers\HomeController;
+use App\Http\Controllers\MessageController;
+use App\Http\Controllers\NewsController;
+use App\Http\Middleware\SetLocale;
+use App\Rules\UniqueContentSlug;
+use Illuminate\Support\Facades\Route;
+
+Route::get('/', fn () => redirect('/'.config('locales.default')));
+
+// Tashqi saytlardagi eski fayl havolalari (/uploads/2024/08/hujjat.pdf).
+Route::get('/uploads/{path}', fn (string $path) => redirect('/storage/uploads/'.implode('/', array_map(rawurlencode(...), explode('/', $path))), 301))
+    ->where('path', '.+');
+
+Route::prefix('{locale}')
+    ->whereIn('locale', array_keys(config('locales.supported')))
+    ->middleware(SetLocale::class)
+    ->group(function () {
+        Route::get('/', HomeController::class)->name('home');
+        Route::get('/news', NewsController::class)->name('news');
+        Route::get('/category/{category:slug}', CategoryController::class)->name('category');
+
+        foreach (MessageType::cases() as $type) {
+            Route::get("/{$type->value}", [MessageController::class, 'create'])
+                ->defaults('type', $type->value)->name($type->value);
+            Route::post("/{$type->value}", [MessageController::class, 'store'])
+                ->defaults('type', $type->value)->name("{$type->value}.store")->middleware('throttle:30,1');
+        }
+
+        // Eski saytdagi /site/{slug} manzillari.
+        Route::get('/site/{slug}', fn (string $slug) => redirect()->route('content', ['slug' => $slug], 301))
+            ->where('slug', UniqueContentSlug::PATTERN);
+
+        // Eng oxirida turishi shart: qolgan barcha manzillarni qamraydi.
+        Route::get('/{slug}', ContentController::class)
+            ->where('slug', UniqueContentSlug::PATTERN)
+            ->name('content');
+    });
