@@ -20,6 +20,7 @@ use Filament\Support\Icons\Heroicon;
 use Filament\Tables\Columns\IconColumn;
 use Filament\Tables\Columns\SpatieMediaLibraryImageColumn;
 use Filament\Tables\Columns\TextColumn;
+use Filament\Tables\Filters\TernaryFilter;
 use Filament\Tables\Table;
 use LaraZeus\SpatieTranslatable\Resources\Concerns\Translatable;
 
@@ -31,9 +32,9 @@ class EmployeeResource extends Resource
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedUserGroup;
 
-    protected static ?string $modelLabel = 'rahbar';
+    protected static ?string $modelLabel = 'xodim';
 
-    protected static ?string $pluralModelLabel = 'Rahbarlar';
+    protected static ?string $pluralModelLabel = 'Rahbar va xodimlar';
 
     protected static ?int $navigationSort = 5;
 
@@ -42,9 +43,11 @@ class EmployeeResource extends Resource
         return $schema->components([
             TextInput::make('name')->label('F.I.Sh.')->required()->maxLength(255),
             TextInput::make('position')->label('Lavozimi')->required()->maxLength(255),
-            Select::make('branch_id')->label('Filial')->placeholder('Markaz rahbariyati')
+            Select::make('branch_id')->label('Filial')->placeholder('Markaz')
                 ->relationship('branch', 'slug')
                 ->getOptionLabelFromRecordUsing(fn (Branch $record) => $record->name)->preload(),
+            Toggle::make('is_leader')->label('Markaz rahbariyatida')->default(true)->inline(false)
+                ->helperText("O'chirilsa, \"Boshqarma va bo'limlar\" sahifasida chiqadi. Filial xodimlariga ta'sir qilmaydi."),
             TextInput::make('reception')->label('Qabul kunlari')->maxLength(255),
             TextInput::make('phone')->label('Telefon')->tel()->maxLength(30),
             TextInput::make('email')->label('Email')->email()->maxLength(255),
@@ -66,6 +69,7 @@ class EmployeeResource extends Resource
                 TextColumn::make('branch.name')->label('Filial')->placeholder('Markaz'),
                 IconColumn::make('is_visible')->label("Ko'rinadi")->boolean(),
             ])
+            ->filters([TernaryFilter::make('is_leader')->label('Markaz rahbariyatida')])
             ->reorderable('sort')
             ->defaultSort('sort')
             ->recordActions([EditAction::make()]);

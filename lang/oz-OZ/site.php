@@ -15,6 +15,8 @@ return [
     'send_appeal' => 'Markazga murojaat',
     'address' => 'Toshkent shahri, M-14, 27-uy',
     'leadership' => 'Rahbariyat',
+    'departments' => 'Boshqarma va bo‘limlar',
+    'map' => 'Sayt xaritasi',
     'branches' => 'Hududiy filiallar',
     'phone' => 'Telefon',
     'email' => 'Elektron pochta',

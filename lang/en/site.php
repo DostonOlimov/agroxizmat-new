@@ -15,6 +15,8 @@ return [
     'send_appeal' => 'Appeal to the Center',
     'address' => '27, M-14, Tashkent, Uzbekistan',
     'leadership' => 'Leadership',
+    'departments' => 'Departments',
+    'map' => 'Site map',
     'branches' => 'Regional branches',
     'phone' => 'Phone',
     'email' => 'Email',

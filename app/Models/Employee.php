@@ -14,7 +14,7 @@ use Spatie\MediaLibrary\InteractsWithMedia;
 use Spatie\MediaLibrary\MediaCollections\Models\Media;
 use Spatie\Translatable\HasTranslations;
 
-#[Fillable(['branch_id', 'name', 'position', 'reception', 'phone', 'email', 'page_slug', 'is_visible', 'sort'])]
+#[Fillable(['branch_id', 'is_leader', 'name', 'position', 'reception', 'phone', 'email', 'page_slug', 'is_visible', 'sort'])]
 class Employee extends Model implements HasMedia
 {
     use HasFactory, HasTranslations, InteractsWithMedia, LogsChanges;
@@ -23,7 +23,7 @@ class Employee extends Model implements HasMedia
 
     protected function casts(): array
     {
-        return ['is_visible' => 'boolean'];
+        return ['is_leader' => 'boolean', 'is_visible' => 'boolean'];
     }
 
     #[Scope]

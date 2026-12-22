@@ -1,5 +1,5 @@
-<x-layouts.site :title="__('site.leadership')">
-    <h1 class="text-2xl font-semibold">{{ __('site.leadership') }}</h1>
+<x-layouts.site :title="$title">
+    <h1 class="text-2xl font-semibold">{{ $title }}</h1>
     <div class="mt-6 max-w-3xl space-y-6">
         @forelse ($employees as $employee)
             <x-employee-card :employee="$employee" />

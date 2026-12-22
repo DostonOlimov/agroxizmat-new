@@ -7,7 +7,7 @@
         @endif
         @if ($open->isNotEmpty())
             <x-document-list class="mt-6" :documents="$open" />
-        @else
+        @elseif (! $section->description)
             <p class="mt-6 text-stone-600">{{ __('site.empty') }}</p>
         @endif
         @if ($closed->isNotEmpty())

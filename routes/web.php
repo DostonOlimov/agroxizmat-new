@@ -9,6 +9,7 @@ use App\Http\Controllers\HomeController;
 use App\Http\Controllers\MessageController;
 use App\Http\Controllers\NewsController;
 use App\Http\Controllers\ServiceController;
+use App\Http\Controllers\SitemapController;
 use App\Http\Controllers\StructureController;
 use App\Http\Middleware\SetLocale;
 use App\Rules\UniqueContentSlug;
@@ -31,6 +32,8 @@ Route::prefix('{locale}')
         // Slug'lar eski saytdagi bilan bir xil, shu jumladan "hududif" yozuvi ham.
         Route::get('/rukovodstvo', [StructureController::class, 'leadership'])->name('leadership');
         Route::get('/hududif-filliallar', [StructureController::class, 'branches'])->name('branches');
+        Route::get('/centeroffice', [StructureController::class, 'departments'])->name('departments');
+        Route::get('/map', SitemapController::class)->name('map');
 
         Route::get('/documents', DocumentController::class)->name('documents');
         Route::get('/service', ServiceController::class)->name('services');
@@ -43,6 +46,7 @@ Route::prefix('{locale}')
             'nd' => 'documents', 'opendata' => 'documents', 'konstituciya' => 'konunlar',
             'davxarid' => 'xaridlar', 'pryamoy' => 'xaridlar', 'sapiente_delectus' => 'paxta_nd',
             'uslugi reestr' => 'davlat-xizmatlari',
+            'aboutegov' => 'e-gov', 'about2' => 'maininfo',
         ] as $old => $new) {
             Route::get("/{$old}", fn () => redirect()->route('content', $new, 301));
         }
