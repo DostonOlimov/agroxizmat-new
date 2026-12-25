@@ -30,7 +30,7 @@ class AboutSeeder extends Seeder
         'organizacionnaa-struktura' => ['#', '/taskilij-tuzulma'],
         'o-nas' => ['/about2', '/maininfo'],
         'instagram' => ['#instagram', 'https://www.instagram.com/uzagroxizmat/'],
-        '71-222-23-24' => ['#', 'tel:+998712448749'],
+        '71-222-23-24' => ['#', 'tel:+998555112332'],
     ];
 
     /** Eski menyuda hech qayerga olib bormagan bandlar. */
@@ -130,7 +130,7 @@ class AboutSeeder extends Seeder
         foreach (self::MENU_URLS as $legacyId => [$old, $new]) {
             MenuItem::where('legacy_id', $legacyId)->where('url', $old)->first()?->update([
                 'url' => $new,
-                ...(str_starts_with($new, 'tel:') ? ['label' => $this->sameLabel('+998 71 244-87-49')] : []),
+                ...(str_starts_with($new, 'tel:') ? ['label' => $this->sameLabel('+998 55 511-23-32')] : []),
             ]);
         }
 
