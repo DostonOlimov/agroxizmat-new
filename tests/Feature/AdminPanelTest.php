@@ -18,6 +18,7 @@ use App\Models\Slide;
 use App\Models\User;
 use App\Models\Video;
 use Database\Seeders\DatabaseSeeder;
+use Filament\Auth\Pages\Login;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Http\UploadedFile;
 use Illuminate\Support\Facades\Storage;
@@ -48,6 +49,18 @@ class AdminPanelTest extends TestCase
     {
         $this->get('/admin')->assertRedirect('/admin/login');
         $this->actingAs(User::factory()->create())->get('/admin')->assertForbidden();
+    }
+
+    public function test_user_with_authenticator_secret_signs_in_with_password_only(): void
+    {
+        $user = User::factory()->create()->assignRole('admin');
+        $user->saveAppAuthenticationSecret('JBSWY3DPEHPK3PXP');
+
+        Livewire::test(Login::class)
+            ->fillForm(['email' => $user->email, 'password' => 'password'])
+            ->call('authenticate')->assertHasNoFormErrors()->assertRedirect('/admin');
+
+        $this->assertAuthenticatedAs($user);
     }
 
     #[DataProvider('screens')]
