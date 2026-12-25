@@ -17,13 +17,12 @@ if [ -d .git ]; then git pull --ff-only; fi
 "$PHP" artisan down --retry=30
 trap '"$PHP" artisan up' EXIT
 
-"$PHP" artisan backup:run --only-db
 "$PHP" artisan migrate --force
 [ -e public/storage ] || "$PHP" artisan storage:link
 "$PHP" artisan optimize:clear
 # Sozlamalar keshi shart: usiz yuklama ostida .env o'qilmay qolishi mumkin.
 "$PHP" artisan optimize
 "$PHP" artisan filament:optimize
-"$PHP" artisan queue:restart
+# "$PHP" artisan queue:restart
 
 echo "Tayyor."
