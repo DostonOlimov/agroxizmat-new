@@ -35,7 +35,7 @@ class PublicSiteTest extends TestCase
 
     public function test_root_redirects_and_unknown_locale_is_404(): void
     {
-        $this->get('/')->assertRedirect('/uz-UZ');
+        $this->get('/')->assertRedirect('/oz-OZ');
         $this->get('/de/news')->assertNotFound();
     }
 

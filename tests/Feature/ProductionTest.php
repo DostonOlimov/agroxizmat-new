@@ -62,7 +62,7 @@ class ProductionTest extends TestCase
         config(['app.debug' => false]);
 
         $this->get('/ru-RU/yoq')->assertNotFound()->assertSee('Страница не найдена');
-        $this->get('/butunlay/yoq/manzil')->assertNotFound()->assertSee('Саҳифа топилмади');
+        $this->get('/butunlay/yoq/manzil')->assertNotFound()->assertSee('Sahifa topilmadi');
     }
 
     public function test_error_views_render_without_database(): void

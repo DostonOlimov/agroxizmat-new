@@ -2,7 +2,7 @@
 @php
     // Xato sahifasi bazaga murojaat qilmaydi: baza ishlamay qolganda ham ochilishi kerak.
     $locale = request()->segment(1);
-    $locale = array_key_exists((string) $locale, config('locales.supported')) ? $locale : config('locales.default');
+    $locale = array_key_exists((string) $locale, config('locales.supported')) ? $locale : config('locales.landing');
     $text = __("site.errors.{$code}", locale: $locale);
 @endphp
 <!DOCTYPE html>

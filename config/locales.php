@@ -5,6 +5,10 @@
  * mavjud havolalar buzilmasligi uchun ularni o'zgartirmang.
  */
 return [
+    // Manzilda til ko'rsatilmaganda (masalan, saytga birinchi kirishda) ochiladigan til.
+    'landing' => 'oz-OZ',
+
+    // Tarjimasi yo'q matnlar shu tilda ko'rsatiladi: asosiy tarkib shu tilda kiritilgan.
     'default' => 'uz-UZ',
 
     'supported' => [

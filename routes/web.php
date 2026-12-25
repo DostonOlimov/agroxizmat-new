@@ -19,7 +19,7 @@ use App\Http\Middleware\SetLocale;
 use App\Rules\UniqueContentSlug;
 use Illuminate\Support\Facades\Route;
 
-Route::get('/', fn () => redirect('/'.config('locales.default')));
+Route::get('/', fn () => redirect('/'.config('locales.landing')));
 
 // Tashqi saytlardagi eski fayl havolalari (/uploads/2024/08/hujjat.pdf).
 Route::get('/uploads/{path}', fn (string $path) => redirect('/storage/uploads/'.implode('/', array_map(rawurlencode(...), explode('/', $path))), 301))
