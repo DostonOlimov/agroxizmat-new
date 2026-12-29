@@ -3,6 +3,7 @@
 namespace App\Models;
 
 use App\Models\Concerns\LogsChanges;
+use App\Models\Concerns\UsesNewAlphabet;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Attributes\Scope;
 use Illuminate\Database\Eloquent\Builder;
@@ -17,7 +18,7 @@ use Spatie\Translatable\HasTranslations;
 #[Fillable(['document_section_id', 'title', 'description', 'url', 'issued_on', 'closes_on', 'is_published', 'sort'])]
 class Document extends Model implements HasMedia
 {
-    use HasFactory, HasTranslations, InteractsWithMedia, LogsChanges;
+    use HasFactory, HasTranslations, InteractsWithMedia, LogsChanges, UsesNewAlphabet;
 
     public const EXTENSIONS = ['pdf', 'doc', 'docx', 'xls', 'xlsx', 'jpg', 'jpeg', 'png'];
 

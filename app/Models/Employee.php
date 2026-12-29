@@ -3,6 +3,7 @@
 namespace App\Models;
 
 use App\Models\Concerns\LogsChanges;
+use App\Models\Concerns\UsesNewAlphabet;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Attributes\Scope;
 use Illuminate\Database\Eloquent\Builder;
@@ -17,7 +18,7 @@ use Spatie\Translatable\HasTranslations;
 #[Fillable(['branch_id', 'is_leader', 'name', 'position', 'reception', 'phone', 'email', 'page_slug', 'is_visible', 'sort'])]
 class Employee extends Model implements HasMedia
 {
-    use HasFactory, HasTranslations, InteractsWithMedia, LogsChanges;
+    use HasFactory, HasTranslations, InteractsWithMedia, LogsChanges, UsesNewAlphabet;
 
     public array $translatable = ['name', 'position', 'reception'];
 

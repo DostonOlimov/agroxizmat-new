@@ -313,6 +313,8 @@ class LegacyImporter
             'created_at' => $created->toDateTimeString(),
             'updated_at' => $updated->toDateTimeString(),
         ]);
+        // Eski alifbodagi manba bazadagi yangi alifbo bilan solishtirilishi uchun saqlashdan oldin o'giriladi.
+        method_exists($model, 'modernizeTranslations') && $model->modernizeTranslations();
         $changed = $this->hasChanges($model);
         ($isNew || $changed) && $model->save();
         $model->timestamps = true;

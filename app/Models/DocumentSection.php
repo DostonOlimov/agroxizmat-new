@@ -4,6 +4,7 @@ namespace App\Models;
 
 use App\Enums\DocumentGroup;
 use App\Models\Concerns\LogsChanges;
+use App\Models\Concerns\UsesNewAlphabet;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Attributes\Scope;
 use Illuminate\Database\Eloquent\Builder;
@@ -16,7 +17,7 @@ use Spatie\Translatable\HasTranslations;
 #[Fillable(['group', 'slug', 'title', 'description', 'is_visible', 'sort'])]
 class DocumentSection extends Model
 {
-    use HasFactory, HasTranslations, LogsChanges;
+    use HasFactory, HasTranslations, LogsChanges, UsesNewAlphabet;
 
     public array $translatable = ['title', 'description'];
 

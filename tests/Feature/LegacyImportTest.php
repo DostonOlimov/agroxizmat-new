@@ -126,6 +126,7 @@ class LegacyImportTest extends TestCase
         $this->legacyPage(1, 'about', ['uz-UZ' => 'Эски']);
         $this->legacy('post', ['id' => 5, 'slug' => 'yangilik', 'thumbnail' => '/uploads/2019/05/a.jpg']);
         $this->legacy('post_lang', ['post_id' => 5, 'language' => 'uz-UZ', 'title' => 'Янгилик']);
+        $this->legacy('post_lang', ['post_id' => 5, 'language' => 'oz-OZ', 'title' => 'Yangi bo‘lim ochildi']);
 
         $this->artisan('legacy:import')->assertSuccessful();
         $this->artisan('legacy:import')->expectsOutputToContain("o'zgarmagan: 1")->doesntExpectOutputToContain('yangilangan')->assertSuccessful();

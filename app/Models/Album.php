@@ -4,6 +4,7 @@ namespace App\Models;
 
 use App\Models\Concerns\LogsChanges;
 use App\Models\Concerns\Sortable;
+use App\Models\Concerns\UsesNewAlphabet;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
@@ -15,7 +16,7 @@ use Spatie\Translatable\HasTranslations;
 #[Fillable(['title', 'is_visible', 'sort'])]
 class Album extends Model implements HasMedia
 {
-    use HasFactory, HasTranslations, InteractsWithMedia, LogsChanges, Sortable;
+    use HasFactory, HasTranslations, InteractsWithMedia, LogsChanges, Sortable, UsesNewAlphabet;
 
     public array $translatable = ['title'];
 

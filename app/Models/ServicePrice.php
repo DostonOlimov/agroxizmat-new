@@ -3,6 +3,7 @@
 namespace App\Models;
 
 use App\Models\Concerns\LogsChanges;
+use App\Models\Concerns\UsesNewAlphabet;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
@@ -12,7 +13,7 @@ use Spatie\Translatable\HasTranslations;
 #[Fillable(['service_id', 'heading', 'name', 'unit', 'amount', 'currency', 'sort'])]
 class ServicePrice extends Model
 {
-    use HasFactory, HasTranslations, LogsChanges;
+    use HasFactory, HasTranslations, LogsChanges, UsesNewAlphabet;
 
     /** Saytdagi nomlari: lang/{til}/site.php, currencies. */
     public const CURRENCIES = ['UZS' => 'söm', 'USD' => 'AQŞ dollari'];

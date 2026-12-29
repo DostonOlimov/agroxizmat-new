@@ -4,6 +4,7 @@ namespace App\Models;
 
 use App\Enums\Region;
 use App\Models\Concerns\LogsChanges;
+use App\Models\Concerns\UsesNewAlphabet;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Attributes\Scope;
 use Illuminate\Database\Eloquent\Builder;
@@ -18,7 +19,7 @@ use Spatie\Translatable\HasTranslations;
 #[Fillable(['region', 'slug', 'name', 'address', 'working_hours', 'phone', 'email', 'latitude', 'longitude', 'is_visible', 'sort'])]
 class Branch extends Model implements HasMedia
 {
-    use HasFactory, HasTranslations, InteractsWithMedia, LogsChanges;
+    use HasFactory, HasTranslations, InteractsWithMedia, LogsChanges, UsesNewAlphabet;
 
     /** public/images/branches ichidagi suratlar soni. */
     private const FIELD_PHOTOS = 4;

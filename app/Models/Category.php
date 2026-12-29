@@ -3,6 +3,7 @@
 namespace App\Models;
 
 use App\Models\Concerns\LogsChanges;
+use App\Models\Concerns\UsesNewAlphabet;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
@@ -12,7 +13,7 @@ use Spatie\Translatable\HasTranslations;
 #[Fillable(['slug', 'name', 'description', 'is_visible', 'sort'])]
 class Category extends Model
 {
-    use HasFactory, HasTranslations, LogsChanges;
+    use HasFactory, HasTranslations, LogsChanges, UsesNewAlphabet;
 
     public array $translatable = ['name', 'description'];
 

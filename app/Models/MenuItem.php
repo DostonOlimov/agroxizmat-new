@@ -5,6 +5,7 @@ namespace App\Models;
 use App\Enums\MenuLocation;
 use App\Models\Concerns\HasLocalizedUrl;
 use App\Models\Concerns\LogsChanges;
+use App\Models\Concerns\UsesNewAlphabet;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Collection;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
@@ -16,7 +17,7 @@ use Spatie\Translatable\HasTranslations;
 #[Fillable(['location', 'parent_id', 'label', 'url', 'is_visible', 'sort'])]
 class MenuItem extends Model
 {
-    use HasFactory, HasLocalizedUrl, HasTranslations, LogsChanges;
+    use HasFactory, HasLocalizedUrl, HasTranslations, LogsChanges, UsesNewAlphabet;
 
     /** Ichki yo'l, langar, http(s), tel yoki mailto; javascript: va //host rad etiladi. */
     public const URL_PATTERN = '~^(#.*|/(?!/).*|https?://.+|tel:.+|mailto:.+)$~i';
