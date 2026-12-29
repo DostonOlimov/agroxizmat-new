@@ -15,7 +15,7 @@ return [
             [
                 'title' => [
                     'uz-UZ' => 'Ўзбекистон Республикаси Конституцияси',
-                    'oz-OZ' => 'O‘zbekiston Respublikasi Konstitutsiyasi',
+                    'oz-OZ' => 'Özbekiston Respublikasi Konstitutsiyasi',
                     'ru-RU' => 'Конституция Республики Узбекистан',
                     'en' => 'Constitution of the Republic of Uzbekistan',
                 ],
@@ -28,7 +28,7 @@ return [
             [
                 'title' => [
                     'uz-UZ' => 'Техник жиҳатдан тартибга солиш тўғрисида (2023 йил 27 февраль, ЎРҚ-819)',
-                    'oz-OZ' => 'Texnik jihatdan tartibga solish to‘g‘risida (2023 yil 27 fevral, O‘RQ-819)',
+                    'oz-OZ' => 'Texnik jihatdan tartibga soliş töğrisida (2023 yil 27 fevral, ÖRQ-819)',
                     'ru-RU' => 'О техническом регулировании (27 февраля 2023 года, ЗРУ-819)',
                     'en' => 'On technical regulation (27 February 2023, No. ZRU-819)',
                 ],
@@ -39,7 +39,7 @@ return [
             [
                 'title' => [
                     'uz-UZ' => 'Стандартлаштириш тўғрисида (2022 йил 3 ноябрь, ЎРҚ-800)',
-                    'oz-OZ' => 'Standartlashtirish to‘g‘risida (2022 yil 3 noyabr, O‘RQ-800)',
+                    'oz-OZ' => 'Standartlaştiriş töğrisida (2022 yil 3 noyabr, ÖRQ-800)',
                     'ru-RU' => 'О стандартизации (3 ноября 2022 года, ЗРУ-800)',
                     'en' => 'On standardization (3 November 2022, No. ZRU-800)',
                 ],
@@ -50,7 +50,7 @@ return [
             [
                 'title' => [
                     'uz-UZ' => 'Метрология тўғрисида (2020 йил 7 апрель, ЎРҚ-614)',
-                    'oz-OZ' => 'Metrologiya to‘g‘risida (2020 yil 7 aprel, O‘RQ-614)',
+                    'oz-OZ' => 'Metrologiya töğrisida (2020 yil 7 aprel, ÖRQ-614)',
                     'ru-RU' => 'О метрологии (7 апреля 2020 года, ЗРУ-614)',
                     'en' => 'On metrology (7 April 2020, No. ZRU-614)',
                 ],
@@ -61,7 +61,7 @@ return [
             [
                 'title' => [
                     'uz-UZ' => 'Жисмоний ва юридик шахсларнинг мурожаатлари тўғрисида',
-                    'oz-OZ' => 'Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida',
+                    'oz-OZ' => 'Jismoniy va yuridik şaxslarning murojaatlari töğrisida',
                     'ru-RU' => 'Об обращениях физических и юридических лиц',
                     'en' => 'On appeals of individuals and legal entities',
                 ],
@@ -72,7 +72,7 @@ return [
             [
                 'title' => [
                     'uz-UZ' => 'Электрон ҳукумат тўғрисида',
-                    'oz-OZ' => 'Elektron hukumat to‘g‘risida',
+                    'oz-OZ' => 'Elektron hukumat töğrisida',
                     'ru-RU' => 'Об электронном правительстве',
                     'en' => 'On electronic government',
                 ],
@@ -95,7 +95,7 @@ return [
             [
                 'title' => [
                     'uz-UZ' => 'Ўзбекистон Республикаси Вазирлар Маҳкамаси ҳузуридаги Агросаноат мажмуи устидан назорат қилиш инспекцияси фаолиятини ташкил этиш чора-тадбирлари тўғрисида',
-                    'oz-OZ' => 'O‘zbekiston Respublikasi Vazirlar Mahkamasi huzuridagi Agrosanoat majmui ustidan nazorat qilish inspeksiyasi faoliyatini tashkil etish chora-tadbirlari to‘g‘risida',
+                    'oz-OZ' => 'Özbekiston Respublikasi Vazirlar Mahkamasi huzuridagi Agrosanoat majmui ustidan nazorat qiliş inspeksiyasi faoliyatini taşkil etiş çora-tadbirlari töğrisida',
                     'ru-RU' => 'О мерах по организации деятельности Инспекции по контролю за агропромышленным комплексом при Кабинете Министров Республики Узбекистан',
                 ],
                 'url' => [
@@ -107,7 +107,7 @@ return [
             [
                 'title' => [
                     'uz-UZ' => '«Рақамли Ўзбекистон—2030» стратегиясини тасдиқлаш ва уни самарали амалга ошириш чора-тадбирлари тўғрисида',
-                    'oz-OZ' => '«Raqamli O‘zbekiston—2030» strategiyasini tasdiqlash va uni samarali amalga oshirish chora-tadbirlari to‘g‘risida',
+                    'oz-OZ' => '«Raqamli Özbekiston—2030» strategiyasini tasdiqlaş va uni samarali amalga oşiriş çora-tadbirlari töğrisida',
                     'ru-RU' => 'Об утверждении Стратегии «Цифровой Узбекистан-2030» и мерах по ее эффективной реализации',
                 ],
                 'url' => [
@@ -119,7 +119,7 @@ return [
             [
                 'title' => [
                     'uz-UZ' => 'Янги Ўзбекистон маъмурий ислоҳотларини амалга ошириш чора-тадбирлари тўғрисида',
-                    'oz-OZ' => 'Yangi O‘zbekiston ma’muriy islohotlarini amalga oshirish chora-tadbirlari to‘g‘risida',
+                    'oz-OZ' => 'Yangi Özbekiston ma’muriy islohotlarini amalga oşiriş çora-tadbirlari töğrisida',
                     'ru-RU' => 'О мерах по реализации административных реформ Нового Узбекистана',
                 ],
                 'url' => [
@@ -131,7 +131,7 @@ return [
             [
                 'title' => [
                     'uz-UZ' => 'Республика ижро этувчи ҳокимият органлари фаолиятини самарали йўлга қўйишга доир биринчи навбатдаги ташкилий чора-тадбирлар тўғрисида',
-                    'oz-OZ' => 'Respublika ijro etuvchi hokimiyat organlari faoliyatini samarali yo‘lga qo‘yishga doir birinchi navbatdagi tashkiliy chora-tadbirlar to‘g‘risida',
+                    'oz-OZ' => 'Respublika ijro etuvçi hokimiyat organlari faoliyatini samarali yölga qöyişga doir birinçi navbatdagi taşkiliy çora-tadbirlar töğrisida',
                     'ru-RU' => 'О первоочередных организационных мерах по эффективному налаживанию деятельности республиканских органов исполнительной власти',
                 ],
                 'url' => [
@@ -143,7 +143,7 @@ return [
             [
                 'title' => [
                     'uz-UZ' => 'Маъмурий ислоҳотлар доирасида қишлоқ хўжалиги ва озиқ-овқат соҳасида давлат бошқарувини самарали ташкил қилиш чора-тадбирлари тўғрисида',
-                    'oz-OZ' => 'Ma’muriy islohotlar doirasida qishloq xo‘jaligi va oziq-ovqat sohasida davlat boshqaruvini samarali tashkil qilish chora-tadbirlari to‘g‘risida',
+                    'oz-OZ' => 'Ma’muriy islohotlar doirasida qişloq xöjaligi va oziq-ovqat sohasida davlat boşqaruvini samarali taşkil qiliş çora-tadbirlari töğrisida',
                     'ru-RU' => 'О мерах по эффективной организации государственного управления в сельскохозяйственной и продовольственной сфере в рамках административных реформ',
                 ],
                 'url' => [
@@ -167,7 +167,7 @@ return [
             [
                 'title' => [
                     'uz-UZ' => 'Ўзбекистон Республикаси Вазирлар Маҳкамаси ҳузуридаги Агросаноат мажмуи устидан назорат қилиш инспекцияси фаолиятини тартибга солувчи норматив-ҳуқуқий ҳужжатларни тасдиқлаш тўғрисида',
-                    'oz-OZ' => 'O‘zbekiston Respublikasi Vazirlar Mahkamasi huzuridagi Agrosanoat majmui ustidan nazorat qilish inspeksiyasi faoliyatini tartibga soluvchi normativ-huquqiy hujjatlarni tasdiqlash to‘g‘risida',
+                    'oz-OZ' => 'Özbekiston Respublikasi Vazirlar Mahkamasi huzuridagi Agrosanoat majmui ustidan nazorat qiliş inspeksiyasi faoliyatini tartibga soluvçi normativ-huquqiy hujjatlarni tasdiqlaş töğrisida',
                     'ru-RU' => 'Об утверждении нормативно-правовых актов, регулирующих деятельность Инспекции по контролю за агропромышленным комплексом при Кабинете министров Республики Узбекистан',
                 ],
                 'url' => [
@@ -179,7 +179,7 @@ return [
             [
                 'title' => [
                     'uz-UZ' => 'Ғалла етиштирувчи хўжаликлар ва корхоналардан сотиб олинадиган донни сақлаш соҳасидаги айрим норматив-ҳуқуқий ҳужжатларни тасдиқлаш тўғрисида',
-                    'oz-OZ' => 'G‘alla yetishtiruvchi xo‘jaliklar va korxonalardan sotib olinadigan donni saqlash sohasidagi ayrim normativ-huquqiy hujjatlarni tasdiqlash to‘g‘risida',
+                    'oz-OZ' => 'Ğalla yetiştiruvçi xöjaliklar va korxonalardan sotib olinadigan donni saqlaş sohasidagi ayrim normativ-huquqiy hujjatlarni tasdiqlaş töğrisida',
                     'ru-RU' => 'Об утверждении ряда нормативно-правовых актов в области хранения зерна, закупаемого у зерноводческих хозяйств и предприятий',
                 ],
                 'url' => [
@@ -191,7 +191,7 @@ return [
             [
                 'title' => [
                     'uz-UZ' => 'Қишлоқ хўжалиги экинлари уруғларини сертификатлаш ва навдорлигини баҳолаш бўйича давлат хизматлари кўрсатишни такомиллаштириш тўғрисида',
-                    'oz-OZ' => 'Qishloq xo‘jaligi ekinlari urug‘larini sertifikatlash va navdorligini baholash bo‘yicha davlat xizmatlari ko‘rsatishni takomillashtirish to‘g‘risida',
+                    'oz-OZ' => 'Qişloq xöjaligi ekinlari uruğlarini sertifikatlaş va navdorligini baholaş böyiça davlat xizmatlari körsatişni takomillaştiriş töğrisida',
                     'ru-RU' => 'О совершенствовании оказания государственных услуг по сертификации семян сельскохозяйственных культур и оценке их продуктивности',
                 ],
                 'url' => [
@@ -203,7 +203,7 @@ return [
             [
                 'title' => [
                     'uz-UZ' => 'Давлат муассасалари ва давлат иштирокидаги корхоналарни қайта ташкил этиш ва тугатишнинг қўшимча чора-тадбирлари тўғрисида',
-                    'oz-OZ' => 'Davlat muassasalari va davlat ishtirokidagi korxonalarni qayta tashkil etish va tugatishning qo‘shimcha chora-tadbirlari to‘g‘risida',
+                    'oz-OZ' => 'Davlat muassasalari va davlat iştirokidagi korxonalarni qayta taşkil etiş va tugatişning qöşimça çora-tadbirlari töğrisida',
                     'ru-RU' => 'О дополнительных мерах по реорганизации и ликвидации государственных учреждений и предприятий с государственным участием',
                 ],
                 'url' => [
@@ -215,7 +215,7 @@ return [
             [
                 'title' => [
                     'uz-UZ' => 'Қишлоқ хўжалиги, мелиорация ва йўл-қурилиш техникаларидан фойдаланиш соҳасида давлат хизматлари кўрсатиш тизимини такомиллаштириш чора-тадбирлари тўғрисида',
-                    'oz-OZ' => 'Qishloq xo‘jaligi, melioratsiya va yo‘l-qurilish texnikalaridan foydalanish sohasida davlat xizmatlari ko‘rsatish tizimini takomillashtirish chora-tadbirlari to‘g‘risida',
+                    'oz-OZ' => 'Qişloq xöjaligi, melioratsiya va yöl-quriliş texnikalaridan foydalaniş sohasida davlat xizmatlari körsatiş tizimini takomillaştiriş çora-tadbirlari töğrisida',
                     'ru-RU' => 'Об утверждении положения о мерах по совершенствованию системы предоставления государственных услуг в сфере использования сельскохозяйственной, мелиоративной и дорожно-строительной техники',
                 ],
                 'url' => [
@@ -231,43 +231,43 @@ return [
         'group' => 'normative',
         'title' => [
             'uz-UZ' => 'Пахта ва пахта маҳсулотларини сертификатлаштириш бўйича меъёрий ҳужжатлар',
-            'oz-OZ' => 'Paxta va paxta mahsulotlarini sertifikatlashtirish bo‘yicha me’yoriy hujjatlar',
+            'oz-OZ' => 'Paxta va paxta mahsulotlarini sertifikatlaştiriş böyiça me’yoriy hujjatlar',
             'ru-RU' => 'Нормативные документы по сертификации хлопка и хлопкопродуктов',
             'en' => 'Normative documents for certification of cotton and cotton products',
         ],
         'documents' => [
             [
                 'title' => [
-                    'uz-UZ' => 'O‘z DSt 596:2014. Техник чигит. Техникавий шартлар',
-                    'oz-OZ' => 'O‘z DSt 596:2014. Texnik chigit. Texnikaviy shartlar',
+                    'uz-UZ' => 'Öz DSt 596:2014. Техник чигит. Техникавий шартлар',
+                    'oz-OZ' => 'Öz DSt 596:2014. Texnik çigit. Texnikaviy şartlar',
                 ],
                 'file' => '/uploads/2019/08/tehnik-cigit.pdf',
             ],
             [
                 'title' => [
-                    'uz-UZ' => 'O‘z DSt 604:2001. Пахта толаси. Техникавий шартлар',
-                    'oz-OZ' => 'O‘z DSt 604:2001. Paxta tolasi. Texnikaviy shartlar',
+                    'uz-UZ' => 'Öz DSt 604:2001. Пахта толаси. Техникавий шартлар',
+                    'oz-OZ' => 'Öz DSt 604:2001. Paxta tolasi. Texnikaviy şartlar',
                 ],
                 'file' => '/uploads/2019/08/pahta-tolasi.pdf',
             ],
             [
                 'title' => [
-                    'uz-UZ' => 'O‘z DSt 615:2008. Пахта. Техникавий шартлар',
-                    'oz-OZ' => 'O‘z DSt 615:2008. Paxta. Texnikaviy shartlar',
+                    'uz-UZ' => 'Öz DSt 615:2008. Пахта. Техникавий шартлар',
+                    'oz-OZ' => 'Öz DSt 615:2008. Paxta. Texnikaviy şartlar',
                 ],
                 'file' => '/uploads/2019/08/pahta.pdf',
             ],
             [
                 'title' => [
-                    'uz-UZ' => 'O‘z DSt 645:2010. Пахта момиғи. Техникавий шартлар',
-                    'oz-OZ' => 'O‘z DSt 645:2010. Paxta momig‘i. Texnikaviy shartlar',
+                    'uz-UZ' => 'Öz DSt 645:2010. Пахта момиғи. Техникавий шартлар',
+                    'oz-OZ' => 'Öz DSt 645:2010. Paxta momiği. Texnikaviy şartlar',
                 ],
                 'file' => '/uploads/2019/08/pahta-momigi.pdf',
             ],
             [
                 'title' => [
-                    'uz-UZ' => 'O‘z DSt 841:2011. Пахта толаси, момиғи, улюк ва калта момиғи аралаш чиқиндилари',
-                    'oz-OZ' => 'O‘z DSt 841:2011. Paxta tolasi, momig‘i, ulyuk va kalta momig‘i aralash chiqindilari',
+                    'uz-UZ' => 'Öz DSt 841:2011. Пахта толаси, момиғи, улюк ва калта момиғи аралаш чиқиндилари',
+                    'oz-OZ' => 'Öz DSt 841:2011. Paxta tolasi, momiği, ulyuk va kalta momiği aralaş çiqindilari',
                 ],
                 'file' => '/uploads/2019/08/pahta-tolasi-zojlas.pdf',
             ],
@@ -278,43 +278,43 @@ return [
         'group' => 'normative',
         'title' => [
             'uz-UZ' => 'Дон ва дон маҳсулотларини сертификатлаштириш бўйича меъёрий ҳужжатлар',
-            'oz-OZ' => 'Don va don mahsulotlarini sertifikatlashtirish bo‘yicha me’yoriy hujjatlar',
+            'oz-OZ' => 'Don va don mahsulotlarini sertifikatlaştiriş böyiça me’yoriy hujjatlar',
             'ru-RU' => 'Нормативные документы по сертификации зерна и зернопродуктов',
             'en' => 'Normative documents for certification of grain and grain products',
         ],
         'documents' => [
             [
                 'title' => [
-                    'uz-UZ' => 'O‘z DSt 880:2015. Буғдой. Тайёрлаш ва етказиб беришдаги талаблар',
-                    'oz-OZ' => 'O‘z DSt 880:2015. Bug‘doy. Tayyorlash va yetkazib berishdagi talablar',
+                    'uz-UZ' => 'Öz DSt 880:2015. Буғдой. Тайёрлаш ва етказиб беришдаги талаблар',
+                    'oz-OZ' => 'Öz DSt 880:2015. Buğdoy. Tayyorlaş va yetkazib berişdagi talablar',
                 ],
                 'file' => '/uploads/2019/08/ozdst8802015.pdf',
             ],
             [
                 'title' => [
-                    'uz-UZ' => 'O‘z DSt 992:2018. Макарон маҳсулотлари. Умумий техникавий шартлар',
-                    'oz-OZ' => 'O‘z DSt 992:2018. Makaron mahsulotlari. Umumiy texnikaviy shartlar',
+                    'uz-UZ' => 'Öz DSt 992:2018. Макарон маҳсулотлари. Умумий техникавий шартлар',
+                    'oz-OZ' => 'Öz DSt 992:2018. Makaron mahsulotlari. Umumiy texnikaviy şartlar',
                 ],
                 'file' => '/uploads/2019/08/ozdst9922018.pdf',
             ],
             [
                 'title' => [
-                    'uz-UZ' => 'O‘z DSt 1313:2009. Новвойлик буғдой уни. Умумий техникавий шартлар',
-                    'oz-OZ' => 'O‘z DSt 1313:2009. Novvoylik bug‘doy uni. Umumiy texnikaviy shartlar',
+                    'uz-UZ' => 'Öz DSt 1313:2009. Новвойлик буғдой уни. Умумий техникавий шартлар',
+                    'oz-OZ' => 'Öz DSt 1313:2009. Novvoylik buğdoy uni. Umumiy texnikaviy şartlar',
                 ],
                 'file' => '/uploads/2019/08/ozdst13132009.pdf',
             ],
             [
                 'title' => [
-                    'uz-UZ' => 'O‘z DSt 3051:2015. Гуруч кукуни. Техникавий шартлар',
-                    'oz-OZ' => 'O‘z DSt 3051:2015. Guruch kukuni. Texnikaviy shartlar',
+                    'uz-UZ' => 'Öz DSt 3051:2015. Гуруч кукуни. Техникавий шартлар',
+                    'oz-OZ' => 'Öz DSt 3051:2015. Guruç kukuni. Texnikaviy şartlar',
                 ],
                 'file' => '/uploads/2019/08/ozdst30512015.pdf',
             ],
             [
                 'title' => [
-                    'uz-UZ' => 'O‘z DSt 1722:2015. Дондан қайта ишланган маҳсулотлар. Қадоқлаш, ёрлиқлаш, транспортда ташиш ва сақлаш',
-                    'oz-OZ' => 'O‘z DSt 1722:2015. Dondan qayta ishlangan mahsulotlar. Qadoqlash, yorliqlash, transportda tashish va saqlash',
+                    'uz-UZ' => 'Öz DSt 1722:2015. Дондан қайта ишланган маҳсулотлар. Қадоқлаш, ёрлиқлаш, транспортда ташиш ва сақлаш',
+                    'oz-OZ' => 'Öz DSt 1722:2015. Dondan qayta işlangan mahsulotlar. Qadoqlaş, yorliqlaş, transportda taşiş va saqlaş',
                 ],
                 'file' => '/uploads/2019/08/ozdst17222015.pdf',
             ],
@@ -325,7 +325,7 @@ return [
         'group' => 'normative',
         'title' => [
             'uz-UZ' => 'Қишлоқ хўжалиги экинлари уруғларини сертификатлаштириш бўйича меъёрий ҳужжатлар',
-            'oz-OZ' => 'Qishloq xo‘jaligi ekinlari urug‘larini sertifikatlashtirish bo‘yicha me’yoriy hujjatlar',
+            'oz-OZ' => 'Qişloq xöjaligi ekinlari uruğlarini sertifikatlaştiriş böyiça me’yoriy hujjatlar',
             'ru-RU' => 'Нормативные документы по сертификации семян сельскохозяйственных культур',
             'en' => 'Normative documents for certification of seeds of agricultural crops',
         ],
@@ -444,7 +444,7 @@ return [
             [
                 'title' => [
                     'uz-UZ' => '2023 йилда амалга оширилган ишлар тўғрисида маълумот',
-                    'oz-OZ' => '2023 yilda amalga oshirilgan ishlar to‘g‘risida ma’lumot',
+                    'oz-OZ' => '2023 yilda amalga oşirilgan işlar töğrisida ma’lumot',
                     'ru-RU' => 'Справка о деятельности Центра за 2023 год',
                     'en' => 'Report on the work done in 2023',
                 ],
@@ -480,7 +480,7 @@ return [
             [
                 'title' => [
                     'uz-UZ' => '2022 йил январь–сентябрь ойларида кўрсатилган хизматлар',
-                    'oz-OZ' => '2022 yil yanvar–sentyabr oylarida ko‘rsatilgan xizmatlar',
+                    'oz-OZ' => '2022 yil yanvar–sentyabr oylarida körsatilgan xizmatlar',
                     'ru-RU' => 'Услуги, оказанные за январь–сентябрь 2022 года',
                     'en' => 'Services provided in January–September 2022',
                 ],
@@ -519,7 +519,7 @@ return [
             [
                 'title' => [
                     'uz-UZ' => '2025 йил учун харидлар режаси',
-                    'oz-OZ' => '2025 yil uchun xaridlar rejasi',
+                    'oz-OZ' => '2025 yil uçun xaridlar rejasi',
                     'ru-RU' => 'План закупок на 2025 год',
                     'en' => 'Procurement plan for 2025',
                 ],
@@ -528,7 +528,7 @@ return [
             [
                 'title' => [
                     'uz-UZ' => '2024 йил учун харидлар режаси',
-                    'oz-OZ' => '2024 yil uchun xaridlar rejasi',
+                    'oz-OZ' => '2024 yil uçun xaridlar rejasi',
                     'ru-RU' => 'План закупок на 2024 год',
                     'en' => 'Procurement plan for 2024',
                 ],
@@ -553,7 +553,7 @@ return [
             [
                 'title' => [
                     'uz-UZ' => '2023 йил учун харидлар режаси',
-                    'oz-OZ' => '2023 yil uchun xaridlar rejasi',
+                    'oz-OZ' => '2023 yil uçun xaridlar rejasi',
                     'ru-RU' => 'План закупок на 2023 год',
                     'en' => 'Procurement plan for 2023',
                 ],
@@ -570,7 +570,7 @@ return [
             [
                 'title' => [
                     'uz-UZ' => '2022 йил учун харидлар режаси',
-                    'oz-OZ' => '2022 yil uchun xaridlar rejasi',
+                    'oz-OZ' => '2022 yil uçun xaridlar rejasi',
                     'ru-RU' => 'План закупок на 2022 год',
                     'en' => 'Procurement plan for 2022',
                 ],
@@ -579,7 +579,7 @@ return [
             [
                 'title' => [
                     'uz-UZ' => 'Тўғридан-тўғри харидлар (хизматлар)',
-                    'oz-OZ' => 'To‘g‘ridan-to‘g‘ri xaridlar (xizmatlar)',
+                    'oz-OZ' => 'Töğridan-töğri xaridlar (xizmatlar)',
                     'ru-RU' => 'Прямые закупки (услуги)',
                     'en' => 'Direct purchases (services)',
                 ],
@@ -600,7 +600,7 @@ return [
             [
                 'title' => [
                     'uz-UZ' => '2024 йил учун бизнес-режа',
-                    'oz-OZ' => '2024 yil uchun biznes-reja',
+                    'oz-OZ' => '2024 yil uçun biznes-reja',
                     'ru-RU' => 'Бизнес-план на 2024 год',
                     'en' => 'Business plan for 2024',
                 ],
@@ -609,7 +609,7 @@ return [
             [
                 'title' => [
                     'uz-UZ' => '2023 йил учун бизнес-режа',
-                    'oz-OZ' => '2023 yil uchun biznes-reja',
+                    'oz-OZ' => '2023 yil uçun biznes-reja',
                     'ru-RU' => 'Бизнес-план на 2023 год',
                     'en' => 'Business plan for 2023',
                 ],
@@ -627,7 +627,7 @@ return [
             [
                 'title' => [
                     'uz-UZ' => '2022 йил учун бизнес-режа',
-                    'oz-OZ' => '2022 yil uchun biznes-reja',
+                    'oz-OZ' => '2022 yil uçun biznes-reja',
                     'ru-RU' => 'Бизнес-план на 2022 год',
                     'en' => 'Business plan for 2022',
                 ],
@@ -636,7 +636,7 @@ return [
             [
                 'title' => [
                     'uz-UZ' => 'Бизнес-режа бажарилиши кўрсаткичлари, 2021 йил',
-                    'oz-OZ' => 'Biznes-reja bajarilishi ko‘rsatkichlari, 2021 yil',
+                    'oz-OZ' => 'Biznes-reja bajarilişi körsatkiçlari, 2021 yil',
                     'ru-RU' => 'Показатели выполнения бизнес-плана за 2021 год',
                     'en' => 'Business plan performance indicators for 2021',
                 ],
@@ -645,7 +645,7 @@ return [
             [
                 'title' => [
                     'uz-UZ' => '2021 йил учун бизнес-режа',
-                    'oz-OZ' => '2021 yil uchun biznes-reja',
+                    'oz-OZ' => '2021 yil uçun biznes-reja',
                     'ru-RU' => 'Бизнес-план на 2021 год',
                     'en' => 'Business plan for 2021',
                 ],
@@ -658,7 +658,7 @@ return [
         'group' => 'activity',
         'title' => [
             'uz-UZ' => 'Иш режалари',
-            'oz-OZ' => 'Ish rejalari',
+            'oz-OZ' => 'Iş rejalari',
             'ru-RU' => 'Планы работы',
             'en' => 'Work plans',
         ],
@@ -666,7 +666,7 @@ return [
             [
                 'title' => [
                     'uz-UZ' => '2024 йил I ярим йиллиги учун иш режаси',
-                    'oz-OZ' => '2024 yil I yarim yilligi uchun ish rejasi',
+                    'oz-OZ' => '2024 yil I yarim yilligi uçun iş rejasi',
                     'ru-RU' => 'План работы на I полугодие 2024 года',
                     'en' => 'Work plan for the first half of 2024',
                 ],
@@ -675,7 +675,7 @@ return [
             [
                 'title' => [
                     'uz-UZ' => '2022 йил учун иш режаси',
-                    'oz-OZ' => '2022 yil uchun ish rejasi',
+                    'oz-OZ' => '2022 yil uçun iş rejasi',
                     'ru-RU' => 'План работы на 2022 год',
                     'en' => 'Work plan for 2022',
                 ],
@@ -684,7 +684,7 @@ return [
             [
                 'title' => [
                     'uz-UZ' => '2022 йил учун молиявий-иқтисодий кўрсаткичлар режаси',
-                    'oz-OZ' => '2022 yil uchun moliyaviy-iqtisodiy ko‘rsatkichlar rejasi',
+                    'oz-OZ' => '2022 yil uçun moliyaviy-iqtisodiy körsatkiçlar rejasi',
                     'ru-RU' => 'План финансово-экономических показателей на 2022 год',
                     'en' => 'Plan of financial and economic indicators for 2022',
                 ],
@@ -697,7 +697,7 @@ return [
         'group' => 'activity',
         'title' => [
             'uz-UZ' => 'Коррупцияга қарши курашиш',
-            'oz-OZ' => 'Korrupsiyaga qarshi kurashish',
+            'oz-OZ' => 'Korrupsiyaga qarşi kuraşiş',
             'ru-RU' => 'Противодействие коррупции',
             'en' => 'Anti-corruption',
         ],
@@ -705,91 +705,91 @@ return [
             [
                 'title' => [
                     'uz-UZ' => 'Ўзбекистон Республикаси Вазирлар Маҳкамаси ҳузуридаги Агросаноат мажмуи устидан назорат қилиш инспекциясининг коррупцияга қарши курашиш сиёсати',
-                    'oz-OZ' => 'O‘zbekiston Respublikasi Vazirlar Mahkamasi huzuridagi Agrosanoat majmui ustidan nazorat qilish inspeksiyasining korrupsiyaga qarshi kurashish siyosati',
+                    'oz-OZ' => 'Özbekiston Respublikasi Vazirlar Mahkamasi huzuridagi Agrosanoat majmui ustidan nazorat qiliş inspeksiyasining korrupsiyaga qarşi kuraşiş siyosati',
                 ],
                 'file' => '/uploads/2022/07/file1.pdf',
             ],
             [
                 'title' => [
                     'uz-UZ' => 'Ўзбекистон Республикаси Вазирлар Маҳкамаси ҳузуридаги Агросаноат мажмуи устидан назорат қилиш инспекцияси ва унинг ҳудудий бўлинмалари томонидан ходимлар билан тузиладиган меҳнат шартномаларига киритиш учун коррупцияга қарши қоидалар (коррупцияга қарши шартлар)нинг мазмуни бўйича асосий шартлар',
-                    'oz-OZ' => 'O‘zbekiston Respublikasi Vazirlar Mahkamasi huzuridagi Agrosanoat majmui ustidan nazorat qilish inspeksiyasi va uning hududiy bo‘linmalari tomonidan xodimlar bilan tuziladigan mehnat shartnomalariga kiritish uchun korrupsiyaga qarshi qoidalar (korrupsiyaga qarshi shartlar)ning mazmuni bo‘yicha asosiy shartlar',
+                    'oz-OZ' => 'Özbekiston Respublikasi Vazirlar Mahkamasi huzuridagi Agrosanoat majmui ustidan nazorat qiliş inspeksiyasi va uning hududiy bölinmalari tomonidan xodimlar bilan tuziladigan mehnat şartnomalariga kiritiş uçun korrupsiyaga qarşi qoidalar (korrupsiyaga qarşi şartlar)ning mazmuni böyiça asosiy şartlar',
                 ],
                 'file' => '/uploads/2022/07/file2.pdf',
             ],
             [
                 'title' => [
                     'uz-UZ' => 'Ўзбекистон Республикаси Вазирлар Маҳкамаси ҳузуридаги Агросаноат мажмуи устидан назорат қилиш инспекцияси ва унинг ҳудудий бўлинмалари томонидан контрагентлар билан тузиладиган шартномаларга киритиш учун коррупцияга қарши қоидаларнинг (коррупцияга қарши курашиш шартлари) мазмуни бўйича асосий шартлар',
-                    'oz-OZ' => 'O‘zbekiston Respublikasi Vazirlar Mahkamasi huzuridagi Agrosanoat majmui ustidan nazorat qilish inspeksiyasi va uning hududiy bo‘linmalari tomonidan kontragentlar bilan tuziladigan shartnomalarga kiritish uchun korrupsiyaga qarshi qoidalarning (korrupsiyaga qarshi kurashish shartlari) mazmuni bo‘yicha asosiy shartlar',
+                    'oz-OZ' => 'Özbekiston Respublikasi Vazirlar Mahkamasi huzuridagi Agrosanoat majmui ustidan nazorat qiliş inspeksiyasi va uning hududiy bölinmalari tomonidan kontragentlar bilan tuziladigan şartnomalarga kiritiş uçun korrupsiyaga qarşi qoidalarning (korrupsiyaga qarşi kuraşiş şartlari) mazmuni böyiça asosiy şartlar',
                 ],
                 'file' => '/uploads/2022/07/file3.pdf',
             ],
             [
                 'title' => [
                     'uz-UZ' => 'Ўзбекистон Республикаси Вазирлар Маҳкамаси ҳузуридаги Агросаноат мажмуи устидан назорат қилиш инспекцияси ва унинг ҳудудий бўлинмаларининг коррупцияга оид ҳаракатлар тўғрисида ахборот бериш учун алоқа каналлари орқали келиб тушган хабарларни қабул қилиш ва қайта ишлаш регламенти',
-                    'oz-OZ' => 'O‘zbekiston Respublikasi Vazirlar Mahkamasi huzuridagi Agrosanoat majmui ustidan nazorat qilish inspeksiyasi va uning hududiy bo‘linmalarining korrupsiyaga oid harakatlar to‘g‘risida axborot berish uchun aloqa kanallari orqali kelib tushgan xabarlarni qabul qilish va qayta ishlash reglamenti',
+                    'oz-OZ' => 'Özbekiston Respublikasi Vazirlar Mahkamasi huzuridagi Agrosanoat majmui ustidan nazorat qiliş inspeksiyasi va uning hududiy bölinmalarining korrupsiyaga oid harakatlar töğrisida axborot beriş uçun aloqa kanallari orqali kelib tuşgan xabarlarni qabul qiliş va qayta işlaş reglamenti',
                 ],
                 'file' => '/uploads/2022/07/file4.pdf',
             ],
             [
                 'title' => [
                     'uz-UZ' => 'Ўзбекистон Республикаси Вазирлар Маҳкамаси ҳузуридаги Агросаноат мажмуи устидан назорат қилиш инспекцияси ва унинг ҳудудий бўлинмаларида коррупцияга қарши курашиш тизимининг ҳолати ҳақидаги ҳисоботни шакллантириш ва тақдим этиш регламенти',
-                    'oz-OZ' => 'O‘zbekiston Respublikasi Vazirlar Mahkamasi huzuridagi Agrosanoat majmui ustidan nazorat qilish inspeksiyasi va uning hududiy bo‘linmalarida korrupsiyaga qarshi kurashish tizimining holati haqidagi hisobotni shakllantirish va taqdim etish reglamenti',
+                    'oz-OZ' => 'Özbekiston Respublikasi Vazirlar Mahkamasi huzuridagi Agrosanoat majmui ustidan nazorat qiliş inspeksiyasi va uning hududiy bölinmalarida korrupsiyaga qarşi kuraşiş tizimining holati haqidagi hisobotni şakllantiriş va taqdim etiş reglamenti',
                 ],
                 'file' => '/uploads/2022/07/file5.pdf',
             ],
             [
                 'title' => [
                     'uz-UZ' => 'Ўзбекистон Республикаси Вазирлар Маҳкамаси ҳузуридаги Агросаноат мажмуи устидан назорат қилиш инспекцияси тизимида манфаатлар тўқнашувини бошқариш тўғрисида низом',
-                    'oz-OZ' => 'O‘zbekiston Respublikasi Vazirlar Mahkamasi huzuridagi Agrosanoat majmui ustidan nazorat qilish inspeksiyasi tizimida manfaatlar to‘qnashuvini boshqarish to‘g‘risida nizom',
+                    'oz-OZ' => 'Özbekiston Respublikasi Vazirlar Mahkamasi huzuridagi Agrosanoat majmui ustidan nazorat qiliş inspeksiyasi tizimida manfaatlar töqnaşuvini boşqariş töğrisida nizom',
                 ],
                 'file' => '/uploads/2022/07/file6.pdf',
             ],
             [
                 'title' => [
                     'uz-UZ' => 'Ўзбекистон Республикаси Вазирлар Маҳкамаси ҳузуридаги Агросаноат мажмуи устидан назорат қилиш инспекцияси тизимида коррупциявий хавф-хатарларни баҳолаш услубиёти',
-                    'oz-OZ' => 'O‘zbekiston Respublikasi Vazirlar Mahkamasi huzuridagi Agrosanoat majmui ustidan nazorat qilish inspeksiyasi tizimida korrupsiyaviy xavf-xatarlarni baholash uslubiyoti',
+                    'oz-OZ' => 'Özbekiston Respublikasi Vazirlar Mahkamasi huzuridagi Agrosanoat majmui ustidan nazorat qiliş inspeksiyasi tizimida korrupsiyaviy xavf-xatarlarni baholaş uslubiyoti',
                 ],
                 'file' => '/uploads/2022/07/file7.pdf',
             ],
             [
                 'title' => [
                     'uz-UZ' => 'Ўзбекистон Республикаси Вазирлар Маҳкамаси ҳузуридаги Агросаноат мажмуи устидан назорат қилиш инспекцияси тизими ходимлари учун коррупцияга қарши курашиш бўйича ўқитишни ташкил этиш юзасидан услубий кўрсатмалар',
-                    'oz-OZ' => 'O‘zbekiston Respublikasi Vazirlar Mahkamasi huzuridagi Agrosanoat majmui ustidan nazorat qilish inspeksiyasi tizimi xodimlari uchun korrupsiyaga qarshi kurashish bo‘yicha o‘qitishni tashkil etish yuzasidan uslubiy ko‘rsatmalar',
+                    'oz-OZ' => 'Özbekiston Respublikasi Vazirlar Mahkamasi huzuridagi Agrosanoat majmui ustidan nazorat qiliş inspeksiyasi tizimi xodimlari uçun korrupsiyaga qarşi kuraşiş böyiça öqitişni taşkil etiş yuzasidan uslubiy körsatmalar',
                 ],
                 'file' => '/uploads/2022/07/file8.pdf',
             ],
             [
                 'title' => [
                     'uz-UZ' => 'Ўзбекистон Республикаси Вазирлар Маҳкамаси ҳузуридаги Агросаноат мажмуи устидан назорат қилиш инспекцияси тизимида коррупцияга қарши тамойиллар ва талабларга риоя қилинишини мониторинг ва назорат қилиш услубиёти',
-                    'oz-OZ' => 'O‘zbekiston Respublikasi Vazirlar Mahkamasi huzuridagi Agrosanoat majmui ustidan nazorat qilish inspeksiyasi tizimida korrupsiyaga qarshi tamoyillar va talablarga rioya qilinishini monitoring va nazorat qilish uslubiyoti',
+                    'oz-OZ' => 'Özbekiston Respublikasi Vazirlar Mahkamasi huzuridagi Agrosanoat majmui ustidan nazorat qiliş inspeksiyasi tizimida korrupsiyaga qarşi tamoyillar va talablarga rioya qilinişini monitoring va nazorat qiliş uslubiyoti',
                 ],
                 'file' => '/uploads/2022/07/file9.pdf',
             ],
             [
                 'title' => [
                     'uz-UZ' => 'Ўзбекистон Республикаси Вазирлар Маҳкамаси ҳузуридаги Агросаноат мажмуи устидан назорат қилиш инспекцияси, унинг ҳудудий ва таркибий бўлинмаларида контрагентларни текширишга оид йўриқнома',
-                    'oz-OZ' => 'O‘zbekiston Respublikasi Vazirlar Mahkamasi huzuridagi Agrosanoat majmui ustidan nazorat qilish inspeksiyasi, uning hududiy va tarkibiy bo‘linmalarida kontragentlarni tekshirishga oid yo‘riqnoma',
+                    'oz-OZ' => 'Özbekiston Respublikasi Vazirlar Mahkamasi huzuridagi Agrosanoat majmui ustidan nazorat qiliş inspeksiyasi, uning hududiy va tarkibiy bölinmalarida kontragentlarni tekşirişga oid yöriqnoma',
                 ],
                 'file' => '/uploads/2022/07/file10.pdf',
             ],
             [
                 'title' => [
                     'uz-UZ' => 'Ўзбекистон Республикаси Вазирлар Маҳкамаси ҳузуридаги Агросаноат мажмуи устидан назорат қилиш инспекцияси, унинг ҳудудий ва таркибий бўлинмаларига ишга қабул қилинаётган номзодларни текшириш бўйича йўриқнома',
-                    'oz-OZ' => 'O‘zbekiston Respublikasi Vazirlar Mahkamasi huzuridagi Agrosanoat majmui ustidan nazorat qilish inspeksiyasi, uning hududiy va tarkibiy bo‘linmalariga ishga qabul qilinayotgan nomzodlarni tekshirish bo‘yicha yo‘riqnoma',
+                    'oz-OZ' => 'Özbekiston Respublikasi Vazirlar Mahkamasi huzuridagi Agrosanoat majmui ustidan nazorat qiliş inspeksiyasi, uning hududiy va tarkibiy bölinmalariga işga qabul qilinayotgan nomzodlarni tekşiriş böyiça yöriqnoma',
                 ],
                 'file' => '/uploads/2022/07/file11.pdf',
             ],
             [
                 'title' => [
                     'uz-UZ' => 'Ўзбекистон Республикаси Вазирлар Маҳкамаси ҳузуридаги Агросаноат мажмуи устидан назорат қилиш инспекцияси, унинг ҳудудий ва таркибий бўлинмалари ходимларининг коррупциявий хатти-ҳаракатлари ва одоб-ахлоқ қоидаларини бузиш ҳолатлари устидан хизмат текширувлари ўтказиш бўйича регламент',
-                    'oz-OZ' => 'O‘zbekiston Respublikasi Vazirlar Mahkamasi huzuridagi Agrosanoat majmui ustidan nazorat qilish inspeksiyasi, uning hududiy va tarkibiy bo‘linmalari xodimlarining korrupsiyaviy xatti-harakatlari va odob-axloq qoidalarini buzish holatlari ustidan xizmat tekshiruvlari o‘tkazish bo‘yicha reglament',
+                    'oz-OZ' => 'Özbekiston Respublikasi Vazirlar Mahkamasi huzuridagi Agrosanoat majmui ustidan nazorat qiliş inspeksiyasi, uning hududiy va tarkibiy bölinmalari xodimlarining korrupsiyaviy xatti-harakatlari va odob-axloq qoidalarini buziş holatlari ustidan xizmat tekşiruvlari ötkaziş böyiça reglament',
                 ],
                 'file' => '/uploads/2022/07/file12.pdf',
             ],
             [
                 'title' => [
                     'uz-UZ' => 'Агросаноат мажмуи устидан назорат қилиш инспекцияси, унинг ҳудудий бошқармалари ва тизим корхоналари ходимларининг одоб-ахлоқ қоидалари',
-                    'oz-OZ' => 'Agrosanoat majmui ustidan nazorat qilish inspeksiyasi, uning hududiy boshqarmalari va tizim korxonalari xodimlarining odob-axloq qoidalari',
+                    'oz-OZ' => 'Agrosanoat majmui ustidan nazorat qiliş inspeksiyasi, uning hududiy boşqarmalari va tizim korxonalari xodimlarining odob-axloq qoidalari',
                 ],
                 'file' => '/uploads/2022/07/odob-ahlokangi.pdf',
             ],
@@ -800,7 +800,7 @@ return [
         'group' => 'activity',
         'title' => [
             'uz-UZ' => 'Мансабдор шахсларнинг хизмат сафарлари харажатлари',
-            'oz-OZ' => 'Mansabdor shaxslarning xizmat safarlari xarajatlari',
+            'oz-OZ' => 'Mansabdor şaxslarning xizmat safarlari xarajatlari',
             'ru-RU' => 'Расходы на служебные командировки должностных лиц',
             'en' => 'Business trip expenses of officials',
         ],
@@ -808,7 +808,7 @@ return [
             [
                 'title' => [
                     'uz-UZ' => 'Мансабдор шахсларнинг хизмат сафарлари харажатлари ҳақида маълумот',
-                    'oz-OZ' => 'Mansabdor shaxslarning xizmat safarlari xarajatlari haqida ma’lumot',
+                    'oz-OZ' => 'Mansabdor şaxslarning xizmat safarlari xarajatlari haqida ma’lumot',
                     'ru-RU' => 'Сведения о расходах на служебные командировки должностных лиц',
                     'en' => 'Information on business trip expenses of officials',
                 ],
@@ -829,7 +829,7 @@ return [
             [
                 'title' => [
                     'uz-UZ' => 'Сертификатлаштиришга ариза намунаси',
-                    'oz-OZ' => 'Sertifikatlashtirishga ariza namunasi',
+                    'oz-OZ' => 'Sertifikatlaştirişga ariza namunasi',
                     'ru-RU' => 'Образец заявки на сертификацию',
                     'en' => 'Sample application for certification',
                 ],
@@ -850,13 +850,13 @@ return [
             [
                 'title' => [
                     'uz-UZ' => '2 дона компьютер жамланмасини харид қилиш учун тендер',
-                    'oz-OZ' => '2 dona kompyuter jamlanmasini xarid qilish uchun tender',
+                    'oz-OZ' => '2 dona kompyuter jamlanmasini xarid qiliş uçun tender',
                     'ru-RU' => 'Тендер на закупку 2 компьютерных комплектов',
                     'en' => 'Tender for the purchase of 2 computer sets',
                 ],
                 'description' => [
                     'uz-UZ' => 'Маълумот учун телефонлар: +998 94 671-33-93, +998 94 148-77-77',
-                    'oz-OZ' => 'Ma’lumot uchun telefonlar: +998 94 671-33-93, +998 94 148-77-77',
+                    'oz-OZ' => 'Ma’lumot uçun telefonlar: +998 94 671-33-93, +998 94 148-77-77',
                     'ru-RU' => 'Телефоны для справок: +998 94 671-33-93, +998 94 148-77-77',
                     'en' => 'Phone for enquiries: +998 94 671-33-93, +998 94 148-77-77',
                 ],
@@ -865,7 +865,7 @@ return [
             [
                 'title' => [
                     'uz-UZ' => 'Тендер баёни: Қибрай туманида марказий лаборатория биносини қуриш',
-                    'oz-OZ' => 'Tender bayoni: Qibray tumanida markaziy laboratoriya binosini qurish',
+                    'oz-OZ' => 'Tender bayoni: Qibray tumanida markaziy laboratoriya binosini quriş',
                     'ru-RU' => 'Протокол тендера: строительство здания центральной лаборатории в Кибрайском районе',
                     'en' => 'Tender protocol: construction of the central laboratory building in Qibray district',
                 ],
@@ -878,7 +878,7 @@ return [
         'group' => 'announcements',
         'title' => [
             'uz-UZ' => 'Бўш иш ўринлари',
-            'oz-OZ' => 'Bo‘sh ish o‘rinlari',
+            'oz-OZ' => 'Böş iş örinlari',
             'ru-RU' => 'Вакансии',
             'en' => 'Vacancies',
         ],
@@ -886,13 +886,13 @@ return [
             [
                 'title' => [
                     'uz-UZ' => 'Автомобиль ҳайдовчиси (енгил)',
-                    'oz-OZ' => 'Avtomobil haydovchisi (yengil)',
+                    'oz-OZ' => 'Avtomobil haydovçisi (yengil)',
                     'ru-RU' => 'Водитель легкового автомобиля',
                     'en' => 'Car driver',
                 ],
                 'description' => [
                     'uz-UZ' => "Тўлиқ иш куни. Ойлик маош штатлар жадвали асосида.\nТелефон: +998 71 244-56-23",
-                    'oz-OZ' => "To‘liq ish kuni. Oylik maosh shtatlar jadvali asosida.\nTelefon: +998 71 244-56-23",
+                    'oz-OZ' => "Töliq iş kuni. Oylik maoş ştatlar jadvali asosida.\nTelefon: +998 71 244-56-23",
                     'ru-RU' => "Полный рабочий день. Оплата труда согласно штатному расписанию.\nТелефон: +998 71 244-56-23",
                     'en' => "Full-time. Salary according to the staffing table.\nPhone: +998 71 244-56-23",
                 ],
@@ -901,7 +901,7 @@ return [
             [
                 'title' => [
                     'uz-UZ' => 'Номзодларга қўйиладиган малака талаблари',
-                    'oz-OZ' => 'Nomzodlarga qo‘yiladigan malaka talablari',
+                    'oz-OZ' => 'Nomzodlarga qöyiladigan malaka talablari',
                     'ru-RU' => 'Квалификационные требования к кандидатам',
                     'en' => 'Qualification requirements for candidates',
                 ],

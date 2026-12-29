@@ -14,10 +14,10 @@ use Illuminate\Support\Facades\Validator;
 class HomeSeeder extends Seeder
 {
     private const LINKS = [
-        'https://president.uz' => ['Ўзбекистон Республикаси Президентининг расмий веб-сайти', 'O‘zbekiston Respublikasi Prezidentining rasmiy veb-sayti', 'Официальный веб-сайт Президента Республики Узбекистан', 'Official website of the President of the Republic of Uzbekistan'],
-        'https://gov.uz' => ['Ўзбекистон Республикаси ҳукумат портали', 'O‘zbekiston Respublikasi hukumat portali', 'Правительственный портал Республики Узбекистан', 'Government portal of the Republic of Uzbekistan'],
-        'https://parliament.gov.uz' => ['Ўзбекистон Республикаси Олий Мажлисининг Қонунчилик палатаси', 'O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi', 'Законодательная палата Олий Мажлиса Республики Узбекистан', 'Legislative Chamber of the Oliy Majlis'],
-        'https://senat.uz' => ['Ўзбекистон Республикаси Олий Мажлисининг Сенати', 'O‘zbekiston Respublikasi Oliy Majlisining Senati', 'Сенат Олий Мажлиса Республики Узбекистан', 'Senate of the Oliy Majlis'],
+        'https://president.uz' => ['Ўзбекистон Республикаси Президентининг расмий веб-сайти', 'Özbekiston Respublikasi Prezidentining rasmiy veb-sayti', 'Официальный веб-сайт Президента Республики Узбекистан', 'Official website of the President of the Republic of Uzbekistan'],
+        'https://gov.uz' => ['Ўзбекистон Республикаси ҳукумат портали', 'Özbekiston Respublikasi hukumat portali', 'Правительственный портал Республики Узбекистан', 'Government portal of the Republic of Uzbekistan'],
+        'https://parliament.gov.uz' => ['Ўзбекистон Республикаси Олий Мажлисининг Қонунчилик палатаси', 'Özbekiston Respublikasi Oliy Majlisining Qonunçilik palatasi', 'Законодательная палата Олий Мажлиса Республики Узбекистан', 'Legislative Chamber of the Oliy Majlis'],
+        'https://senat.uz' => ['Ўзбекистон Республикаси Олий Мажлисининг Сенати', 'Özbekiston Respublikasi Oliy Majlisining Senati', 'Сенат Олий Мажлиса Республики Узбекистан', 'Senate of the Oliy Majlis'],
         'https://regulation.gov.uz' => ['Норматив-ҳуқуқий ҳужжатлар лойиҳалари муҳокамаси портали', 'Normativ-huquqiy hujjatlar loyihalari muhokamasi portali', 'Портал обсуждения проектов нормативно-правовых документов', 'Portal for discussing draft legal acts'],
         'https://my.gov.uz' => ['Ягона интерактив давлат хизматлари портали', 'Yagona interaktiv davlat xizmatlari portali', 'Единый портал интерактивных государственных услуг', 'Single Portal of Interactive Public Services'],
     ];
@@ -58,7 +58,7 @@ class HomeSeeder extends Seeder
             'title' => array_combine($locales, ['Президент Мурожаатномаси', 'Prezident Murojaatnomasi', 'Послание Президента', 'Address of the President']),
             'content' => array_combine($locales, [
                 $link('Ўзбекистон Республикаси Президенти Шавкат Мирзиёевнинг Олий Мажлисга Мурожаатномаси'),
-                $link('O‘zbekiston Respublikasi Prezidenti Shavkat Mirziyoyevning Oliy Majlisga Murojaatnomasi'),
+                $link('Özbekiston Respublikasi Prezidenti Şavkat Mirziyoyevning Oliy Majlisga Murojaatnomasi'),
                 $link('Послание Президента Республики Узбекистан Шавката Мирзиёева Олий Мажлису'),
                 $link('Address of President Shavkat Mirziyoyev to the Oliy Majlis'),
             ]),

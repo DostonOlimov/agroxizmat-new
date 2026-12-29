@@ -13,7 +13,7 @@ return [
 
     'supported' => [
         'uz-UZ' => ['name' => 'Ўзбекча', 'hreflang' => 'uz-Cyrl'],
-        'oz-OZ' => ['name' => "O'zbekcha", 'hreflang' => 'uz-Latn'],
+        'oz-OZ' => ['name' => 'Özbekça', 'hreflang' => 'uz-Latn'],
         'ru-RU' => ['name' => 'Русский', 'hreflang' => 'ru'],
         'en' => ['name' => 'English', 'hreflang' => 'en'],
     ],

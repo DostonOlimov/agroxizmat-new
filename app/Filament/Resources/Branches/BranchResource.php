@@ -54,8 +54,8 @@ class BranchResource extends Resource
             TextInput::make('address')->label('Manzil')->maxLength(255),
             TextInput::make('phone')->label('Telefon')->tel()->maxLength(30),
             TextInput::make('email')->label('Email')->email()->maxLength(255),
-            TextInput::make('working_hours')->label('Ish tartibi')->maxLength(255),
-            Toggle::make('is_visible')->label("Ko'rinadi")->default(true)->inline(false),
+            TextInput::make('working_hours')->label('Iş tartibi')->maxLength(255),
+            Toggle::make('is_visible')->label('Körinadi')->default(true)->inline(false),
             TextInput::make('latitude')->label('Kenglik (latitude)')->numeric()->minValue(37)->maxValue(46)->requiredWith('longitude'),
             TextInput::make('longitude')->label('Uzunlik (longitude)')->numeric()->minValue(55)->maxValue(74)->requiredWith('latitude'),
             SpatieMediaLibraryFileUpload::make('building')->label('Bino rasmi')->collection('building')
@@ -70,7 +70,7 @@ class BranchResource extends Resource
                 TextColumn::make('name')->label('Nomi')->searchable(),
                 TextColumn::make('region')->label('Hudud'),
                 TextColumn::make('phone')->label('Telefon'),
-                IconColumn::make('is_visible')->label("Ko'rinadi")->boolean(),
+                IconColumn::make('is_visible')->label('Körinadi')->boolean(),
             ])
             ->reorderable('sort')
             ->defaultSort('sort')

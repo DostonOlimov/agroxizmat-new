@@ -39,10 +39,10 @@ class VideoResource extends Resource
         return $schema->components([
             TextInput::make('title')->label('Nomi')->required()->maxLength(500)->columnSpanFull(),
             TextInput::make('url')->label('YouTube havolasi')->required()->maxLength(255)->regex(Video::URL_PATTERN)
-                ->validationMessages(['regex' => "https://www.youtube.com/watch?v=... yoki https://youtu.be/... ko'rinishida kiriting."])->columnSpanFull(),
+                ->validationMessages(['regex' => 'https://www.youtube.com/watch?v=... yoki https://youtu.be/... körinişida kiriting.'])->columnSpanFull(),
             SpatieMediaLibraryFileUpload::make('cover')->label('Muqova')->collection('cover')->image()
                 ->acceptedFileTypes(Post::IMAGE_TYPES)->maxSize(10240)->columnSpanFull(),
-            Toggle::make('is_visible')->label("Ko'rinadi")->default(true),
+            Toggle::make('is_visible')->label('Körinadi')->default(true),
         ]);
     }
 
@@ -52,7 +52,7 @@ class VideoResource extends Resource
             ->columns([
                 TextColumn::make('title')->label('Nomi')->searchable()->wrap(),
                 TextColumn::make('url')->label('Havola'),
-                IconColumn::make('is_visible')->label("Ko'rinadi")->boolean(),
+                IconColumn::make('is_visible')->label('Körinadi')->boolean(),
             ])
             ->reorderable('sort')
             ->defaultSort('sort')

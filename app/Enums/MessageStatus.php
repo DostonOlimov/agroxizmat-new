@@ -15,7 +15,7 @@ enum MessageStatus: string implements HasColor, HasLabel
     {
         return match ($this) {
             self::New => 'Yangi',
-            self::InProgress => "Ko'rib chiqilmoqda",
+            self::InProgress => 'Körib çiqilmoqda',
             self::Done => 'Yakunlangan',
         };
     }

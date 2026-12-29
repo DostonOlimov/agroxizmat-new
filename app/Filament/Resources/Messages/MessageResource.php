@@ -62,7 +62,7 @@ class MessageResource extends Resource
                 TextEntry::make('number')->label('Raqami'),
                 TextEntry::make('type')->label('Turi')->badge(),
                 TextEntry::make('created_at')->label('Kelgan vaqti')->dateTime('d.m.Y H:i'),
-                TextEntry::make('name')->label('F.I.Sh.'),
+                TextEntry::make('name')->label('F.I.Ş.'),
                 TextEntry::make('phone')->label('Telefon')->placeholder('—'),
                 TextEntry::make('email')->label('Email')->placeholder('—'),
                 TextEntry::make('address')->label('Manzil')->placeholder('—'),
@@ -70,10 +70,10 @@ class MessageResource extends Resource
                 TextEntry::make('subject')->label('Mavzu')->placeholder('—')->columnSpanFull(),
                 TextEntry::make('body')->label('Matn')->extraAttributes(['style' => 'white-space: pre-wrap'])->columnSpanFull(),
             ]),
-            Section::make("Ko'rib chiqish")->columnSpanFull()->schema([
+            Section::make('Körib çiqiş')->columnSpanFull()->schema([
                 Select::make('status')->label('Holati')->options(MessageStatus::class)->required()->selectablePlaceholder(false),
-                Textarea::make('note')->label('Ichki izoh')->rows(4)->maxLength(5000)
-                    ->helperText("Faqat xodimlar ko'radi, fuqaroga yuborilmaydi."),
+                Textarea::make('note')->label('Içki izoh')->rows(4)->maxLength(5000)
+                    ->helperText('Faqat xodimlar köradi, fuqaroga yuborilmaydi.'),
             ]),
         ]);
     }
@@ -84,7 +84,7 @@ class MessageResource extends Resource
             ->columns([
                 TextColumn::make('number')->label('Raqami'),
                 TextColumn::make('type')->label('Turi')->badge(),
-                TextColumn::make('name')->label('F.I.Sh.')->searchable(),
+                TextColumn::make('name')->label('F.I.Ş.')->searchable(),
                 TextColumn::make('subject')->label('Mavzu')->limit(50)->placeholder('—')->searchable(),
                 TextColumn::make('status')->label('Holati')->badge(),
                 TextColumn::make('created_at')->label('Kelgan vaqti')->dateTime('d.m.Y H:i')->sortable(),
@@ -94,7 +94,7 @@ class MessageResource extends Resource
                 SelectFilter::make('type')->label('Turi')->options(MessageType::class),
             ])
             ->defaultSort('created_at', 'desc')
-            ->recordActions([EditAction::make()->label('Ochish')]);
+            ->recordActions([EditAction::make()->label('Oçiş')]);
     }
 
     public static function getPages(): array

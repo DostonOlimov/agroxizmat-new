@@ -2,24 +2,24 @@
 
 // Saytdagi formalar uchun xabarlar; qolganlari ingliz tiliga qaytadi.
 return [
-    'required' => '«:attribute» maydonini to‘ldiring.',
-    'email' => 'Elektron pochta manzilini to‘g‘ri kiriting, masalan ism@example.uz.',
-    'regex' => '«:attribute» noto‘g‘ri formatda.',
-    'mimes' => 'Fayl PDF, Word, JPG yoki PNG bo‘lishi kerak.',
-    'extensions' => 'Fayl PDF, Word, JPG yoki PNG bo‘lishi kerak.',
-    'uploaded' => 'Fayl yuklanmadi. Qayta urinib ko‘ring.',
-    'prohibited' => 'Bu maydon bo‘sh qolishi kerak.',
+    'required' => '«:attribute» maydonini töldiring.',
+    'email' => 'Elektron poçta manzilini töğri kiriting, masalan ism@example.uz.',
+    'regex' => '«:attribute» notöğri formatda.',
+    'mimes' => 'Fayl PDF, Word, JPG yoki PNG bölişi kerak.',
+    'extensions' => 'Fayl PDF, Word, JPG yoki PNG bölişi kerak.',
+    'uploaded' => 'Fayl yuklanmadi. Qayta urinib köring.',
+    'prohibited' => 'Bu maydon böş qolişi kerak.',
     'max' => [
-        'file' => 'Fayl :max KB dan oshmasin.',
-        'string' => '«:attribute» :max belgidan oshmasin.',
+        'file' => 'Fayl :max KB dan oşmasin.',
+        'string' => '«:attribute» :max belgidan oşmasin.',
     ],
     'attributes' => [
-        'name' => 'F.I.Sh.',
+        'name' => 'F.I.Ş.',
         'phone' => 'Telefon',
-        'email' => 'Elektron pochta',
-        'address' => 'Yashash manzili',
+        'email' => 'Elektron poçta',
+        'address' => 'Yaşaş manzili',
         'subject' => 'Murojaat mavzusi',
         'body' => 'Matn',
-        'attachment' => 'Fayl biriktirish',
+        'attachment' => 'Fayl biriktiriş',
     ],
 ];

@@ -37,12 +37,12 @@ class ServicePriceResource extends Resource
     {
         return $schema->components([
             Select::make('service_id')->label('Xizmat')->options(fn (): array => self::services())->required(),
-            TextInput::make('heading')->label('Jadval ichidagi sarlavha')->maxLength(500)
-                ->helperText('Ketma-ket turgan, sarlavhasi bir xil narxlar bitta guruhda chiqadi.'),
+            TextInput::make('heading')->label('Jadval içidagi sarlavha')->maxLength(500)
+                ->helperText('Ketma-ket turgan, sarlavhasi bir xil narxlar bitta guruhda çiqadi.'),
             TextInput::make('name')->label('Xizmat turi')->required()->maxLength(1000)->columnSpanFull(),
-            TextInput::make('unit')->label("O'lchov birligi")->maxLength(255)->columnSpanFull(),
+            TextInput::make('unit')->label('Ölçov birligi')->maxLength(255)->columnSpanFull(),
             TextInput::make('amount')->label('Narxi')->numeric()->minValue(0)->maxValue(999999999999)->required()
-                ->helperText('Barcha tillar uchun bitta.'),
+                ->helperText('Barça tillar uçun bitta.'),
             Select::make('currency')->label('Valyuta')->options(ServicePrice::CURRENCIES)->default('UZS')->required(),
         ]);
     }
@@ -52,7 +52,7 @@ class ServicePriceResource extends Resource
         return $table
             ->columns([
                 TextColumn::make('name')->label('Xizmat turi')->searchable()->wrap(),
-                TextColumn::make('unit')->label("O'lchov birligi")->wrap(),
+                TextColumn::make('unit')->label('Ölçov birligi')->wrap(),
                 TextColumn::make('amount')->label('Narxi')->numeric(maxDecimalPlaces: 2),
                 TextColumn::make('currency')->label('Valyuta'),
                 TextColumn::make('service.title')->label('Xizmat')->wrap(),

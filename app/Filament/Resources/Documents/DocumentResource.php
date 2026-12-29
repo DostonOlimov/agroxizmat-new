@@ -43,19 +43,19 @@ class DocumentResource extends Resource
     {
         return $schema->components([
             TextInput::make('title')->label('Nomi')->required()->maxLength(1000)->columnSpanFull(),
-            Select::make('document_section_id')->label("Bo'lim")->options(fn (): array => self::sections())->required()->searchable(),
+            Select::make('document_section_id')->label('Bölim')->options(fn (): array => self::sections())->required()->searchable(),
             TextInput::make('url')->label('Havola (masalan, lex.uz)')->url()->rule('starts_with:http://,https://')->maxLength(1000)
-                ->helperText("Fayl yuklansa, saytda fayl ko'rsatiladi. Har bir til uchun alohida havola berish mumkin."),
+                ->helperText('Fayl yuklansa, saytda fayl körsatiladi. Har bir til uçun alohida havola beriş mumkin.'),
             SpatieMediaLibraryFileUpload::make('file')->label('Fayl')->collection('file')
                 ->acceptedFileTypes(Document::FILE_TYPES)->rule('extensions:'.implode(',', Document::EXTENSIONS))->maxSize(10240)
-                ->helperText('PDF, Word, Excel yoki skaner rasmi (JPG, PNG), 10 MB gacha.')->columnSpanFull(),
-            Textarea::make('description')->label('Izoh yoki shartlar')->maxLength(5000)->rows(4)->columnSpanFull()
+                ->helperText('PDF, Word, Excel yoki skaner rasmi (JPG, PNG), 10 MB gaça.')->columnSpanFull(),
+            Textarea::make('description')->label('Izoh yoki şartlar')->maxLength(5000)->rows(4)->columnSpanFull()
                 // Boshqa tilda to'ldirilgan bo'lsa ($record orqali) qayta so'ralmaydi.
                 ->required(fn (Get $get, ?Document $record): bool => blank($get('file')) && blank($get('url')) && blank($record?->url) && blank($record?->description))
                 ->validationMessages(['required' => 'Fayl, havola yoki izohdan kamida bittasini kiriting.']),
             DatePicker::make('issued_on')->label('Hujjat sanasi'),
-            DatePicker::make('closes_on')->label('Muddati')->helperText("Tender, vakansiya va guvohnomalar uchun: shu kundan keyin arxivga o'tadi."),
-            Toggle::make('is_published')->label('Chop etilgan')->default(true),
+            DatePicker::make('closes_on')->label('Muddati')->helperText('Tender, vakansiya va guvohnomalar uçun: şu kundan keyin arxivga ötadi.'),
+            Toggle::make('is_published')->label('Çop etilgan')->default(true),
         ]);
     }
 
@@ -64,11 +64,11 @@ class DocumentResource extends Resource
         return $table
             ->columns([
                 TextColumn::make('title')->label('Nomi')->searchable()->wrap(),
-                TextColumn::make('section.title')->label("Bo'lim")->wrap(),
+                TextColumn::make('section.title')->label('Bölim')->wrap(),
                 TextColumn::make('closes_on')->label('Muddati')->date('d.m.Y'),
-                IconColumn::make('is_published')->label('Chop etilgan')->boolean(),
+                IconColumn::make('is_published')->label('Çop etilgan')->boolean(),
             ])
-            ->filters([SelectFilter::make('document_section_id')->label("Bo'lim")->options(fn (): array => self::sections())])
+            ->filters([SelectFilter::make('document_section_id')->label('Bölim')->options(fn (): array => self::sections())])
             ->reorderable('sort')
             ->defaultSort('sort')
             ->recordActions([EditAction::make()]);

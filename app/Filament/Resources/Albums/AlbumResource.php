@@ -40,8 +40,8 @@ class AlbumResource extends Resource
             TextInput::make('title')->label('Nomi')->required()->maxLength(500)->columnSpanFull(),
             SpatieMediaLibraryFileUpload::make('photos')->label('Rasmlar')->collection('photos')->image()
                 ->acceptedFileTypes(Post::IMAGE_TYPES)->maxSize(10240)->multiple()->reorderable()->panelLayout('grid')
-                ->helperText('JPG, PNG yoki WebP, har biri 10 MB gacha.')->columnSpanFull(),
-            Toggle::make('is_visible')->label("Ko'rinadi")->default(true),
+                ->helperText('JPG, PNG yoki WebP, har biri 10 MB gaça.')->columnSpanFull(),
+            Toggle::make('is_visible')->label('Körinadi')->default(true),
         ]);
     }
 
@@ -51,7 +51,7 @@ class AlbumResource extends Resource
             ->columns([
                 TextColumn::make('title')->label('Nomi')->searchable()->wrap(),
                 TextColumn::make('media_count')->label('Rasmlar')->counts('media'),
-                IconColumn::make('is_visible')->label("Ko'rinadi")->boolean(),
+                IconColumn::make('is_visible')->label('Körinadi')->boolean(),
             ])
             ->reorderable('sort')
             ->defaultSort('sort')

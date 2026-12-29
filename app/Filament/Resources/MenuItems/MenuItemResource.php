@@ -42,8 +42,8 @@ class MenuItemResource extends Resource
             TextInput::make('label')->label('Nomi')->required()->maxLength(255),
             TextInput::make('url')->label('Havola')->required()->default('#')->maxLength(255)
                 ->regex(MenuItem::URL_PATTERN)
-                ->helperText("Ichki sahifa: /slug (til o'zi qo'shiladi). Tashqi: https://..."),
-            Select::make('location')->label('Joylashuvi')->options(MenuLocation::class)
+                ->helperText('Içki sahifa: /slug (til özi qöşiladi). Taşqi: https://...'),
+            Select::make('location')->label('Joylaşuvi')->options(MenuLocation::class)
                 ->default(MenuLocation::Main)->required()->live()
                 ->afterStateUpdated(fn (callable $set) => $set('parent_id', null)),
             // Menyu ikki darajali: faqat ildiz bandlar ota bo'la oladi.
@@ -55,7 +55,7 @@ class MenuItemResource extends Resource
                 ->getOptionLabelFromRecordUsing(fn (MenuItem $record) => $record->label)
                 ->disabled(fn (?MenuItem $record) => $record?->children()->exists() ?? false)
                 ->preload(),
-            Toggle::make('is_visible')->label("Ko'rinadi")->default(true),
+            Toggle::make('is_visible')->label('Körinadi')->default(true),
         ]);
     }
 
@@ -65,11 +65,11 @@ class MenuItemResource extends Resource
             ->columns([
                 TextColumn::make('label')->label('Nomi')->searchable(),
                 TextColumn::make('parent.label')->label('Yuqori band'),
-                TextColumn::make('location')->label('Joylashuvi')->badge(),
+                TextColumn::make('location')->label('Joylaşuvi')->badge(),
                 TextColumn::make('url')->label('Havola')->limit(50),
-                IconColumn::make('is_visible')->label("Ko'rinadi")->boolean(),
+                IconColumn::make('is_visible')->label('Körinadi')->boolean(),
             ])
-            ->filters([SelectFilter::make('location')->label('Joylashuvi')->options(MenuLocation::class)])
+            ->filters([SelectFilter::make('location')->label('Joylaşuvi')->options(MenuLocation::class)])
             ->reorderable('sort')
             ->defaultSort('sort')
             ->recordActions([EditAction::make()]);

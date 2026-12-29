@@ -17,7 +17,7 @@ enum MenuLocation: string implements HasLabel
             self::Main => 'Asosiy menyu',
             self::Top => 'Yuqori menyu',
             self::Social => 'Ijtimoiy tarmoqlar',
-            self::Links => 'Foydali havolalar (bosh sahifa)',
+            self::Links => 'Foydali havolalar (boş sahifa)',
         };
     }
 }

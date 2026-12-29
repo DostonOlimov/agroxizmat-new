@@ -25,19 +25,19 @@ enum Region: string implements HasLabel
     public function getLabel(): string
     {
         return match ($this) {
-            self::Karakalpakstan => "Qoraqalpog'iston",
+            self::Karakalpakstan => 'Qoraqalpoğiston',
             self::Andijan => 'Andijon',
             self::Bukhara => 'Buxoro',
             self::Jizzakh => 'Jizzax',
-            self::Kashkadarya => 'Qashqadaryo',
+            self::Kashkadarya => 'Qaşqadaryo',
             self::Navoi => 'Navoiy',
             self::Namangan => 'Namangan',
             self::Samarkand => 'Samarqand',
             self::Syrdarya => 'Sirdaryo',
             self::Surkhandarya => 'Surxondaryo',
-            self::TashkentRegion => 'Toshkent viloyati',
-            self::TashkentCity => 'Toshkent shahri',
-            self::Fergana => "Farg'ona",
+            self::TashkentRegion => 'Toşkent viloyati',
+            self::TashkentCity => 'Toşkent şahri',
+            self::Fergana => 'Farğona',
             self::Khorezm => 'Xorazm',
         };
     }

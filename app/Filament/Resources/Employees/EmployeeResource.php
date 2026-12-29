@@ -41,19 +41,19 @@ class EmployeeResource extends Resource
     public static function form(Schema $schema): Schema
     {
         return $schema->components([
-            TextInput::make('name')->label('F.I.Sh.')->required()->maxLength(255),
+            TextInput::make('name')->label('F.I.Ş.')->required()->maxLength(255),
             TextInput::make('position')->label('Lavozimi')->required()->maxLength(255),
             Select::make('branch_id')->label('Filial')->placeholder('Markaz')
                 ->relationship('branch', 'slug')
                 ->getOptionLabelFromRecordUsing(fn (Branch $record) => $record->name)->preload(),
             Toggle::make('is_leader')->label('Markaz rahbariyatida')->default(true)->inline(false)
-                ->helperText("O'chirilsa, \"Boshqarma va bo'limlar\" sahifasida chiqadi. Filial xodimlariga ta'sir qilmaydi."),
+                ->helperText("Öçirilsa, \"Boşqarma va bölimlar\" sahifasida çiqadi. Filial xodimlariga ta'sir qilmaydi."),
             TextInput::make('reception')->label('Qabul kunlari')->maxLength(255),
             TextInput::make('phone')->label('Telefon')->tel()->maxLength(30),
             TextInput::make('email')->label('Email')->email()->maxLength(255),
             TextInput::make('page_slug')->label('Tarjimai hol sahifasi (slug)')->maxLength(255)
-                ->helperText('"Sahifalar" bo\'limidagi slug. Sahifa chop etilgan bo\'lsa, havola o\'zi chiqadi.'),
-            Toggle::make('is_visible')->label("Ko'rinadi")->default(true)->inline(false),
+                ->helperText('"Sahifalar" bölimidagi slug. Sahifa çop etilgan bölsa, havola özi çiqadi.'),
+            Toggle::make('is_visible')->label('Körinadi')->default(true)->inline(false),
             SpatieMediaLibraryFileUpload::make('photo')->label('Rasmi')->collection('photo')
                 ->image()->acceptedFileTypes(Post::IMAGE_TYPES)->maxSize(5120)->columnSpanFull(),
         ]);
@@ -64,10 +64,10 @@ class EmployeeResource extends Resource
         return $table
             ->columns([
                 SpatieMediaLibraryImageColumn::make('photo')->label('')->collection('photo')->conversion('card')->circular(),
-                TextColumn::make('name')->label('F.I.Sh.')->searchable(),
+                TextColumn::make('name')->label('F.I.Ş.')->searchable(),
                 TextColumn::make('position')->label('Lavozimi'),
                 TextColumn::make('branch.name')->label('Filial')->placeholder('Markaz'),
-                IconColumn::make('is_visible')->label("Ko'rinadi")->boolean(),
+                IconColumn::make('is_visible')->label('Körinadi')->boolean(),
             ])
             ->filters([TernaryFilter::make('is_leader')->label('Markaz rahbariyatida')])
             ->reorderable('sort')

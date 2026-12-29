@@ -54,7 +54,7 @@ class PostResource extends Resource
             ->columns([
                 TextColumn::make('title')->label('Sarlavha')->limit(80)->searchable(),
                 TextColumn::make('category.name')->label('Kategoriya'),
-                IconColumn::make('is_published')->label('Chop etilgan')->boolean(),
+                IconColumn::make('is_published')->label('Çop etilgan')->boolean(),
                 TextColumn::make('published_at')->label('Sana')->dateTime('d.m.Y H:i')->sortable(),
             ])
             ->defaultSort('published_at', 'desc')

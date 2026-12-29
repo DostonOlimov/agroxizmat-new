@@ -16,8 +16,8 @@ enum DocumentGroup: string implements HasLabel
     {
         return match ($this) {
             self::Normative => "Me'yoriy hujjatlar",
-            self::Services => "Xizmatlar bo'yicha hujjatlar",
-            self::Activity => "Markaz faoliyati va ochiq ma'lumotlar",
+            self::Services => 'Xizmatlar böyiça hujjatlar',
+            self::Activity => "Markaz faoliyati va oçiq ma'lumotlar",
             self::Announcements => "E'lonlar",
         };
     }

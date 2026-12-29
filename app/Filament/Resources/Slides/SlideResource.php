@@ -32,7 +32,7 @@ class SlideResource extends Resource
 
     protected static ?string $modelLabel = 'slayd';
 
-    protected static ?string $pluralModelLabel = 'Bosh sahifa slaydlari';
+    protected static ?string $pluralModelLabel = 'Boş sahifa slaydlari';
 
     protected static ?int $navigationSort = 13;
 
@@ -41,11 +41,11 @@ class SlideResource extends Resource
         return $schema->components([
             SpatieMediaLibraryFileUpload::make('image')->label('Rasm')->collection('image')->image()->required()
                 ->acceptedFileTypes(Post::IMAGE_TYPES)->maxSize(10240)
-                ->helperText('Yotiq rasm, eni kamida 1600 piksel. JPG, PNG yoki WebP, 10 MB gacha.')->columnSpanFull(),
-            TextInput::make('title')->label('Yozuv')->maxLength(300)->helperText("Bo'sh qoldirilsa, faqat rasm ko'rinadi."),
+                ->helperText('Yotiq rasm, eni kamida 1600 piksel. JPG, PNG yoki WebP, 10 MB gaça.')->columnSpanFull(),
+            TextInput::make('title')->label('Yozuv')->maxLength(300)->helperText('Böş qoldirilsa, faqat rasm körinadi.'),
             TextInput::make('url')->label('Havola')->maxLength(500)->regex(MenuItem::URL_PATTERN)
-                ->helperText("/news yoki https://... ko'rinishida. Ixtiyoriy."),
-            Toggle::make('is_visible')->label("Ko'rinadi")->default(true),
+                ->helperText('/news yoki https://... körinişida. Ixtiyoriy.'),
+            Toggle::make('is_visible')->label('Körinadi')->default(true),
         ]);
     }
 
@@ -55,7 +55,7 @@ class SlideResource extends Resource
             ->columns([
                 SpatieMediaLibraryImageColumn::make('image')->label('Rasm')->collection('image')->conversion('wide'),
                 TextColumn::make('title')->label('Yozuv')->placeholder('—')->wrap(),
-                IconColumn::make('is_visible')->label("Ko'rinadi")->boolean(),
+                IconColumn::make('is_visible')->label('Körinadi')->boolean(),
             ])
             ->reorderable('sort')
             ->defaultSort('sort')

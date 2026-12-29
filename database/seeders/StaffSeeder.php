@@ -20,16 +20,16 @@ use Spatie\MediaLibrary\HasMedia;
 class StaffSeeder extends Seeder
 {
     private const HOURS = [
-        'uz-UZ' => 'Душанба–жума, 9:00–18:00', 'oz-OZ' => 'Dushanba–juma, 9:00–18:00',
+        'uz-UZ' => 'Душанба–жума, 9:00–18:00', 'oz-OZ' => 'Duşanba–juma, 9:00–18:00',
         'ru-RU' => 'Понедельник–пятница, 9:00–18:00', 'en' => 'Monday–Friday, 9:00–18:00',
     ];
 
     private const HEAD = [
-        'uz-UZ' => 'Филиал бошлиғи', 'oz-OZ' => 'Filial boshlig‘i', 'ru-RU' => 'Начальник филиала', 'en' => 'Head of the branch',
+        'uz-UZ' => 'Филиал бошлиғи', 'oz-OZ' => 'Filial boşliği', 'ru-RU' => 'Начальник филиала', 'en' => 'Head of the branch',
     ];
 
     private const ACTING_HEAD = [
-        'uz-UZ' => 'Филиал бошлиғи в.б.', 'oz-OZ' => 'Filial boshlig‘i v.b.', 'ru-RU' => 'И. о. начальника филиала', 'en' => 'Acting head of the branch',
+        'uz-UZ' => 'Филиал бошлиғи в.б.', 'oz-OZ' => 'Filial boşliği v.b.', 'ru-RU' => 'И. о. начальника филиала', 'en' => 'Acting head of the branch',
     ];
 
     public function run(): void

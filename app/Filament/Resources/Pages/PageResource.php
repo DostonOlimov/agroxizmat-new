@@ -48,8 +48,8 @@ class PageResource extends Resource
             ->columns([
                 TextColumn::make('title')->label('Sarlavha')->limit(80)->searchable(),
                 TextColumn::make('slug')->label('Slug')->searchable(),
-                IconColumn::make('is_published')->label('Chop etilgan')->boolean(),
-                TextColumn::make('updated_at')->label("O'zgartirilgan")->dateTime('d.m.Y H:i')->sortable(),
+                IconColumn::make('is_published')->label('Çop etilgan')->boolean(),
+                TextColumn::make('updated_at')->label('Özgartirilgan')->dateTime('d.m.Y H:i')->sortable(),
             ])
             ->defaultSort('updated_at', 'desc')
             ->recordActions([EditAction::make()]);

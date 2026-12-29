@@ -30,9 +30,9 @@ class DocumentSectionResource extends Resource
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedArchiveBox;
 
-    protected static ?string $modelLabel = "hujjat bo'limi";
+    protected static ?string $modelLabel = 'hujjat bölimi';
 
-    protected static ?string $pluralModelLabel = "Hujjat bo'limlari";
+    protected static ?string $pluralModelLabel = 'Hujjat bölimlari';
 
     protected static ?int $navigationSort = 8;
 
@@ -49,7 +49,7 @@ class DocumentSectionResource extends Resource
             ContentFields::slug(),
             Select::make('group')->label('Guruh')->options(DocumentGroup::class)->required(),
             Textarea::make('description')->label('Izoh')->maxLength(2000)->columnSpanFull(),
-            Toggle::make('is_visible')->label("Ko'rinadi")->default(true),
+            Toggle::make('is_visible')->label('Körinadi')->default(true),
         ]);
     }
 
@@ -60,7 +60,7 @@ class DocumentSectionResource extends Resource
                 TextColumn::make('title')->label('Nomi')->searchable()->wrap(),
                 TextColumn::make('group')->label('Guruh'),
                 TextColumn::make('documents_count')->label('Hujjatlar')->counts('documents'),
-                IconColumn::make('is_visible')->label("Ko'rinadi")->boolean(),
+                IconColumn::make('is_visible')->label('Körinadi')->boolean(),
             ])
             ->reorderable('sort')
             ->defaultSort('sort')

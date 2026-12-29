@@ -8,6 +8,7 @@ use App\Models\DocumentSection;
 use App\Models\Page;
 use App\Models\Post;
 use App\Models\Service;
+use App\Support\UzbekLatin;
 use Illuminate\Contracts\View\View;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Http\Request;
@@ -53,17 +54,22 @@ class SearchController extends Controller
 
     /**
      * Barcha tillardagi matndan qidiradi. JSON ustun matnga o'girilmasa,
-     * MySQL katta-kichik harfni farqlaydi.
+     * MySQL katta-kichik harfni farqlaydi. Eski alifboda yozilgan so'rov yangi alifbodagi matnni ham topadi.
      *
      * @param  list<string>  $columns
      */
     private function matching(Builder $builder, array $columns, string $query): Builder
     {
-        $pattern = '%'.str_replace(['!', '%', '_'], ['!!', '!%', '!_'], $query).'%';
+        $patterns = array_map(
+            fn (string $text): string => '%'.str_replace(['!', '%', '_'], ['!!', '!%', '!_'], $text).'%',
+            array_unique([$query, UzbekLatin::modernize($query)]),
+        );
 
-        return $builder->where(function (Builder $where) use ($columns, $pattern): void {
+        return $builder->where(function (Builder $where) use ($columns, $patterns): void {
             foreach ($columns as $column) {
-                $where->orWhereRaw("cast({$column} as char) like ? escape '!'", [$pattern]);
+                foreach ($patterns as $pattern) {
+                    $where->orWhereRaw("cast({$column} as char) like ? escape '!'", [$pattern]);
+                }
             }
         });
     }

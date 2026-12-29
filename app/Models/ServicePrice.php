@@ -15,7 +15,7 @@ class ServicePrice extends Model
     use HasFactory, HasTranslations, LogsChanges;
 
     /** Saytdagi nomlari: lang/{til}/site.php, currencies. */
-    public const CURRENCIES = ['UZS' => "so'm", 'USD' => 'AQSH dollari'];
+    public const CURRENCIES = ['UZS' => 'söm', 'USD' => 'AQŞ dollari'];
 
     public array $translatable = ['heading', 'name', 'unit'];
 

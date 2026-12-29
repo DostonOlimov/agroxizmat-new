@@ -39,7 +39,7 @@ class CategoryResource extends Resource
             TextInput::make('name')->label('Nomi')->required()->maxLength(255),
             TextInput::make('slug')->label('Slug')->required()->alphaDash()->maxLength(200)->unique(ignoreRecord: true),
             Textarea::make('description')->label('Tavsif')->columnSpanFull(),
-            Toggle::make('is_visible')->label("Ko'rinadi")->default(true),
+            Toggle::make('is_visible')->label('Körinadi')->default(true),
         ]);
     }
 
@@ -50,7 +50,7 @@ class CategoryResource extends Resource
                 TextColumn::make('name')->label('Nomi')->searchable(),
                 TextColumn::make('slug')->label('Slug'),
                 TextColumn::make('posts_count')->label('Yangiliklar')->counts('posts'),
-                IconColumn::make('is_visible')->label("Ko'rinadi")->boolean(),
+                IconColumn::make('is_visible')->label('Körinadi')->boolean(),
             ])
             ->reorderable('sort')
             ->defaultSort('sort')

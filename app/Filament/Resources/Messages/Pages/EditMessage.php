@@ -17,7 +17,7 @@ class EditMessage extends EditRecord
     {
         return [
             Action::make('download')
-                ->label('Faylni yuklab olish')
+                ->label('Faylni yuklab oliş')
                 ->icon(Heroicon::ArrowDownTray)
                 ->visible(fn (Message $record): bool => filled($record->attachment_path))
                 ->action(fn (Message $record) => Storage::disk(Message::ATTACHMENT_DISK)

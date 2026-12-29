@@ -4,4 +4,4 @@ Turi: {{ $type }}
 Raqami: {{ $number }}
 Vaqti: {{ $date }}
 
-Ko'rish: {!! $url !!}
+Köriş: {!! $url !!}

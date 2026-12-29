@@ -2,17 +2,20 @@
 
 namespace App\Providers;
 
+use App\Support\TranslationLoader;
+use Illuminate\Contracts\Foundation\Application;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Http\Middleware\TrustProxies;
 use Illuminate\Support\Facades\URL;
 use Illuminate\Support\ServiceProvider;
+use Illuminate\Translation\FileLoader;
 use Spatie\Translatable\Facades\Translatable;
 
 class AppServiceProvider extends ServiceProvider
 {
     public function register(): void
     {
-        //
+        $this->app->extend('translation.loader', fn (FileLoader $loader, Application $app): TranslationLoader => new TranslationLoader($app['files'], $loader->paths()));
     }
 
     public function boot(): void

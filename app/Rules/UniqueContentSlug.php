@@ -26,13 +26,13 @@ class UniqueContentSlug implements ValidationRule
     public function validate(string $attribute, mixed $value, Closure $fail): void
     {
         if (! preg_match('/^'.self::PATTERN.'$/u', (string) $value)) {
-            $fail("Slug faqat harf, raqam, chiziqcha va pastki chiziqdan iborat bo'lishi mumkin.");
+            $fail('Slug faqat harf, raqam, çiziqça va pastki çiziqdan iborat bölişi mumkin.');
 
             return;
         }
 
         if (in_array(mb_strtolower($value), self::RESERVED, true)) {
-            $fail('Bu slug tizim uchun band qilingan.');
+            $fail('Bu slug tizim uçun band qilingan.');
 
             return;
         }
@@ -45,7 +45,7 @@ class UniqueContentSlug implements ValidationRule
             }
 
             if ($query->exists()) {
-                $fail("Bu slug boshqa sahifa, filial, xizmat, hujjat bo'limi yoki yangilikda ishlatilgan.");
+                $fail('Bu slug boşqa sahifa, filial, xizmat, hujjat bölimi yoki yangilikda işlatilgan.');
 
                 return;
             }

@@ -43,12 +43,12 @@ class ServiceResource extends Resource
             Textarea::make('summary')->label('Qisqa tavsif')->maxLength(1000)->columnSpanFull(),
             Textarea::make('price_note')->label('Narxlar ustidagi izoh')->maxLength(1000)->columnSpanFull(),
             ContentFields::content(),
-            Select::make('document_section_id')->label("Hujjatlari turgan bo'lim")->relationship('documentSection')
+            Select::make('document_section_id')->label('Hujjatlari turgan bölim')->relationship('documentSection')
                 ->getOptionLabelFromRecordUsing(fn (DocumentSection $record): string => $record->title)
-                ->helperText("Shu bo'limdagi hujjatlar xizmat sahifasida ko'rinadi."),
-            Select::make('norms_section_id')->label("Me'yoriy hujjatlar bo'limi")->relationship('normsSection')
+                ->helperText('Şu bölimdagi hujjatlar xizmat sahifasida körinadi.'),
+            Select::make('norms_section_id')->label("Me'yoriy hujjatlar bölimi")->relationship('normsSection')
                 ->getOptionLabelFromRecordUsing(fn (DocumentSection $record): string => $record->title),
-            Toggle::make('is_visible')->label("Ko'rinadi")->default(true),
+            Toggle::make('is_visible')->label('Körinadi')->default(true),
         ]);
     }
 
@@ -58,7 +58,7 @@ class ServiceResource extends Resource
             ->columns([
                 TextColumn::make('title')->label('Nomi')->searchable()->wrap(),
                 TextColumn::make('prices_count')->label('Narxlar')->counts('prices'),
-                IconColumn::make('is_visible')->label("Ko'rinadi")->boolean(),
+                IconColumn::make('is_visible')->label('Körinadi')->boolean(),
             ])
             ->reorderable('sort')
             ->defaultSort('sort')

@@ -8,7 +8,7 @@ return [
             'group' => 'services',
             'title' => [
                 'uz-UZ' => 'Пахта маҳсулотларини сертификатлаштириш: ариза, шартнома ва гувоҳномалар',
-                'oz-OZ' => 'Paxta mahsulotlarini sertifikatlashtirish: ariza, shartnoma va guvohnomalar',
+                'oz-OZ' => 'Paxta mahsulotlarini sertifikatlaştiriş: ariza, şartnoma va guvohnomalar',
                 'ru-RU' => 'Сертификация хлопковой продукции: заявки, договоры и свидетельства',
                 'en' => 'Cotton certification: applications, contracts and certificates',
             ],
@@ -16,7 +16,7 @@ return [
                 [
                     'title' => [
                         'uz-UZ' => 'Сертификатлаштириш ва ёғдорликни аниқлаш тартиби (ўзбек тилида)',
-                        'oz-OZ' => 'Sertifikatlashtirish va yog‘dorlikni aniqlash tartibi (o‘zbek tilida)',
+                        'oz-OZ' => 'Sertifikatlaştiriş va yoğdorlikni aniqlaş tartibi (özbek tilida)',
                         'ru-RU' => 'Порядок сертификации и определения масличности (на узбекском языке)',
                         'en' => 'Certification and oil content testing procedure (in Uzbek)',
                     ],
@@ -25,7 +25,7 @@ return [
                 [
                     'title' => [
                         'uz-UZ' => 'Сертификатлаштириш ва ёғдорликни аниқлаш тартиби (рус тилида)',
-                        'oz-OZ' => 'Sertifikatlashtirish va yog‘dorlikni aniqlash tartibi (rus tilida)',
+                        'oz-OZ' => 'Sertifikatlaştiriş va yoğdorlikni aniqlaş tartibi (rus tilida)',
                         'ru-RU' => 'Порядок сертификации и определения масличности (на русском языке)',
                         'en' => 'Certification and oil content testing procedure (in Russian)',
                     ],
@@ -34,7 +34,7 @@ return [
                 [
                     'title' => [
                         'uz-UZ' => 'Пахта толасини сертификатлаштириш шартномаси',
-                        'oz-OZ' => 'Paxta tolasini sertifikatlashtirish shartnomasi',
+                        'oz-OZ' => 'Paxta tolasini sertifikatlaştiriş şartnomasi',
                         'ru-RU' => 'Договор на сертификацию хлопкового волокна',
                         'en' => 'Contract for cotton fibre certification',
                     ],
@@ -43,7 +43,7 @@ return [
                 [
                     'title' => [
                         'uz-UZ' => 'Пахта техник чигитини сертификатлаштириш шартномаси',
-                        'oz-OZ' => 'Paxta texnik chigitini sertifikatlashtirish shartnomasi',
+                        'oz-OZ' => 'Paxta texnik çigitini sertifikatlaştiriş şartnomasi',
                         'ru-RU' => 'Договор на сертификацию технических семян хлопчатника',
                         'en' => 'Contract for industrial cottonseed certification',
                     ],
@@ -52,7 +52,7 @@ return [
                 [
                     'title' => [
                         'uz-UZ' => 'Техник чигитни сертификатлаштириш тартиби',
-                        'oz-OZ' => 'Texnik chigitni sertifikatlashtirish tartibi',
+                        'oz-OZ' => 'Texnik çigitni sertifikatlaştiriş tartibi',
                         'ru-RU' => 'Порядок сертификации технических семян хлопчатника',
                         'en' => 'Procedure for industrial cottonseed certification',
                     ],
@@ -61,7 +61,7 @@ return [
                 [
                     'title' => [
                         'uz-UZ' => 'Пахта толасини сертификатлаш ва оғирлигини тортиб кўриш тўғрисида низом (Вазирлар Маҳкамасининг 2018 йил 12 февралдаги 106-сон қарорига 3-илова)',
-                        'oz-OZ' => 'Paxta tolasini sertifikatlash va og‘irligini tortib ko‘rish to‘g‘risida nizom (Vazirlar Mahkamasining 2018-yil 12-fevraldagi 106-son qaroriga 3-ilova)',
+                        'oz-OZ' => 'Paxta tolasini sertifikatlaş va oğirligini tortib köriş töğrisida nizom (Vazirlar Mahkamasining 2018-yil 12-fevraldagi 106-son qaroriga 3-ilova)',
                         'ru-RU' => 'Положение о сертификации и взвешивании хлопкового волокна (приложение 3 к постановлению Кабинета Министров от 12 февраля 2018 года № 106)',
                         'en' => 'Regulation on certification and weighing of cotton fibre (Annex 3 to Cabinet of Ministers Resolution No. 106 of 12 February 2018)',
                     ],
@@ -69,8 +69,8 @@ return [
                 ],
                 [
                     'title' => [
-                        'uz-UZ' => 'Аккредитация тўғрисида гувоҳнома O‘ZAK.MS.0045',
-                        'oz-OZ' => 'Akkreditatsiya to‘g‘risida guvohnoma O‘ZAK.MS.0045',
+                        'uz-UZ' => 'Аккредитация тўғрисида гувоҳнома ÖZAK.MS.0045',
+                        'oz-OZ' => 'Akkreditatsiya töğrisida guvohnoma ÖZAK.MS.0045',
                         'ru-RU' => 'Свидетельство об аккредитации O‘ZAK.MS.0045',
                         'en' => 'Accreditation certificate O‘ZAK.MS.0045',
                     ],
@@ -79,8 +79,8 @@ return [
                 ],
                 [
                     'title' => [
-                        'uz-UZ' => 'Аккредитация доираси O‘ZAK.MS.0045',
-                        'oz-OZ' => 'Akkreditatsiya doirasi O‘ZAK.MS.0045',
+                        'uz-UZ' => 'Аккредитация доираси ÖZAK.MS.0045',
+                        'oz-OZ' => 'Akkreditatsiya doirasi ÖZAK.MS.0045',
                         'ru-RU' => 'Область аккредитации O‘ZAK.MS.0045',
                         'en' => 'Scope of accreditation O‘ZAK.MS.0045',
                     ],
@@ -89,7 +89,7 @@ return [
                 [
                     'title' => [
                         'uz-UZ' => 'ПСК 1-04:2023. Номувофиқликларни бошқариш (рус тилида)',
-                        'oz-OZ' => 'PSK 1-04:2023. Nomuvofiqliklarni boshqarish (rus tilida)',
+                        'oz-OZ' => 'PSK 1-04:2023. Nomuvofiqliklarni boşqariş (rus tilida)',
                         'ru-RU' => 'ПСК 1-04:2023. Управление несоответствиями. Корректирующие и предупреждающие действия',
                         'en' => 'PSK 1-04:2023. Management of nonconformities (in Russian)',
                     ],
@@ -98,7 +98,7 @@ return [
                 [
                     'title' => [
                         'uz-UZ' => 'Мижозлар қониқишини ўрганиш анкетаси (рус тилида)',
-                        'oz-OZ' => 'Mijozlar qoniqishini o‘rganish anketasi (rus tilida)',
+                        'oz-OZ' => 'Mijozlar qoniqişini örganiş anketasi (rus tilida)',
                         'ru-RU' => 'Анкета удовлетворённости клиентов',
                         'en' => 'Customer satisfaction questionnaire (in Russian)',
                     ],
@@ -107,7 +107,7 @@ return [
                 [
                     'title' => [
                         'uz-UZ' => 'Республика пахта тозалаш корхоналари рўйхати (2019 йил)',
-                        'oz-OZ' => 'Respublika paxta tozalash korxonalari ro‘yxati (2019-yil)',
+                        'oz-OZ' => 'Respublika paxta tozalaş korxonalari röyxati (2019-yil)',
                         'ru-RU' => 'Список хлопкоочистительных предприятий Республики (2019 год)',
                         'en' => 'List of cotton ginning enterprises (2019)',
                     ],
@@ -116,7 +116,7 @@ return [
                 [
                     'title' => [
                         'uz-UZ' => 'Республика ёғ-мой корхоналари рўйхати (2019 йил)',
-                        'oz-OZ' => 'Respublika yog‘-moy korxonalari ro‘yxati (2019-yil)',
+                        'oz-OZ' => 'Respublika yoğ-moy korxonalari röyxati (2019-yil)',
                         'ru-RU' => 'Список масложировых предприятий Республики (2019 год)',
                         'en' => 'List of oil and fat enterprises (2019)',
                     ],
@@ -129,7 +129,7 @@ return [
             'group' => 'services',
             'title' => [
                 'uz-UZ' => 'Дон маҳсулотларини сертификатлаштириш: ариза, шартнома ва гувоҳномалар',
-                'oz-OZ' => 'Don mahsulotlarini sertifikatlashtirish: ariza, shartnoma va guvohnomalar',
+                'oz-OZ' => 'Don mahsulotlarini sertifikatlaştiriş: ariza, şartnoma va guvohnomalar',
                 'ru-RU' => 'Сертификация зерна: заявки, договоры и свидетельства',
                 'en' => 'Grain certification: applications, contracts and certificates',
             ],
@@ -137,7 +137,7 @@ return [
                 [
                     'title' => [
                         'uz-UZ' => 'Давлат хизматларини кўрсатишнинг маъмурий регламентлари (Вазирлар Маҳкамасининг 2022 йил 16 декабрдаги 712-сон қарори)',
-                        'oz-OZ' => 'Davlat xizmatlarini ko‘rsatishning ma’muriy reglamentlari (Vazirlar Mahkamasining 2022-yil 16-dekabrdagi 712-son qarori)',
+                        'oz-OZ' => 'Davlat xizmatlarini körsatişning ma’muriy reglamentlari (Vazirlar Mahkamasining 2022-yil 16-dekabrdagi 712-son qarori)',
                         'ru-RU' => 'Административные регламенты оказания государственных услуг (постановление Кабинета Министров от 16 декабря 2022 года № 712)',
                         'en' => 'Administrative regulations for public services (Cabinet of Ministers Resolution No. 712 of 16 December 2022)',
                     ],
@@ -146,7 +146,7 @@ return [
                 [
                     'title' => [
                         'uz-UZ' => 'Дон ва дон маҳсулотларини сертификатлаштириш тартиби (ўзбек тилида)',
-                        'oz-OZ' => 'Don va don mahsulotlarini sertifikatlashtirish tartibi (o‘zbek tilida)',
+                        'oz-OZ' => 'Don va don mahsulotlarini sertifikatlaştiriş tartibi (özbek tilida)',
                         'ru-RU' => 'Порядок сертификации зерна и зерновых продуктов (на узбекском языке)',
                         'en' => 'Grain certification procedure (in Uzbek)',
                     ],
@@ -164,7 +164,7 @@ return [
                 [
                     'title' => [
                         'uz-UZ' => 'Сертификатлаштириш шартномаси',
-                        'oz-OZ' => 'Sertifikatlashtirish shartnomasi',
+                        'oz-OZ' => 'Sertifikatlaştiriş şartnomasi',
                         'ru-RU' => 'Договор по сертификации',
                         'en' => 'Certification contract',
                     ],
@@ -173,7 +173,7 @@ return [
                 [
                     'title' => [
                         'uz-UZ' => 'Сертификатлаштириш бўйича битим',
-                        'oz-OZ' => 'Sertifikatlashtirish bo‘yicha bitim',
+                        'oz-OZ' => 'Sertifikatlaştiriş böyiça bitim',
                         'ru-RU' => 'Соглашение по сертификации № 3',
                         'en' => 'Certification agreement',
                     ],
@@ -182,7 +182,7 @@ return [
                 [
                     'title' => [
                         'uz-UZ' => 'Шикоятларни кўриб чиқиш тартиби',
-                        'oz-OZ' => 'Shikoyatlarni ko‘rib chiqish tartibi',
+                        'oz-OZ' => 'Şikoyatlarni körib çiqiş tartibi',
                         'ru-RU' => 'Порядок рассмотрения жалоб',
                         'en' => 'Complaints procedure',
                     ],
@@ -190,8 +190,8 @@ return [
                 ],
                 [
                     'title' => [
-                        'uz-UZ' => 'Аккредитация тўғрисида гувоҳнома O‘ZAK.MS.0041',
-                        'oz-OZ' => 'Akkreditatsiya to‘g‘risida guvohnoma O‘ZAK.MS.0041',
+                        'uz-UZ' => 'Аккредитация тўғрисида гувоҳнома ÖZAK.MS.0041',
+                        'oz-OZ' => 'Akkreditatsiya töğrisida guvohnoma ÖZAK.MS.0041',
                         'ru-RU' => 'Свидетельство об аккредитации O‘ZAK.MS.0041',
                         'en' => 'Accreditation certificate O‘ZAK.MS.0041',
                     ],
@@ -201,7 +201,7 @@ return [
                 [
                     'title' => [
                         'uz-UZ' => 'Сертификатлаштириш идорасининг аккредитация доираси',
-                        'oz-OZ' => 'Sertifikatlashtirish idorasining akkreditatsiya doirasi',
+                        'oz-OZ' => 'Sertifikatlaştiriş idorasining akkreditatsiya doirasi',
                         'ru-RU' => 'Область аккредитации органа по сертификации',
                         'en' => 'Scope of accreditation of the certification body',
                     ],
@@ -219,7 +219,7 @@ return [
                 [
                     'title' => [
                         'uz-UZ' => 'Қорақалпоғистон Республикаси филиали синов лабораториясининг аккредитация доираси',
-                        'oz-OZ' => 'Qoraqalpog‘iston Respublikasi filiali sinov laboratoriyasining akkreditatsiya doirasi',
+                        'oz-OZ' => 'Qoraqalpoğiston Respublikasi filiali sinov laboratoriyasining akkreditatsiya doirasi',
                         'ru-RU' => 'Область аккредитации испытательной лаборатории филиала в Республике Каракалпакстан',
                         'en' => 'Scope of accreditation of the testing laboratory in Karakalpakstan',
                     ],
@@ -228,7 +228,7 @@ return [
                 [
                     'title' => [
                         'uz-UZ' => 'Мижозлар қониқишини ўрганиш анкетаси',
-                        'oz-OZ' => 'Mijozlar qoniqishini o‘rganish anketasi',
+                        'oz-OZ' => 'Mijozlar qoniqişini örganiş anketasi',
                         'ru-RU' => 'Анкета удовлетворённости клиентов',
                         'en' => 'Customer satisfaction questionnaire',
                     ],
@@ -237,7 +237,7 @@ return [
                 [
                     'title' => [
                         'uz-UZ' => 'Республика дон корхоналари рўйхати (2019 йил)',
-                        'oz-OZ' => 'Respublika don korxonalari ro‘yxati (2019-yil)',
+                        'oz-OZ' => 'Respublika don korxonalari röyxati (2019-yil)',
                         'ru-RU' => 'Список зерновых предприятий Республики (2019 год)',
                         'en' => 'List of grain enterprises (2019)',
                     ],
@@ -250,7 +250,7 @@ return [
             'group' => 'services',
             'title' => [
                 'uz-UZ' => 'Уруғ ва кўчатларни сертификатлаштириш: ариза, шартнома ва гувоҳномалар',
-                'oz-OZ' => 'Urug‘ va ko‘chatlarni sertifikatlashtirish: ariza, shartnoma va guvohnomalar',
+                'oz-OZ' => 'Uruğ va köçatlarni sertifikatlaştiriş: ariza, şartnoma va guvohnomalar',
                 'ru-RU' => 'Сертификация семян и саженцев: заявки, договоры и свидетельства',
                 'en' => 'Seed certification: applications, contracts and certificates',
             ],
@@ -258,7 +258,7 @@ return [
                 [
                     'title' => [
                         'uz-UZ' => 'Давлат хизматларини кўрсатишнинг маъмурий регламентлари (Вазирлар Маҳкамасининг 2022 йил 16 декабрдаги 712-сон қарори)',
-                        'oz-OZ' => 'Davlat xizmatlarini ko‘rsatishning ma’muriy reglamentlari (Vazirlar Mahkamasining 2022-yil 16-dekabrdagi 712-son qarori)',
+                        'oz-OZ' => 'Davlat xizmatlarini körsatişning ma’muriy reglamentlari (Vazirlar Mahkamasining 2022-yil 16-dekabrdagi 712-son qarori)',
                         'ru-RU' => 'Административные регламенты оказания государственных услуг (постановление Кабинета Министров от 16 декабря 2022 года № 712)',
                         'en' => 'Administrative regulations for public services (Cabinet of Ministers Resolution No. 712 of 16 December 2022)',
                     ],
@@ -267,7 +267,7 @@ return [
                 [
                     'title' => [
                         'uz-UZ' => 'Уруғ ва кўчатларни сертификатлаштириш тартиби (ўзбек тилида)',
-                        'oz-OZ' => 'Urug‘ va ko‘chatlarni sertifikatlashtirish tartibi (o‘zbek tilida)',
+                        'oz-OZ' => 'Uruğ va köçatlarni sertifikatlaştiriş tartibi (özbek tilida)',
                         'ru-RU' => 'Порядок сертификации семян и саженцев (на узбекском языке)',
                         'en' => 'Seed and sapling certification procedure (in Uzbek)',
                     ],
@@ -276,7 +276,7 @@ return [
                 [
                     'title' => [
                         'uz-UZ' => 'Уруғ ва кўчатларни сертификатлаштириш тартиби (рус тилида)',
-                        'oz-OZ' => 'Urug‘ va ko‘chatlarni sertifikatlashtirish tartibi (rus tilida)',
+                        'oz-OZ' => 'Uruğ va köçatlarni sertifikatlaştiriş tartibi (rus tilida)',
                         'ru-RU' => 'Порядок сертификации семян и саженцев (на русском языке)',
                         'en' => 'Seed and sapling certification procedure (in Russian)',
                     ],
@@ -285,7 +285,7 @@ return [
                 [
                     'title' => [
                         'uz-UZ' => '7-чизма бўйича сертификатлаштириш тартиби',
-                        'oz-OZ' => '7-chizma bo‘yicha sertifikatlashtirish tartibi',
+                        'oz-OZ' => '7-çizma böyiça sertifikatlaştiriş tartibi',
                         'ru-RU' => 'Порядок сертификации по схеме 7',
                         'en' => 'Certification procedure under scheme 7',
                     ],
@@ -294,7 +294,7 @@ return [
                 [
                     'title' => [
                         'uz-UZ' => 'Сертификатлаштириш шартномаси намунаси',
-                        'oz-OZ' => 'Sertifikatlashtirish shartnomasi namunasi',
+                        'oz-OZ' => 'Sertifikatlaştiriş şartnomasi namunasi',
                         'ru-RU' => 'Образец договора на сертификацию',
                         'en' => 'Sample certification contract',
                     ],
@@ -302,8 +302,8 @@ return [
                 ],
                 [
                     'title' => [
-                        'uz-UZ' => 'Аккредитация тўғрисида гувоҳнома O‘ZAK.MS.0066',
-                        'oz-OZ' => 'Akkreditatsiya to‘g‘risida guvohnoma O‘ZAK.MS.0066',
+                        'uz-UZ' => 'Аккредитация тўғрисида гувоҳнома ÖZAK.MS.0066',
+                        'oz-OZ' => 'Akkreditatsiya töğrisida guvohnoma ÖZAK.MS.0066',
                         'ru-RU' => 'Свидетельство об аккредитации O‘ZAK.MS.0066',
                         'en' => 'Accreditation certificate O‘ZAK.MS.0066',
                     ],
@@ -312,8 +312,8 @@ return [
                 ],
                 [
                     'title' => [
-                        'uz-UZ' => 'Аккредитация доираси O‘ZAK.MS.0066',
-                        'oz-OZ' => 'Akkreditatsiya doirasi O‘ZAK.MS.0066',
+                        'uz-UZ' => 'Аккредитация доираси ÖZAK.MS.0066',
+                        'oz-OZ' => 'Akkreditatsiya doirasi ÖZAK.MS.0066',
                         'ru-RU' => 'Область аккредитации O‘ZAK.MS.0066',
                         'en' => 'Scope of accreditation O‘ZAK.MS.0066',
                     ],
@@ -322,7 +322,7 @@ return [
                 [
                     'title' => [
                         'uz-UZ' => 'ПСК-ОС-11:2025. Шикоят ва апелляцияларни кўриб чиқиш тартиби (рус тилида)',
-                        'oz-OZ' => 'PSK-OS-11:2025. Shikoyat va apellyatsiyalarni ko‘rib chiqish tartibi (rus tilida)',
+                        'oz-OZ' => 'PSK-OS-11:2025. Şikoyat va apellyatsiyalarni körib çiqiş tartibi (rus tilida)',
                         'ru-RU' => 'ПСК-ОС-11:2025. Порядок рассмотрения жалоб и апелляций',
                         'en' => 'PSK-OS-11:2025. Complaints and appeals procedure (in Russian)',
                     ],
@@ -331,7 +331,7 @@ return [
                 [
                     'title' => [
                         'uz-UZ' => 'Мижозлар қониқишини ўрганиш анкетаси',
-                        'oz-OZ' => 'Mijozlar qoniqishini o‘rganish anketasi',
+                        'oz-OZ' => 'Mijozlar qoniqişini örganiş anketasi',
                         'ru-RU' => 'Анкета удовлетворённости клиентов',
                         'en' => 'Customer satisfaction questionnaire',
                     ],
@@ -345,19 +345,19 @@ return [
             'slug' => 'pahta-va-pahta-tolasini-sertifikatlas-hizmatlari',
             'title' => [
                 'uz-UZ' => 'Пахта маҳсулотларини сертификатлаштириш',
-                'oz-OZ' => 'Paxta mahsulotlarini sertifikatlashtirish',
+                'oz-OZ' => 'Paxta mahsulotlarini sertifikatlaştiriş',
                 'ru-RU' => 'Сертификация хлопковой продукции',
                 'en' => 'Cotton product certification',
             ],
             'summary' => [
                 'uz-UZ' => 'Пахта толаси, момиғи ва техник чигит сифатини аниқлаш, сертификат бериш ҳамда тойларни тарозида тортиш.',
-                'oz-OZ' => 'Paxta tolasi, momig‘i va texnik chigit sifatini aniqlash, sertifikat berish hamda toylarni tarozida tortish.',
+                'oz-OZ' => 'Paxta tolasi, momiği va texnik çigit sifatini aniqlaş, sertifikat beriş hamda toylarni tarozida tortiş.',
                 'ru-RU' => 'Определение качества хлопкового волокна, линта и технических семян, выдача сертификатов и взвешивание кип.',
                 'en' => 'Quality testing of cotton fibre, linters and industrial cottonseed, certification and bale weighing.',
             ],
             'content' => [
                 'uz-UZ' => '<p><img src="/uploads/2020/09/1.jpg" alt=""></p><p><img src="/uploads/2020/09/3.jpg" alt=""></p><p><img src="/uploads/2020/09/2.jpg" alt=""></p><h2>Марказий синов лабораторияси</h2><ul><li>Манзил: Тошкент вилояти, Қибрай тумани, Бобур МФЙ, Бобур кўчаси, 1-уй</li><li>Телефон: +998 71 260-49-59</li><li>Электрон почта: <a href="mailto:paxtasert@agroxizmat.uz">paxtasert@agroxizmat.uz</a></li></ul>',
-                'oz-OZ' => '<p><img src="/uploads/2020/09/1.jpg" alt=""></p><p><img src="/uploads/2020/09/3.jpg" alt=""></p><p><img src="/uploads/2020/09/2.jpg" alt=""></p><h2>Markaziy sinov laboratoriyasi</h2><ul><li>Manzil: Toshkent viloyati, Qibray tumani, Bobur MFY, Bobur ko‘chasi, 1-uy</li><li>Telefon: +998 71 260-49-59</li><li>Elektron pochta: <a href="mailto:paxtasert@agroxizmat.uz">paxtasert@agroxizmat.uz</a></li></ul>',
+                'oz-OZ' => '<p><img src="/uploads/2020/09/1.jpg" alt=""></p><p><img src="/uploads/2020/09/3.jpg" alt=""></p><p><img src="/uploads/2020/09/2.jpg" alt=""></p><h2>Markaziy sinov laboratoriyasi</h2><ul><li>Manzil: Toşkent viloyati, Qibray tumani, Bobur MFY, Bobur köçasi, 1-uy</li><li>Telefon: +998 71 260-49-59</li><li>Elektron poçta: <a href="mailto:paxtasert@agroxizmat.uz">paxtasert@agroxizmat.uz</a></li></ul>',
                 'ru-RU' => '<p><img src="/uploads/2020/09/1.jpg" alt=""></p><p><img src="/uploads/2020/09/3.jpg" alt=""></p><p><img src="/uploads/2020/09/2.jpg" alt=""></p><h2>Центральная испытательная лаборатория</h2><ul><li>Адрес: Ташкентская область, Кибрайский район, МФЙ Бобур, улица Бобура, дом 1</li><li>Телефон: +998 71 260-49-59</li><li>Электронная почта: <a href="mailto:paxtasert@agroxizmat.uz">paxtasert@agroxizmat.uz</a></li></ul>',
                 'en' => '<p><img src="/uploads/2020/09/1.jpg" alt=""></p><p><img src="/uploads/2020/09/3.jpg" alt=""></p><p><img src="/uploads/2020/09/2.jpg" alt=""></p><h2>Central testing laboratory</h2><ul><li>Address: 1 Bobur Street, Bobur MFY, Qibray District, Tashkent Region</li><li>Phone: +998 71 260-49-59</li><li>Email: <a href="mailto:paxtasert@agroxizmat.uz">paxtasert@agroxizmat.uz</a></li></ul>',
             ],
@@ -367,7 +367,7 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Сифат назорати, мувофиқлик сертификати бериш ва тарозида тортиш',
-                        'oz-OZ' => 'Sifat nazorati, muvofiqlik sertifikati berish va tarozida tortish',
+                        'oz-OZ' => 'Sifat nazorati, muvofiqlik sertifikati beriş va tarozida tortiş',
                         'ru-RU' => 'Контроль качества, выдача сертификата соответствия и взвешивание',
                         'en' => 'Quality control, certificate of conformity and weighing',
                     ],
@@ -379,7 +379,7 @@ return [
                     ],
                     'unit' => [
                         'uz-UZ' => '1 та той (кип) учун',
-                        'oz-OZ' => '1 ta toy (kip) uchun',
+                        'oz-OZ' => '1 ta toy (kip) uçun',
                         'ru-RU' => 'за 1 кипу',
                         'en' => 'per bale',
                     ],
@@ -388,19 +388,19 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Сифат назорати, мувофиқлик сертификати бериш ва тарозида тортиш',
-                        'oz-OZ' => 'Sifat nazorati, muvofiqlik sertifikati berish va tarozida tortish',
+                        'oz-OZ' => 'Sifat nazorati, muvofiqlik sertifikati beriş va tarozida tortiş',
                         'ru-RU' => 'Контроль качества, выдача сертификата соответствия и взвешивание',
                         'en' => 'Quality control, certificate of conformity and weighing',
                     ],
                     'name' => [
                         'uz-UZ' => 'Пахта момиғи (линт)',
-                        'oz-OZ' => 'Paxta momig‘i (lint)',
+                        'oz-OZ' => 'Paxta momiği (lint)',
                         'ru-RU' => 'Хлопковый линт',
                         'en' => 'Cotton linters',
                     ],
                     'unit' => [
                         'uz-UZ' => '1 та той (кип) учун',
-                        'oz-OZ' => '1 ta toy (kip) uchun',
+                        'oz-OZ' => '1 ta toy (kip) uçun',
                         'ru-RU' => 'за 1 кипу',
                         'en' => 'per bale',
                     ],
@@ -409,19 +409,19 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Сифат назорати, мувофиқлик сертификати бериш ва тарозида тортиш',
-                        'oz-OZ' => 'Sifat nazorati, muvofiqlik sertifikati berish va tarozida tortish',
+                        'oz-OZ' => 'Sifat nazorati, muvofiqlik sertifikati beriş va tarozida tortiş',
                         'ru-RU' => 'Контроль качества, выдача сертификата соответствия и взвешивание',
                         'en' => 'Quality control, certificate of conformity and weighing',
                     ],
                     'name' => [
                         'uz-UZ' => 'Техник чигит',
-                        'oz-OZ' => 'Texnik chigit',
+                        'oz-OZ' => 'Texnik çigit',
                         'ru-RU' => 'Технические семена хлопчатника',
                         'en' => 'Industrial cottonseed',
                     ],
                     'unit' => [
                         'uz-UZ' => '1 тонна учун',
-                        'oz-OZ' => '1 tonna uchun',
+                        'oz-OZ' => '1 tonna uçun',
                         'ru-RU' => 'за 1 тонну',
                         'en' => 'per tonne',
                     ],
@@ -430,19 +430,19 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Сифат назорати, мувофиқлик сертификати бериш ва тарозида тортиш',
-                        'oz-OZ' => 'Sifat nazorati, muvofiqlik sertifikati berish va tarozida tortish',
+                        'oz-OZ' => 'Sifat nazorati, muvofiqlik sertifikati beriş va tarozida tortiş',
                         'ru-RU' => 'Контроль качества, выдача сертификата соответствия и взвешивание',
                         'en' => 'Quality control, certificate of conformity and weighing',
                     ],
                     'name' => [
                         'uz-UZ' => 'Техник чигитнинг ёғдорлигини аниқлаш (нетто)',
-                        'oz-OZ' => 'Texnik chigitning yog‘dorligini aniqlash (netto)',
+                        'oz-OZ' => 'Texnik çigitning yoğdorligini aniqlaş (netto)',
                         'ru-RU' => 'Определение масличности технических семян хлопчатника (нетто)',
                         'en' => 'Oil content of industrial cottonseed (net)',
                     ],
                     'unit' => [
                         'uz-UZ' => '1 тонна учун',
-                        'oz-OZ' => '1 tonna uchun',
+                        'oz-OZ' => '1 tonna uçun',
                         'ru-RU' => 'за 1 тонну',
                         'en' => 'per tonne',
                     ],
@@ -451,19 +451,19 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Пахта маҳсулотларини синовдан ўтказиш',
-                        'oz-OZ' => 'Paxta mahsulotlarini sinovdan o‘tkazish',
+                        'oz-OZ' => 'Paxta mahsulotlarini sinovdan ötkaziş',
                         'ru-RU' => 'Испытание хлопковой продукции',
                         'en' => 'Testing of cotton products',
                     ],
                     'name' => [
                         'uz-UZ' => 'Пахта маҳсулотларини классёрлик услубида синаш',
-                        'oz-OZ' => 'Paxta mahsulotlarini klassyorlik uslubida sinash',
+                        'oz-OZ' => 'Paxta mahsulotlarini klassyorlik uslubida sinaş',
                         'ru-RU' => 'Испытание хлопковой продукции классёрским методом',
                         'en' => 'Testing of cotton products by the classer method',
                     ],
                     'unit' => [
                         'uz-UZ' => '15 тоннагача бўлган маҳсулот учун',
-                        'oz-OZ' => '15 tonnagacha bo‘lgan mahsulot uchun',
+                        'oz-OZ' => '15 tonnagaça bölgan mahsulot uçun',
                         'ru-RU' => 'для продукции до 15 тонн',
                         'en' => 'for up to 15 tonnes',
                     ],
@@ -472,19 +472,19 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Пахта маҳсулотларини синовдан ўтказиш',
-                        'oz-OZ' => 'Paxta mahsulotlarini sinovdan o‘tkazish',
+                        'oz-OZ' => 'Paxta mahsulotlarini sinovdan ötkaziş',
                         'ru-RU' => 'Испытание хлопковой продукции',
                         'en' => 'Testing of cotton products',
                     ],
                     'name' => [
                         'uz-UZ' => 'Пахта маҳсулотларини классёрлик услубида синаш',
-                        'oz-OZ' => 'Paxta mahsulotlarini klassyorlik uslubida sinash',
+                        'oz-OZ' => 'Paxta mahsulotlarini klassyorlik uslubida sinaş',
                         'ru-RU' => 'Испытание хлопковой продукции классёрским методом',
                         'en' => 'Testing of cotton products by the classer method',
                     ],
                     'unit' => [
                         'uz-UZ' => '15 тоннадан ошган маҳсулотнинг ҳар тоннаси учун',
-                        'oz-OZ' => '15 tonnadan oshgan mahsulotning har tonnasi uchun',
+                        'oz-OZ' => '15 tonnadan oşgan mahsulotning har tonnasi uçun',
                         'ru-RU' => 'за каждую тонну свыше 15 тонн',
                         'en' => 'per tonne above 15 tonnes',
                     ],
@@ -493,19 +493,19 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Пахта маҳсулотларини синовдан ўтказиш',
-                        'oz-OZ' => 'Paxta mahsulotlarini sinovdan o‘tkazish',
+                        'oz-OZ' => 'Paxta mahsulotlarini sinovdan ötkaziş',
                         'ru-RU' => 'Испытание хлопковой продукции',
                         'en' => 'Testing of cotton products',
                     ],
                     'name' => [
                         'uz-UZ' => 'Кийим-кечак ва мебелбоп момиқ пахтани синаш',
-                        'oz-OZ' => 'Kiyim-kechak va mebelbop momiq paxtani sinash',
+                        'oz-OZ' => 'Kiyim-keçak va mebelbop momiq paxtani sinaş',
                         'ru-RU' => 'Испытание одёжной и мебельной ваты',
                         'en' => 'Testing of clothing and furniture cotton wadding',
                     ],
                     'unit' => [
                         'uz-UZ' => '15 тоннагача бўлган маҳсулот учун',
-                        'oz-OZ' => '15 tonnagacha bo‘lgan mahsulot uchun',
+                        'oz-OZ' => '15 tonnagaça bölgan mahsulot uçun',
                         'ru-RU' => 'для продукции до 15 тонн',
                         'en' => 'for up to 15 tonnes',
                     ],
@@ -514,19 +514,19 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Пахта маҳсулотларини синовдан ўтказиш',
-                        'oz-OZ' => 'Paxta mahsulotlarini sinovdan o‘tkazish',
+                        'oz-OZ' => 'Paxta mahsulotlarini sinovdan ötkaziş',
                         'ru-RU' => 'Испытание хлопковой продукции',
                         'en' => 'Testing of cotton products',
                     ],
                     'name' => [
                         'uz-UZ' => 'Кийим-кечак ва мебелбоп момиқ пахтани синаш',
-                        'oz-OZ' => 'Kiyim-kechak va mebelbop momiq paxtani sinash',
+                        'oz-OZ' => 'Kiyim-keçak va mebelbop momiq paxtani sinaş',
                         'ru-RU' => 'Испытание одёжной и мебельной ваты',
                         'en' => 'Testing of clothing and furniture cotton wadding',
                     ],
                     'unit' => [
                         'uz-UZ' => '15 тоннадан ошган маҳсулотнинг ҳар тоннаси учун',
-                        'oz-OZ' => '15 tonnadan oshgan mahsulotning har tonnasi uchun',
+                        'oz-OZ' => '15 tonnadan oşgan mahsulotning har tonnasi uçun',
                         'ru-RU' => 'за каждую тонну свыше 15 тонн',
                         'en' => 'per tonne above 15 tonnes',
                     ],
@@ -535,19 +535,19 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Пахта маҳсулотларини синовдан ўтказиш',
-                        'oz-OZ' => 'Paxta mahsulotlarini sinovdan o‘tkazish',
+                        'oz-OZ' => 'Paxta mahsulotlarini sinovdan ötkaziş',
                         'ru-RU' => 'Испытание хлопковой продукции',
                         'en' => 'Testing of cotton products',
                     ],
                     'name' => [
                         'uz-UZ' => 'Пахта толасини HVI ускунасида синаш',
-                        'oz-OZ' => 'Paxta tolasini HVI uskunasida sinash',
+                        'oz-OZ' => 'Paxta tolasini HVI uskunasida sinaş',
                         'ru-RU' => 'Испытание хлопкового волокна на системе HVI',
                         'en' => 'HVI testing of cotton fibre',
                     ],
                     'unit' => [
                         'uz-UZ' => '1 та намуна учун',
-                        'oz-OZ' => '1 ta namuna uchun',
+                        'oz-OZ' => '1 ta namuna uçun',
                         'ru-RU' => 'за 1 образец',
                         'en' => 'per sample',
                     ],
@@ -556,19 +556,19 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Пахта маҳсулотларини синовдан ўтказиш',
-                        'oz-OZ' => 'Paxta mahsulotlarini sinovdan o‘tkazish',
+                        'oz-OZ' => 'Paxta mahsulotlarini sinovdan ötkaziş',
                         'ru-RU' => 'Испытание хлопковой продукции',
                         'en' => 'Testing of cotton products',
                     ],
                     'name' => [
                         'uz-UZ' => 'Пахта толасининг ширадорлигини SCT ускунасида аниқлаш',
-                        'oz-OZ' => 'Paxta tolasining shiradorligini SCT uskunasida aniqlash',
+                        'oz-OZ' => 'Paxta tolasining şiradorligini SCT uskunasida aniqlaş',
                         'ru-RU' => 'Определение клейкости хлопкового волокна на приборе SCT',
                         'en' => 'SCT stickiness test of cotton fibre',
                     ],
                     'unit' => [
                         'uz-UZ' => '1 та намуна учун',
-                        'oz-OZ' => '1 ta namuna uchun',
+                        'oz-OZ' => '1 ta namuna uçun',
                         'ru-RU' => 'за 1 образец',
                         'en' => 'per sample',
                     ],
@@ -577,19 +577,19 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Ташқи кўриниш намуналари (эталонлар)',
-                        'oz-OZ' => 'Tashqi ko‘rinish namunalari (etalonlar)',
+                        'oz-OZ' => 'Taşqi köriniş namunalari (etalonlar)',
                         'ru-RU' => 'Образцы внешнего вида (эталоны)',
                         'en' => 'Appearance standards (reference samples)',
                     ],
                     'name' => [
                         'uz-UZ' => 'Ўзбекистон Республикаси норезидентлари учун пахта толаси намуналарини тайёрлаш',
-                        'oz-OZ' => 'O‘zbekiston Respublikasi norezidentlari uchun paxta tolasi namunalarini tayyorlash',
+                        'oz-OZ' => 'Özbekiston Respublikasi norezidentlari uçun paxta tolasi namunalarini tayyorlaş',
                         'ru-RU' => 'Изготовление образцов хлопкового волокна для нерезидентов Республики Узбекистан',
                         'en' => 'Cotton fibre standards for non-residents of Uzbekistan',
                     ],
                     'unit' => [
                         'uz-UZ' => '1 та жамланма учун',
-                        'oz-OZ' => '1 ta jamlanma uchun',
+                        'oz-OZ' => '1 ta jamlanma uçun',
                         'ru-RU' => 'за 1 комплект',
                         'en' => 'per set',
                     ],
@@ -599,19 +599,19 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Ташқи кўриниш намуналари (эталонлар)',
-                        'oz-OZ' => 'Tashqi ko‘rinish namunalari (etalonlar)',
+                        'oz-OZ' => 'Taşqi köriniş namunalari (etalonlar)',
                         'ru-RU' => 'Образцы внешнего вида (эталоны)',
                         'en' => 'Appearance standards (reference samples)',
                     ],
                     'name' => [
                         'uz-UZ' => 'Пахта толаси намуналарини тайёрлаш',
-                        'oz-OZ' => 'Paxta tolasi namunalarini tayyorlash',
+                        'oz-OZ' => 'Paxta tolasi namunalarini tayyorlaş',
                         'ru-RU' => 'Изготовление образцов хлопкового волокна',
                         'en' => 'Preparation of cotton fibre standards',
                     ],
                     'unit' => [
                         'uz-UZ' => '1 та жамланма учун',
-                        'oz-OZ' => '1 ta jamlanma uchun',
+                        'oz-OZ' => '1 ta jamlanma uçun',
                         'ru-RU' => 'за 1 комплект',
                         'en' => 'per set',
                     ],
@@ -620,19 +620,19 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Ташқи кўриниш намуналари (эталонлар)',
-                        'oz-OZ' => 'Tashqi ko‘rinish namunalari (etalonlar)',
+                        'oz-OZ' => 'Taşqi köriniş namunalari (etalonlar)',
                         'ru-RU' => 'Образцы внешнего вида (эталоны)',
                         'en' => 'Appearance standards (reference samples)',
                     ],
                     'name' => [
                         'uz-UZ' => 'Пахта толаси намуналарини таъмирлаш',
-                        'oz-OZ' => 'Paxta tolasi namunalarini ta’mirlash',
+                        'oz-OZ' => 'Paxta tolasi namunalarini ta’mirlaş',
                         'ru-RU' => 'Восстановление образцов хлопкового волокна',
                         'en' => 'Restoration of cotton fibre standards',
                     ],
                     'unit' => [
                         'uz-UZ' => '1 та жамланма учун',
-                        'oz-OZ' => '1 ta jamlanma uchun',
+                        'oz-OZ' => '1 ta jamlanma uçun',
                         'ru-RU' => 'за 1 комплект',
                         'en' => 'per set',
                     ],
@@ -641,19 +641,19 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Ташқи кўриниш намуналари (эталонлар)',
-                        'oz-OZ' => 'Tashqi ko‘rinish namunalari (etalonlar)',
+                        'oz-OZ' => 'Taşqi köriniş namunalari (etalonlar)',
                         'ru-RU' => 'Образцы внешнего вида (эталоны)',
                         'en' => 'Appearance standards (reference samples)',
                     ],
                     'name' => [
                         'uz-UZ' => 'Пахта момиғи (линт) намуналарини тайёрлаш',
-                        'oz-OZ' => 'Paxta momig‘i (lint) namunalarini tayyorlash',
+                        'oz-OZ' => 'Paxta momiği (lint) namunalarini tayyorlaş',
                         'ru-RU' => 'Изготовление образцов хлопкового линта',
                         'en' => 'Preparation of cotton linters standards',
                     ],
                     'unit' => [
                         'uz-UZ' => '1 та жамланма учун',
-                        'oz-OZ' => '1 ta jamlanma uchun',
+                        'oz-OZ' => '1 ta jamlanma uçun',
                         'ru-RU' => 'за 1 комплект',
                         'en' => 'per set',
                     ],
@@ -662,19 +662,19 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Ташқи кўриниш намуналари (эталонлар)',
-                        'oz-OZ' => 'Tashqi ko‘rinish namunalari (etalonlar)',
+                        'oz-OZ' => 'Taşqi köriniş namunalari (etalonlar)',
                         'ru-RU' => 'Образцы внешнего вида (эталоны)',
                         'en' => 'Appearance standards (reference samples)',
                     ],
                     'name' => [
                         'uz-UZ' => 'Пахта момиғи (линт) намуналарини таъмирлаш',
-                        'oz-OZ' => 'Paxta momig‘i (lint) namunalarini ta’mirlash',
+                        'oz-OZ' => 'Paxta momiği (lint) namunalarini ta’mirlaş',
                         'ru-RU' => 'Восстановление образцов хлопкового линта',
                         'en' => 'Restoration of cotton linters standards',
                     ],
                     'unit' => [
                         'uz-UZ' => '1 та жамланма учун',
-                        'oz-OZ' => '1 ta jamlanma uchun',
+                        'oz-OZ' => '1 ta jamlanma uçun',
                         'ru-RU' => 'за 1 комплект',
                         'en' => 'per set',
                     ],
@@ -683,19 +683,19 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Ташқи кўриниш намуналари (эталонлар)',
-                        'oz-OZ' => 'Tashqi ko‘rinish namunalari (etalonlar)',
+                        'oz-OZ' => 'Taşqi köriniş namunalari (etalonlar)',
                         'ru-RU' => 'Образцы внешнего вида (эталоны)',
                         'en' => 'Appearance standards (reference samples)',
                     ],
                     'name' => [
                         'uz-UZ' => 'Линтерланган техник чигит намуналарини тайёрлаш',
-                        'oz-OZ' => 'Linterlangan texnik chigit namunalarini tayyorlash',
+                        'oz-OZ' => 'Linterlangan texnik çigit namunalarini tayyorlaş',
                         'ru-RU' => 'Изготовление образцов линтерованных технических семян',
                         'en' => 'Preparation of delinted industrial cottonseed standards',
                     ],
                     'unit' => [
                         'uz-UZ' => '1 та жамланма учун',
-                        'oz-OZ' => '1 ta jamlanma uchun',
+                        'oz-OZ' => '1 ta jamlanma uçun',
                         'ru-RU' => 'за 1 комплект',
                         'en' => 'per set',
                     ],
@@ -704,19 +704,19 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Ташқи кўриниш намуналари (эталонлар)',
-                        'oz-OZ' => 'Tashqi ko‘rinish namunalari (etalonlar)',
+                        'oz-OZ' => 'Taşqi köriniş namunalari (etalonlar)',
                         'ru-RU' => 'Образцы внешнего вида (эталоны)',
                         'en' => 'Appearance standards (reference samples)',
                     ],
                     'name' => [
                         'uz-UZ' => 'Линтерланган техник чигит намуналарини таъмирлаш',
-                        'oz-OZ' => 'Linterlangan texnik chigit namunalarini ta’mirlash',
+                        'oz-OZ' => 'Linterlangan texnik çigit namunalarini ta’mirlaş',
                         'ru-RU' => 'Восстановление образцов линтерованных технических семян',
                         'en' => 'Restoration of delinted industrial cottonseed standards',
                     ],
                     'unit' => [
                         'uz-UZ' => '1 та жамланма учун',
-                        'oz-OZ' => '1 ta jamlanma uchun',
+                        'oz-OZ' => '1 ta jamlanma uçun',
                         'ru-RU' => 'за 1 комплект',
                         'en' => 'per set',
                     ],
@@ -725,19 +725,19 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Ташқи кўриниш намуналари (эталонлар)',
-                        'oz-OZ' => 'Tashqi ko‘rinish namunalari (etalonlar)',
+                        'oz-OZ' => 'Taşqi köriniş namunalari (etalonlar)',
                         'ru-RU' => 'Образцы внешнего вида (эталоны)',
                         'en' => 'Appearance standards (reference samples)',
                     ],
                     'name' => [
                         'uz-UZ' => 'Жинланган техник чигит намуналарини тайёрлаш',
-                        'oz-OZ' => 'Jinlangan texnik chigit namunalarini tayyorlash',
+                        'oz-OZ' => 'Jinlangan texnik çigit namunalarini tayyorlaş',
                         'ru-RU' => 'Изготовление образцов опушённых технических семян',
                         'en' => 'Preparation of ginned industrial cottonseed standards',
                     ],
                     'unit' => [
                         'uz-UZ' => '1 та жамланма учун',
-                        'oz-OZ' => '1 ta jamlanma uchun',
+                        'oz-OZ' => '1 ta jamlanma uçun',
                         'ru-RU' => 'за 1 комплект',
                         'en' => 'per set',
                     ],
@@ -749,19 +749,19 @@ return [
             'slug' => 'uslugi-po-sertifikacii-zerna-zernobobovyh-i-produktov-ih-pererabotki',
             'title' => [
                 'uz-UZ' => 'Дон ва дон маҳсулотларини сертификатлаштириш',
-                'oz-OZ' => 'Don va don mahsulotlarini sertifikatlashtirish',
+                'oz-OZ' => 'Don va don mahsulotlarini sertifikatlaştiriş',
                 'ru-RU' => 'Сертификация зерна и продуктов его переработки',
                 'en' => 'Certification of grain and grain products',
             ],
             'summary' => [
                 'uz-UZ' => 'Товар дон, буғдой ва жавдар унини синаш ҳамда мувофиқлик сертификатини бериш.',
-                'oz-OZ' => 'Tovar don, bug‘doy va javdar unini sinash hamda muvofiqlik sertifikatini berish.',
+                'oz-OZ' => 'Tovar don, buğdoy va javdar unini sinaş hamda muvofiqlik sertifikatini beriş.',
                 'ru-RU' => 'Испытание товарного зерна, пшеничной и ржаной муки и выдача сертификата соответствия.',
                 'en' => 'Testing of commercial grain, wheat and rye flour and issue of certificates of conformity.',
             ],
             'content' => [
                 'uz-UZ' => '<h2>Ариза бериш</h2><p>Ариза <a href="https://singlewindow.uz/">singlewindow.uz</a> портали орқали берилади. Портал учун электрон рақамли имзо керак.</p><h2>Сертификатлаштириш идораси ва марказий лаборатория</h2><ul><li>Манзил: Тошкент шаҳри, Шайхонтоҳур тумани, М-14 мавзеси, 27-уй</li><li>Телефон: +998 71 244-87-56, +998 71 244-87-58</li><li>Электрон почта: <a href="mailto:donsert@agroxizmat.uz">donsert@agroxizmat.uz</a></li></ul><h2>Қорақалпоғистон Республикаси филиали лабораторияси</h2><ul><li>Манзил: Нукус шаҳри, Қўнғирот кўчаси, 9а-уй</li><li>Телефон: +998 61 224-72-50</li><li>Электрон почта: <a href="mailto:nukus@agroxizmat.uz">nukus@agroxizmat.uz</a></li></ul>',
-                'oz-OZ' => '<h2>Ariza berish</h2><p>Ariza <a href="https://singlewindow.uz/">singlewindow.uz</a> portali orqali beriladi. Portal uchun elektron raqamli imzo kerak.</p><h2>Sertifikatlashtirish idorasi va markaziy laboratoriya</h2><ul><li>Manzil: Toshkent shahri, Shayxontohur tumani, M-14 mavzesi, 27-uy</li><li>Telefon: +998 71 244-87-56, +998 71 244-87-58</li><li>Elektron pochta: <a href="mailto:donsert@agroxizmat.uz">donsert@agroxizmat.uz</a></li></ul><h2>Qoraqalpog‘iston Respublikasi filiali laboratoriyasi</h2><ul><li>Manzil: Nukus shahri, Qo‘ng‘irot ko‘chasi, 9a-uy</li><li>Telefon: +998 61 224-72-50</li><li>Elektron pochta: <a href="mailto:nukus@agroxizmat.uz">nukus@agroxizmat.uz</a></li></ul>',
+                'oz-OZ' => '<h2>Ariza beriş</h2><p>Ariza <a href="https://singlewindow.uz/">singlewindow.uz</a> portali orqali beriladi. Portal uçun elektron raqamli imzo kerak.</p><h2>Sertifikatlaştiriş idorasi va markaziy laboratoriya</h2><ul><li>Manzil: Toşkent şahri, Şayxontohur tumani, M-14 mavzesi, 27-uy</li><li>Telefon: +998 71 244-87-56, +998 71 244-87-58</li><li>Elektron poçta: <a href="mailto:donsert@agroxizmat.uz">donsert@agroxizmat.uz</a></li></ul><h2>Qoraqalpoğiston Respublikasi filiali laboratoriyasi</h2><ul><li>Manzil: Nukus şahri, Qönğirot köçasi, 9a-uy</li><li>Telefon: +998 61 224-72-50</li><li>Elektron poçta: <a href="mailto:nukus@agroxizmat.uz">nukus@agroxizmat.uz</a></li></ul>',
                 'ru-RU' => '<h2>Подача заявки</h2><p>Заявка подаётся через портал <a href="https://singlewindow.uz/">singlewindow.uz</a>. Для работы нужна электронная цифровая подпись.</p><h2>Орган по сертификации и центральная лаборатория</h2><ul><li>Адрес: город Ташкент, Шайхантахурский район, М-14, дом 27</li><li>Телефон: +998 71 244-87-56, +998 71 244-87-58</li><li>Электронная почта: <a href="mailto:donsert@agroxizmat.uz">donsert@agroxizmat.uz</a></li></ul><h2>Лаборатория филиала в Республике Каракалпакстан</h2><ul><li>Адрес: город Нукус, улица Кунградская, дом 9а</li><li>Телефон: +998 61 224-72-50</li><li>Электронная почта: <a href="mailto:nukus@agroxizmat.uz">nukus@agroxizmat.uz</a></li></ul>',
                 'en' => '<h2>How to apply</h2><p>Apply through <a href="https://singlewindow.uz/">singlewindow.uz</a>. An electronic digital signature is required.</p><h2>Certification body and central laboratory</h2><ul><li>Address: 27 M-14, Shaykhontohur District, Tashkent</li><li>Phone: +998 71 244-87-56, +998 71 244-87-58</li><li>Email: <a href="mailto:donsert@agroxizmat.uz">donsert@agroxizmat.uz</a></li></ul><h2>Laboratory in the Republic of Karakalpakstan</h2><ul><li>Address: 9a Kungirot Street, Nukus</li><li>Phone: +998 61 224-72-50</li><li>Email: <a href="mailto:nukus@agroxizmat.uz">nukus@agroxizmat.uz</a></li></ul>',
             ],
@@ -771,7 +771,7 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Дон ва уни қайта ишлаш маҳсулотларини сертификатлаштириш',
-                        'oz-OZ' => 'Don va uni qayta ishlash mahsulotlarini sertifikatlashtirish',
+                        'oz-OZ' => 'Don va uni qayta işlaş mahsulotlarini sertifikatlaştiriş',
                         'ru-RU' => 'Сертификация зерна и продуктов его переработки',
                         'en' => 'Certification of grain and its products',
                     ],
@@ -783,7 +783,7 @@ return [
                     ],
                     'unit' => [
                         'uz-UZ' => '1 партия учун',
-                        'oz-OZ' => '1 partiya uchun',
+                        'oz-OZ' => '1 partiya uçun',
                         'ru-RU' => 'за 1 партию',
                         'en' => 'per lot',
                     ],
@@ -792,13 +792,13 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Дон ва уни қайта ишлаш маҳсулотларини сертификатлаштириш',
-                        'oz-OZ' => 'Don va uni qayta ishlash mahsulotlarini sertifikatlashtirish',
+                        'oz-OZ' => 'Don va uni qayta işlaş mahsulotlarini sertifikatlaştiriş',
                         'ru-RU' => 'Сертификация зерна и продуктов его переработки',
                         'en' => 'Certification of grain and its products',
                     ],
                     'name' => [
                         'uz-UZ' => 'Буғдой уни',
-                        'oz-OZ' => 'Bug‘doy uni',
+                        'oz-OZ' => 'Buğdoy uni',
                         'ru-RU' => 'Пшеничная мука',
                         'en' => 'Wheat flour',
                     ],
@@ -807,7 +807,7 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Дон ва уни қайта ишлаш маҳсулотларини сертификатлаштириш',
-                        'oz-OZ' => 'Don va uni qayta ishlash mahsulotlarini sertifikatlashtirish',
+                        'oz-OZ' => 'Don va uni qayta işlaş mahsulotlarini sertifikatlaştiriş',
                         'ru-RU' => 'Сертификация зерна и продуктов его переработки',
                         'en' => 'Certification of grain and its products',
                     ],
@@ -825,25 +825,25 @@ return [
             'slug' => 'uslugi-po-sertifikacii-seman-selskohozajstvennyh-kultur',
             'title' => [
                 'uz-UZ' => 'Қишлоқ хўжалиги экинлари уруғларини сертификатлаштириш',
-                'oz-OZ' => 'Qishloq xo‘jaligi ekinlari urug‘larini sertifikatlashtirish',
+                'oz-OZ' => 'Qişloq xöjaligi ekinlari uruğlarini sertifikatlaştiriş',
                 'ru-RU' => 'Сертификация семян сельскохозяйственных культур',
                 'en' => 'Crop seed certification',
             ],
             'summary' => [
                 'uz-UZ' => 'Уруғ ва кўчатларнинг экинбоплик сифатини аниқлаш, сертификатлаштириш, уруғлик майдонларида мониторинг ўтказиш.',
-                'oz-OZ' => 'Urug‘ va ko‘chatlarning ekinboplik sifatini aniqlash, sertifikatlashtirish, urug‘lik maydonlarida monitoring o‘tkazish.',
+                'oz-OZ' => 'Uruğ va köçatlarning ekinboplik sifatini aniqlaş, sertifikatlaştiriş, uruğlik maydonlarida monitoring ötkaziş.',
                 'ru-RU' => 'Определение посевных качеств семян и саженцев, сертификация и мониторинг семенных посевов.',
                 'en' => 'Testing the sowing quality of seeds and saplings, certification and monitoring of seed fields.',
             ],
             'price_note' => [
                 'uz-UZ' => 'Нархнома 2023 йилда эълон қилинган. Базавий ҳисоблаш миқдорига (БҲМ) боғлиқ нархлар 2026 йил 1 сентябрдан амалдаги 440 000 сўм бўйича қайта ҳисобланган. Буюртма беришдан олдин нархни телефон орқали аниқлаштиринг.',
-                'oz-OZ' => 'Narxnoma 2023-yilda e’lon qilingan. Bazaviy hisoblash miqdoriga (BHM) bog‘liq narxlar 2026-yil 1-sentabrdan amaldagi 440 000 so‘m bo‘yicha qayta hisoblangan. Buyurtma berishdan oldin narxni telefon orqali aniqlashtiring.',
+                'oz-OZ' => 'Narxnoma 2023-yilda e’lon qilingan. Bazaviy hisoblaş miqdoriga (BHM) boğliq narxlar 2026-yil 1-sentabrdan amaldagi 440 000 söm böyiça qayta hisoblangan. Buyurtma berişdan oldin narxni telefon orqali aniqlaştiring.',
                 'ru-RU' => 'Прейскурант опубликован в 2023 году. Цены, привязанные к базовой расчётной величине (БРВ), пересчитаны исходя из 440 000 сумов, действующих с 1 сентября 2026 года. Перед заказом уточните цену по телефону.',
                 'en' => 'This price list was published in 2023. Prices tied to the base calculation value (BCV) are recalculated at UZS 440,000, in force since 1 September 2026. Please confirm the price by phone before ordering.',
             ],
             'content' => [
                 'uz-UZ' => '<h2>Ариза бериш</h2><p>Уруғлар 7-чизма бўйича сертификатлаштирилади. Аризани Ягона интерактив давлат хизматлари портали орқали бериш мумкин:</p><ul><li><a href="https://my.gov.uz/uz/service/709">Қишлоқ хўжалиги экинлари уруғларини сертификатлаш</a></li><li><a href="https://my.gov.uz/uz/service/713">Уруғлик пахта чигитини услубий таҳлил қилиш ва тупроқда нав тозалигини баҳолаш</a></li><li><a href="https://my.gov.uz/uz/service/714">Донли экинлар уруғларини услубий таҳлил қилиш ва тупроқда нав тозалигини баҳолаш</a></li><li><a href="https://my.gov.uz/uz/service/715">Уруғлар, дуккакли, мойли экинлар ва бошқа дон экинларини қайта ишлашни сертификатлаш</a></li></ul><p><img src="/uploads/2023/09/asa.jpg" alt=""></p><h2>Сертификатлаштириш идораси ва марказий синов лабораторияси</h2><ul><li>Манзил: Тошкент вилояти, Қибрай тумани, Бобур МФЙ, Бобур кўчаси, 1-уй</li><li>Телефон: +998 97 777-14-31, +998 97 104-00-77</li><li>Электрон почта: <a href="mailto:urugsert@agroxizmat.uz">urugsert@agroxizmat.uz</a></li></ul>',
-                'oz-OZ' => '<h2>Ariza berish</h2><p>Urug‘lar 7-chizma bo‘yicha sertifikatlashtiriladi. Arizani Yagona interaktiv davlat xizmatlari portali orqali berish mumkin:</p><ul><li><a href="https://my.gov.uz/uz/service/709">Qishloq xo‘jaligi ekinlari urug‘larini sertifikatlash</a></li><li><a href="https://my.gov.uz/uz/service/713">Urug‘lik paxta chigitini uslubiy tahlil qilish va tuproqda nav tozaligini baholash</a></li><li><a href="https://my.gov.uz/uz/service/714">Donli ekinlar urug‘larini uslubiy tahlil qilish va tuproqda nav tozaligini baholash</a></li><li><a href="https://my.gov.uz/uz/service/715">Urug‘lar, dukkakli, moyli ekinlar va boshqa don ekinlarini qayta ishlashni sertifikatlash</a></li></ul><p><img src="/uploads/2023/09/asa.jpg" alt=""></p><h2>Sertifikatlashtirish idorasi va markaziy sinov laboratoriyasi</h2><ul><li>Manzil: Toshkent viloyati, Qibray tumani, Bobur MFY, Bobur ko‘chasi, 1-uy</li><li>Telefon: +998 97 777-14-31, +998 97 104-00-77</li><li>Elektron pochta: <a href="mailto:urugsert@agroxizmat.uz">urugsert@agroxizmat.uz</a></li></ul>',
+                'oz-OZ' => '<h2>Ariza beriş</h2><p>Uruğlar 7-çizma böyiça sertifikatlaştiriladi. Arizani Yagona interaktiv davlat xizmatlari portali orqali beriş mumkin:</p><ul><li><a href="https://my.gov.uz/uz/service/709">Qişloq xöjaligi ekinlari uruğlarini sertifikatlaş</a></li><li><a href="https://my.gov.uz/uz/service/713">Uruğlik paxta çigitini uslubiy tahlil qiliş va tuproqda nav tozaligini baholaş</a></li><li><a href="https://my.gov.uz/uz/service/714">Donli ekinlar uruğlarini uslubiy tahlil qiliş va tuproqda nav tozaligini baholaş</a></li><li><a href="https://my.gov.uz/uz/service/715">Uruğlar, dukkakli, moyli ekinlar va boşqa don ekinlarini qayta işlaşni sertifikatlaş</a></li></ul><p><img src="/uploads/2023/09/asa.jpg" alt=""></p><h2>Sertifikatlaştiriş idorasi va markaziy sinov laboratoriyasi</h2><ul><li>Manzil: Toşkent viloyati, Qibray tumani, Bobur MFY, Bobur köçasi, 1-uy</li><li>Telefon: +998 97 777-14-31, +998 97 104-00-77</li><li>Elektron poçta: <a href="mailto:urugsert@agroxizmat.uz">urugsert@agroxizmat.uz</a></li></ul>',
                 'ru-RU' => '<h2>Подача заявки</h2><p>Семена сертифицируются по схеме 7. Заявку можно подать через Единый портал интерактивных государственных услуг:</p><ul><li><a href="https://my.gov.uz/uz/service/709">Сертификация семян сельскохозяйственных культур</a></li><li><a href="https://my.gov.uz/uz/service/713">Методический анализ посевных семян хлопчатника и грунтовая оценка сортовой чистоты</a></li><li><a href="https://my.gov.uz/uz/service/714">Методический анализ семян зерновых культур и грунтовая оценка сортовой чистоты</a></li><li><a href="https://my.gov.uz/uz/service/715">Сертификация переработки семян, бобовых, масличных и других зерновых культур</a></li></ul><p><img src="/uploads/2023/09/asa.jpg" alt=""></p><h2>Орган по сертификации и центральная испытательная лаборатория</h2><ul><li>Адрес: Ташкентская область, Кибрайский район, МФЙ Бобур, улица Бобура, дом 1</li><li>Телефон: +998 97 777-14-31, +998 97 104-00-77</li><li>Электронная почта: <a href="mailto:urugsert@agroxizmat.uz">urugsert@agroxizmat.uz</a></li></ul>',
                 'en' => '<h2>How to apply</h2><p>Seeds are certified under scheme 7. You can apply through the Single Portal of Interactive Public Services:</p><ul><li><a href="https://my.gov.uz/uz/service/709">Certification of crop seeds</a></li><li><a href="https://my.gov.uz/uz/service/713">Methodical analysis of cotton seed and field assessment of varietal purity</a></li><li><a href="https://my.gov.uz/uz/service/714">Methodical analysis of cereal seed and field assessment of varietal purity</a></li><li><a href="https://my.gov.uz/uz/service/715">Certification of processing of seeds, legumes, oilseeds and other grain crops</a></li></ul><p><img src="/uploads/2023/09/asa.jpg" alt=""></p><h2>Certification body and central testing laboratory</h2><ul><li>Address: 1 Bobur Street, Bobur MFY, Qibray District, Tashkent Region</li><li>Phone: +998 97 777-14-31, +998 97 104-00-77</li><li>Email: <a href="mailto:urugsert@agroxizmat.uz">urugsert@agroxizmat.uz</a></li></ul>',
             ],
@@ -853,19 +853,19 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Сертификатлаштириш хизматлари',
-                        'oz-OZ' => 'Sertifikatlashtirish xizmatlari',
+                        'oz-OZ' => 'Sertifikatlaştiriş xizmatlari',
                         'ru-RU' => 'Услуги по сертификации',
                         'en' => 'Certification services',
                     ],
                     'name' => [
                         'uz-UZ' => 'Уруғлик дон',
-                        'oz-OZ' => 'Urug‘lik don',
+                        'oz-OZ' => 'Uruğlik don',
                         'ru-RU' => 'Семенное зерно',
                         'en' => 'Seed grain',
                     ],
                     'unit' => [
                         'uz-UZ' => '1 тонна учун',
-                        'oz-OZ' => '1 tonna uchun',
+                        'oz-OZ' => '1 tonna uçun',
                         'ru-RU' => 'за 1 тонну',
                         'en' => 'per tonne',
                     ],
@@ -874,19 +874,19 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Сертификатлаштириш хизматлари',
-                        'oz-OZ' => 'Sertifikatlashtirish xizmatlari',
+                        'oz-OZ' => 'Sertifikatlaştiriş xizmatlari',
                         'ru-RU' => 'Услуги по сертификации',
                         'en' => 'Certification services',
                     ],
                     'name' => [
                         'uz-UZ' => 'Уруғлик чигит',
-                        'oz-OZ' => 'Urug‘lik chigit',
+                        'oz-OZ' => 'Uruğlik çigit',
                         'ru-RU' => 'Посевные семена хлопчатника',
                         'en' => 'Cotton planting seed',
                     ],
                     'unit' => [
                         'uz-UZ' => '1 тонна учун',
-                        'oz-OZ' => '1 tonna uchun',
+                        'oz-OZ' => '1 tonna uçun',
                         'ru-RU' => 'за 1 тонну',
                         'en' => 'per tonne',
                     ],
@@ -895,19 +895,19 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Сертификатлаштириш хизматлари',
-                        'oz-OZ' => 'Sertifikatlashtirish xizmatlari',
+                        'oz-OZ' => 'Sertifikatlaştiriş xizmatlari',
                         'ru-RU' => 'Услуги по сертификации',
                         'en' => 'Certification services',
                     ],
                     'name' => [
                         'uz-UZ' => 'Уруғлик картошка',
-                        'oz-OZ' => 'Urug‘lik kartoshka',
+                        'oz-OZ' => 'Uruğlik kartoşka',
                         'ru-RU' => 'Семенной картофель',
                         'en' => 'Seed potatoes',
                     ],
                     'unit' => [
                         'uz-UZ' => '1 тонна учун',
-                        'oz-OZ' => '1 tonna uchun',
+                        'oz-OZ' => '1 tonna uçun',
                         'ru-RU' => 'за 1 тонну',
                         'en' => 'per tonne',
                     ],
@@ -916,13 +916,13 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Сертификатлаштириш хизматлари',
-                        'oz-OZ' => 'Sertifikatlashtirish xizmatlari',
+                        'oz-OZ' => 'Sertifikatlaştiriş xizmatlari',
                         'ru-RU' => 'Услуги по сертификации',
                         'en' => 'Certification services',
                     ],
                     'name' => [
                         'uz-UZ' => 'Уруғлик маккажўхори',
-                        'oz-OZ' => 'Urug‘lik makkajo‘xori',
+                        'oz-OZ' => 'Uruğlik makkajöxori',
                         'ru-RU' => 'Семена кукурузы',
                         'en' => 'Maize seed',
                     ],
@@ -937,13 +937,13 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Сертификатлаштириш хизматлари',
-                        'oz-OZ' => 'Sertifikatlashtirish xizmatlari',
+                        'oz-OZ' => 'Sertifikatlaştiriş xizmatlari',
                         'ru-RU' => 'Услуги по сертификации',
                         'en' => 'Certification services',
                     ],
                     'name' => [
                         'uz-UZ' => 'Уруғлик пиёз (барча турлари)',
-                        'oz-OZ' => 'Urug‘lik piyoz (barcha turlari)',
+                        'oz-OZ' => 'Uruğlik piyoz (barça turlari)',
                         'ru-RU' => 'Семенной лук (все виды)',
                         'en' => 'Onion seed (all types)',
                     ],
@@ -958,13 +958,13 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Сертификатлаштириш хизматлари',
-                        'oz-OZ' => 'Sertifikatlashtirish xizmatlari',
+                        'oz-OZ' => 'Sertifikatlaştiriş xizmatlari',
                         'ru-RU' => 'Услуги по сертификации',
                         'en' => 'Certification services',
                     ],
                     'name' => [
                         'uz-UZ' => 'Уруғлик соя',
-                        'oz-OZ' => 'Urug‘lik soya',
+                        'oz-OZ' => 'Uruğlik soya',
                         'ru-RU' => 'Семена сои',
                         'en' => 'Soybean seed',
                     ],
@@ -979,13 +979,13 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Сертификатлаштириш хизматлари',
-                        'oz-OZ' => 'Sertifikatlashtirish xizmatlari',
+                        'oz-OZ' => 'Sertifikatlaştiriş xizmatlari',
                         'ru-RU' => 'Услуги по сертификации',
                         'en' => 'Certification services',
                     ],
                     'name' => [
                         'uz-UZ' => 'Уруғлик шоли',
-                        'oz-OZ' => 'Urug‘lik sholi',
+                        'oz-OZ' => 'Uruğlik şoli',
                         'ru-RU' => 'Семена риса',
                         'en' => 'Rice seed',
                     ],
@@ -1000,13 +1000,13 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Сертификатлаштириш хизматлари',
-                        'oz-OZ' => 'Sertifikatlashtirish xizmatlari',
+                        'oz-OZ' => 'Sertifikatlaştiriş xizmatlari',
                         'ru-RU' => 'Услуги по сертификации',
                         'en' => 'Certification services',
                     ],
                     'name' => [
                         'uz-UZ' => 'Уруғлик мош',
-                        'oz-OZ' => 'Urug‘lik mosh',
+                        'oz-OZ' => 'Uruğlik moş',
                         'ru-RU' => 'Семена маша',
                         'en' => 'Mung bean seed',
                     ],
@@ -1021,13 +1021,13 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Сертификатлаштириш хизматлари',
-                        'oz-OZ' => 'Sertifikatlashtirish xizmatlari',
+                        'oz-OZ' => 'Sertifikatlaştiriş xizmatlari',
                         'ru-RU' => 'Услуги по сертификации',
                         'en' => 'Certification services',
                     ],
                     'name' => [
                         'uz-UZ' => 'Уруғлик гречиха (маржумак)',
-                        'oz-OZ' => 'Urug‘lik grechixa (marjumak)',
+                        'oz-OZ' => 'Uruğlik greçixa (marjumak)',
                         'ru-RU' => 'Семена гречихи',
                         'en' => 'Buckwheat seed',
                     ],
@@ -1042,13 +1042,13 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Сертификатлаштириш хизматлари',
-                        'oz-OZ' => 'Sertifikatlashtirish xizmatlari',
+                        'oz-OZ' => 'Sertifikatlaştiriş xizmatlari',
                         'ru-RU' => 'Услуги по сертификации',
                         'en' => 'Certification services',
                     ],
                     'name' => [
                         'uz-UZ' => 'Уруғлик тамаки ва махорка',
-                        'oz-OZ' => 'Urug‘lik tamaki va maxorka',
+                        'oz-OZ' => 'Uruğlik tamaki va maxorka',
                         'ru-RU' => 'Семена табака и махорки',
                         'en' => 'Tobacco and makhorka seed',
                     ],
@@ -1063,13 +1063,13 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Сертификатлаштириш хизматлари',
-                        'oz-OZ' => 'Sertifikatlashtirish xizmatlari',
+                        'oz-OZ' => 'Sertifikatlaştiriş xizmatlari',
                         'ru-RU' => 'Услуги по сертификации',
                         'en' => 'Certification services',
                     ],
                     'name' => [
                         'uz-UZ' => 'Уруғлик беда',
-                        'oz-OZ' => 'Urug‘lik beda',
+                        'oz-OZ' => 'Uruğlik beda',
                         'ru-RU' => 'Семена люцерны',
                         'en' => 'Alfalfa seed',
                     ],
@@ -1084,13 +1084,13 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Сертификатлаштириш хизматлари',
-                        'oz-OZ' => 'Sertifikatlashtirish xizmatlari',
+                        'oz-OZ' => 'Sertifikatlaştiriş xizmatlari',
                         'ru-RU' => 'Услуги по сертификации',
                         'en' => 'Certification services',
                     ],
                     'name' => [
                         'uz-UZ' => 'Уруғлик булғори (ширин) қалампир',
-                        'oz-OZ' => 'Urug‘lik bulg‘ori (shirin) qalampir',
+                        'oz-OZ' => 'Uruğlik bulğori (şirin) qalampir',
                         'ru-RU' => 'Семена сладкого перца',
                         'en' => 'Sweet pepper seed',
                     ],
@@ -1105,13 +1105,13 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Сертификатлаштириш хизматлари',
-                        'oz-OZ' => 'Sertifikatlashtirish xizmatlari',
+                        'oz-OZ' => 'Sertifikatlaştiriş xizmatlari',
                         'ru-RU' => 'Услуги по сертификации',
                         'en' => 'Certification services',
                     ],
                     'name' => [
                         'uz-UZ' => 'Уруғлик кунгабоқар',
-                        'oz-OZ' => 'Urug‘lik kungaboqar',
+                        'oz-OZ' => 'Uruğlik kungaboqar',
                         'ru-RU' => 'Семена подсолнечника',
                         'en' => 'Sunflower seed',
                     ],
@@ -1126,13 +1126,13 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Сертификатлаштириш хизматлари',
-                        'oz-OZ' => 'Sertifikatlashtirish xizmatlari',
+                        'oz-OZ' => 'Sertifikatlaştiriş xizmatlari',
                         'ru-RU' => 'Услуги по сертификации',
                         'en' => 'Certification services',
                     ],
                     'name' => [
                         'uz-UZ' => 'Уруғлик қовоқ (барча турлари)',
-                        'oz-OZ' => 'Urug‘lik qovoq (barcha turlari)',
+                        'oz-OZ' => 'Uruğlik qovoq (barça turlari)',
                         'ru-RU' => 'Семена тыквы (все виды)',
                         'en' => 'Pumpkin seed (all types)',
                     ],
@@ -1147,13 +1147,13 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Сертификатлаштириш хизматлари',
-                        'oz-OZ' => 'Sertifikatlashtirish xizmatlari',
+                        'oz-OZ' => 'Sertifikatlaştiriş xizmatlari',
                         'ru-RU' => 'Услуги по сертификации',
                         'en' => 'Certification services',
                     ],
                     'name' => [
                         'uz-UZ' => 'Уруғлик қовун',
-                        'oz-OZ' => 'Urug‘lik qovun',
+                        'oz-OZ' => 'Uruğlik qovun',
                         'ru-RU' => 'Семена дыни',
                         'en' => 'Melon seed',
                     ],
@@ -1168,13 +1168,13 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Сертификатлаштириш хизматлари',
-                        'oz-OZ' => 'Sertifikatlashtirish xizmatlari',
+                        'oz-OZ' => 'Sertifikatlaştiriş xizmatlari',
                         'ru-RU' => 'Услуги по сертификации',
                         'en' => 'Certification services',
                     ],
                     'name' => [
                         'uz-UZ' => 'Уруғлик тарвуз',
-                        'oz-OZ' => 'Urug‘lik tarvuz',
+                        'oz-OZ' => 'Uruğlik tarvuz',
                         'ru-RU' => 'Семена арбуза',
                         'en' => 'Watermelon seed',
                     ],
@@ -1189,13 +1189,13 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Сертификатлаштириш хизматлари',
-                        'oz-OZ' => 'Sertifikatlashtirish xizmatlari',
+                        'oz-OZ' => 'Sertifikatlaştiriş xizmatlari',
                         'ru-RU' => 'Услуги по сертификации',
                         'en' => 'Certification services',
                     ],
                     'name' => [
                         'uz-UZ' => 'Уруғлик ем-хашак ва ош лавлаги',
-                        'oz-OZ' => 'Urug‘lik yem-xashak va osh lavlagi',
+                        'oz-OZ' => 'Uruğlik yem-xaşak va oş lavlagi',
                         'ru-RU' => 'Семена кормовой и столовой свёклы',
                         'en' => 'Fodder and table beet seed',
                     ],
@@ -1210,13 +1210,13 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Сертификатлаштириш хизматлари',
-                        'oz-OZ' => 'Sertifikatlashtirish xizmatlari',
+                        'oz-OZ' => 'Sertifikatlaştiriş xizmatlari',
                         'ru-RU' => 'Услуги по сертификации',
                         'en' => 'Certification services',
                     ],
                     'name' => [
                         'uz-UZ' => 'Уруғлик каноп',
-                        'oz-OZ' => 'Urug‘lik kanop',
+                        'oz-OZ' => 'Uruğlik kanop',
                         'ru-RU' => 'Семена кенафа',
                         'en' => 'Kenaf seed',
                     ],
@@ -1231,13 +1231,13 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Сертификатлаштириш хизматлари',
-                        'oz-OZ' => 'Sertifikatlashtirish xizmatlari',
+                        'oz-OZ' => 'Sertifikatlaştiriş xizmatlari',
                         'ru-RU' => 'Услуги по сертификации',
                         'en' => 'Certification services',
                     ],
                     'name' => [
                         'uz-UZ' => 'Уруғлик нўхот',
-                        'oz-OZ' => 'Urug‘lik no‘xot',
+                        'oz-OZ' => 'Uruğlik nöxot',
                         'ru-RU' => 'Семена нута',
                         'en' => 'Chickpea seed',
                     ],
@@ -1252,13 +1252,13 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Сертификатлаштириш хизматлари',
-                        'oz-OZ' => 'Sertifikatlashtirish xizmatlari',
+                        'oz-OZ' => 'Sertifikatlaştiriş xizmatlari',
                         'ru-RU' => 'Услуги по сертификации',
                         'en' => 'Certification services',
                     ],
                     'name' => [
                         'uz-UZ' => 'Уруғлик жўхори (сорго)',
-                        'oz-OZ' => 'Urug‘lik jo‘xori (sorgo)',
+                        'oz-OZ' => 'Uruğlik jöxori (sorgo)',
                         'ru-RU' => 'Семена сорго',
                         'en' => 'Sorghum seed',
                     ],
@@ -1273,13 +1273,13 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Сертификатлаштириш хизматлари',
-                        'oz-OZ' => 'Sertifikatlashtirish xizmatlari',
+                        'oz-OZ' => 'Sertifikatlaştiriş xizmatlari',
                         'ru-RU' => 'Услуги по сертификации',
                         'en' => 'Certification services',
                     ],
                     'name' => [
                         'uz-UZ' => 'Уруғлик сабзи',
-                        'oz-OZ' => 'Urug‘lik sabzi',
+                        'oz-OZ' => 'Uruğlik sabzi',
                         'ru-RU' => 'Семена моркови',
                         'en' => 'Carrot seed',
                     ],
@@ -1294,13 +1294,13 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Сертификатлаштириш хизматлари',
-                        'oz-OZ' => 'Sertifikatlashtirish xizmatlari',
+                        'oz-OZ' => 'Sertifikatlaştiriş xizmatlari',
                         'ru-RU' => 'Услуги по сертификации',
                         'en' => 'Certification services',
                     ],
                     'name' => [
                         'uz-UZ' => 'Уруғлик кунжут',
-                        'oz-OZ' => 'Urug‘lik kunjut',
+                        'oz-OZ' => 'Uruğlik kunjut',
                         'ru-RU' => 'Семена кунжута',
                         'en' => 'Sesame seed',
                     ],
@@ -1315,13 +1315,13 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Сертификатлаштириш хизматлари',
-                        'oz-OZ' => 'Sertifikatlashtirish xizmatlari',
+                        'oz-OZ' => 'Sertifikatlaştiriş xizmatlari',
                         'ru-RU' => 'Услуги по сертификации',
                         'en' => 'Certification services',
                     ],
                     'name' => [
                         'uz-UZ' => 'Бошқа уруғлар',
-                        'oz-OZ' => 'Boshqa urug‘lar',
+                        'oz-OZ' => 'Boşqa uruğlar',
                         'ru-RU' => 'Другие семена',
                         'en' => 'Other seeds',
                     ],
@@ -1336,19 +1336,19 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Сертификатлаштириш хизматлари',
-                        'oz-OZ' => 'Sertifikatlashtirish xizmatlari',
+                        'oz-OZ' => 'Sertifikatlaştiriş xizmatlari',
                         'ru-RU' => 'Услуги по сертификации',
                         'en' => 'Certification services',
                     ],
                     'name' => [
                         'uz-UZ' => 'Уруғ ва данакли кўчатлар',
-                        'oz-OZ' => 'Urug‘ va danakli ko‘chatlar',
+                        'oz-OZ' => 'Uruğ va danakli köçatlar',
                         'ru-RU' => 'Саженцы семечковых и косточковых культур',
                         'en' => 'Pome and stone fruit saplings',
                     ],
                     'unit' => [
                         'uz-UZ' => '1 дона учун',
-                        'oz-OZ' => '1 dona uchun',
+                        'oz-OZ' => '1 dona uçun',
                         'ru-RU' => 'за 1 штуку',
                         'en' => 'per item',
                     ],
@@ -1357,19 +1357,19 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Сертификатлаштириш хизматлари',
-                        'oz-OZ' => 'Sertifikatlashtirish xizmatlari',
+                        'oz-OZ' => 'Sertifikatlaştiriş xizmatlari',
                         'ru-RU' => 'Услуги по сертификации',
                         'en' => 'Certification services',
                     ],
                     'name' => [
                         'uz-UZ' => 'Узум (ток) кўчатлари',
-                        'oz-OZ' => 'Uzum (tok) ko‘chatlari',
+                        'oz-OZ' => 'Uzum (tok) köçatlari',
                         'ru-RU' => 'Саженцы винограда',
                         'en' => 'Grape saplings',
                     ],
                     'unit' => [
                         'uz-UZ' => '1 дона учун',
-                        'oz-OZ' => '1 dona uchun',
+                        'oz-OZ' => '1 dona uçun',
                         'ru-RU' => 'за 1 штуку',
                         'en' => 'per item',
                     ],
@@ -1378,19 +1378,19 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Сертификатлаштириш хизматлари',
-                        'oz-OZ' => 'Sertifikatlashtirish xizmatlari',
+                        'oz-OZ' => 'Sertifikatlaştiriş xizmatlari',
                         'ru-RU' => 'Услуги по сертификации',
                         'en' => 'Certification services',
                     ],
                     'name' => [
                         'uz-UZ' => 'Атиргул кўчатлари',
-                        'oz-OZ' => 'Atirgul ko‘chatlari',
+                        'oz-OZ' => 'Atirgul köçatlari',
                         'ru-RU' => 'Саженцы роз',
                         'en' => 'Rose saplings',
                     ],
                     'unit' => [
                         'uz-UZ' => '1 дона учун',
-                        'oz-OZ' => '1 dona uchun',
+                        'oz-OZ' => '1 dona uçun',
                         'ru-RU' => 'за 1 штуку',
                         'en' => 'per item',
                     ],
@@ -1399,19 +1399,19 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Экинбоплик сифат кўрсаткичларини аниқлаш',
-                        'oz-OZ' => 'Ekinboplik sifat ko‘rsatkichlarini aniqlash',
+                        'oz-OZ' => 'Ekinboplik sifat körsatkiçlarini aniqlaş',
                         'ru-RU' => 'Определение посевных качеств',
                         'en' => 'Testing of sowing qualities',
                     ],
                     'name' => [
                         'uz-UZ' => 'Уруғлик бошоқли дон яшовчанлигини аниқлаш',
-                        'oz-OZ' => 'Urug‘lik boshoqli don yashovchanligini aniqlash',
+                        'oz-OZ' => 'Uruğlik boşoqli don yaşovçanligini aniqlaş',
                         'ru-RU' => 'Определение жизнеспособности семян колосовых культур',
                         'en' => 'Viability of cereal seed',
                     ],
                     'unit' => [
                         'uz-UZ' => '1 тонна учун',
-                        'oz-OZ' => '1 tonna uchun',
+                        'oz-OZ' => '1 tonna uçun',
                         'ru-RU' => 'за 1 тонну',
                         'en' => 'per tonne',
                     ],
@@ -1420,19 +1420,19 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Экинбоплик сифат кўрсаткичларини аниқлаш',
-                        'oz-OZ' => 'Ekinboplik sifat ko‘rsatkichlarini aniqlash',
+                        'oz-OZ' => 'Ekinboplik sifat körsatkiçlarini aniqlaş',
                         'ru-RU' => 'Определение посевных качеств',
                         'en' => 'Testing of sowing qualities',
                     ],
                     'name' => [
                         'uz-UZ' => 'Жамғарилган уруғлик шоли яшовчанлигини аниқлаш',
-                        'oz-OZ' => 'Jamg‘arilgan urug‘lik sholi yashovchanligini aniqlash',
+                        'oz-OZ' => 'Jamğarilgan uruğlik şoli yaşovçanligini aniqlaş',
                         'ru-RU' => 'Определение жизнеспособности заготовленных семян риса',
                         'en' => 'Viability of stored rice seed',
                     ],
                     'unit' => [
                         'uz-UZ' => '1 тонна учун',
-                        'oz-OZ' => '1 tonna uchun',
+                        'oz-OZ' => '1 tonna uçun',
                         'ru-RU' => 'за 1 тонну',
                         'en' => 'per tonne',
                     ],
@@ -1441,19 +1441,19 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Экинбоплик сифат кўрсаткичларини аниқлаш',
-                        'oz-OZ' => 'Ekinboplik sifat ko‘rsatkichlarini aniqlash',
+                        'oz-OZ' => 'Ekinboplik sifat körsatkiçlarini aniqlaş',
                         'ru-RU' => 'Определение посевных качеств',
                         'en' => 'Testing of sowing qualities',
                     ],
                     'name' => [
                         'uz-UZ' => 'Жамғарилган уруғлик соя яшовчанлигини аниқлаш',
-                        'oz-OZ' => 'Jamg‘arilgan urug‘lik soya yashovchanligini aniqlash',
+                        'oz-OZ' => 'Jamğarilgan uruğlik soya yaşovçanligini aniqlaş',
                         'ru-RU' => 'Определение жизнеспособности заготовленных семян сои',
                         'en' => 'Viability of stored soybean seed',
                     ],
                     'unit' => [
                         'uz-UZ' => '1 тонна учун',
-                        'oz-OZ' => '1 tonna uchun',
+                        'oz-OZ' => '1 tonna uçun',
                         'ru-RU' => 'за 1 тонну',
                         'en' => 'per tonne',
                     ],
@@ -1462,13 +1462,13 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Экинбоплик сифат кўрсаткичларини аниқлаш',
-                        'oz-OZ' => 'Ekinboplik sifat ko‘rsatkichlarini aniqlash',
+                        'oz-OZ' => 'Ekinboplik sifat körsatkiçlarini aniqlaş',
                         'ru-RU' => 'Определение посевных качеств',
                         'en' => 'Testing of sowing qualities',
                     ],
                     'name' => [
                         'uz-UZ' => 'Уруғлик пахта ғарамларининг дастлабки прогноз синовлари',
-                        'oz-OZ' => 'Urug‘lik paxta g‘aramlarining dastlabki prognoz sinovlari',
+                        'oz-OZ' => 'Uruğlik paxta ğaramlarining dastlabki prognoz sinovlari',
                         'ru-RU' => 'Предварительные прогнозные испытания бунтов семенного хлопка',
                         'en' => 'Preliminary forecast tests of seed cotton stacks',
                     ],
@@ -1483,19 +1483,19 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Экинбоплик сифат кўрсаткичларини аниқлаш',
-                        'oz-OZ' => 'Ekinboplik sifat ko‘rsatkichlarini aniqlash',
+                        'oz-OZ' => 'Ekinboplik sifat körsatkiçlarini aniqlaş',
                         'ru-RU' => 'Определение посевных качеств',
                         'en' => 'Testing of sowing qualities',
                     ],
                     'name' => [
                         'uz-UZ' => 'Уруғлик пахта ғарамларининг дастлабки прогноз синовлари',
-                        'oz-OZ' => 'Urug‘lik paxta g‘aramlarining dastlabki prognoz sinovlari',
+                        'oz-OZ' => 'Uruğlik paxta ğaramlarining dastlabki prognoz sinovlari',
                         'ru-RU' => 'Предварительные прогнозные испытания бунтов семенного хлопка',
                         'en' => 'Preliminary forecast tests of seed cotton stacks',
                     ],
                     'unit' => [
                         'uz-UZ' => '1 тонна учун',
-                        'oz-OZ' => '1 tonna uchun',
+                        'oz-OZ' => '1 tonna uçun',
                         'ru-RU' => 'за 1 тонну',
                         'en' => 'per tonne',
                     ],
@@ -1504,19 +1504,19 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Экинбоплик сифат кўрсаткичларини аниқлаш',
-                        'oz-OZ' => 'Ekinboplik sifat ko‘rsatkichlarini aniqlash',
+                        'oz-OZ' => 'Ekinboplik sifat körsatkiçlarini aniqlaş',
                         'ru-RU' => 'Определение посевных качеств',
                         'en' => 'Testing of sowing qualities',
                     ],
                     'name' => [
                         'uz-UZ' => 'Уруғлик пахтани тозалаш ва сақлашга тайёрлаш ҳамда чигитни ҳар 2 соатда экинбоплик кўрсаткичлари бўйича синаш',
-                        'oz-OZ' => 'Urug‘lik paxtani tozalash va saqlashga tayyorlash hamda chigitni har 2 soatda ekinboplik ko‘rsatkichlari bo‘yicha sinash',
+                        'oz-OZ' => 'Uruğlik paxtani tozalaş va saqlaşga tayyorlaş hamda çigitni har 2 soatda ekinboplik körsatkiçlari böyiça sinaş',
                         'ru-RU' => 'Подготовка к очистке и хранению семенного хлопка и испытание семян на посевные качества каждые 2 часа',
                         'en' => 'Preparation for cleaning and storage of seed cotton with sowing quality tests every 2 hours',
                     ],
                     'unit' => [
                         'uz-UZ' => '1 тонна учун',
-                        'oz-OZ' => '1 tonna uchun',
+                        'oz-OZ' => '1 tonna uçun',
                         'ru-RU' => 'за 1 тонну',
                         'en' => 'per tonne',
                     ],
@@ -1525,19 +1525,19 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Экинбоплик сифат кўрсаткичларини аниқлаш',
-                        'oz-OZ' => 'Ekinboplik sifat ko‘rsatkichlarini aniqlash',
+                        'oz-OZ' => 'Ekinboplik sifat körsatkiçlarini aniqlaş',
                         'ru-RU' => 'Определение посевных качеств',
                         'en' => 'Testing of sowing qualities',
                     ],
                     'name' => [
                         'uz-UZ' => 'Уруғлик чигитни дорилаш жараёнида ҳар 2 соатда экинбоплик кўрсаткичлари бўйича синаш',
-                        'oz-OZ' => 'Urug‘lik chigitni dorilash jarayonida har 2 soatda ekinboplik ko‘rsatkichlari bo‘yicha sinash',
+                        'oz-OZ' => 'Uruğlik çigitni dorilaş jarayonida har 2 soatda ekinboplik körsatkiçlari böyiça sinaş',
                         'ru-RU' => 'Испытание семян хлопчатника на посевные качества каждые 2 часа при протравливании',
                         'en' => 'Sowing quality tests of cotton seed every 2 hours during treatment',
                     ],
                     'unit' => [
                         'uz-UZ' => '1 тонна учун',
-                        'oz-OZ' => '1 tonna uchun',
+                        'oz-OZ' => '1 tonna uçun',
                         'ru-RU' => 'за 1 тонну',
                         'en' => 'per tonne',
                     ],
@@ -1546,19 +1546,19 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Экинбоплик сифат кўрсаткичларини аниқлаш',
-                        'oz-OZ' => 'Ekinboplik sifat ko‘rsatkichlarini aniqlash',
+                        'oz-OZ' => 'Ekinboplik sifat körsatkiçlarini aniqlaş',
                         'ru-RU' => 'Определение посевных качеств',
                         'en' => 'Testing of sowing qualities',
                     ],
                     'name' => [
                         'uz-UZ' => 'Уруғлик донни тозалаш-саралаш, дорилаш, қадоқлаш ва сақлаш жараёнида ҳар 2 соатда экинбоплик кўрсаткичлари бўйича синаш',
-                        'oz-OZ' => 'Urug‘lik donni tozalash-saralash, dorilash, qadoqlash va saqlash jarayonida har 2 soatda ekinboplik ko‘rsatkichlari bo‘yicha sinash',
+                        'oz-OZ' => 'Uruğlik donni tozalaş-saralaş, dorilaş, qadoqlaş va saqlaş jarayonida har 2 soatda ekinboplik körsatkiçlari böyiça sinaş',
                         'ru-RU' => 'Испытание семенного зерна на посевные качества каждые 2 часа при очистке, сортировке, протравливании, упаковке и хранении',
                         'en' => 'Sowing quality tests of seed grain every 2 hours during cleaning, sorting, treatment, packing and storage',
                     ],
                     'unit' => [
                         'uz-UZ' => '1 тонна учун',
-                        'oz-OZ' => '1 tonna uchun',
+                        'oz-OZ' => '1 tonna uçun',
                         'ru-RU' => 'за 1 тонну',
                         'en' => 'per tonne',
                     ],
@@ -1567,13 +1567,13 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Экинбоплик сифат кўрсаткичларини аниқлаш',
-                        'oz-OZ' => 'Ekinboplik sifat ko‘rsatkichlarini aniqlash',
+                        'oz-OZ' => 'Ekinboplik sifat körsatkiçlarini aniqlaş',
                         'ru-RU' => 'Определение посевных качеств',
                         'en' => 'Testing of sowing qualities',
                     ],
                     'name' => [
                         'uz-UZ' => 'Тарвуз уруғи унувчанлигини аниқлаш',
-                        'oz-OZ' => 'Tarvuz urug‘i unuvchanligini aniqlash',
+                        'oz-OZ' => 'Tarvuz uruği unuvçanligini aniqlaş',
                         'ru-RU' => 'Определение всхожести семян арбуза',
                         'en' => 'Germination of watermelon seed',
                     ],
@@ -1588,19 +1588,19 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Экинбоплик сифат кўрсаткичларини аниқлаш',
-                        'oz-OZ' => 'Ekinboplik sifat ko‘rsatkichlarini aniqlash',
+                        'oz-OZ' => 'Ekinboplik sifat körsatkiçlarini aniqlaş',
                         'ru-RU' => 'Определение посевных качеств',
                         'en' => 'Testing of sowing qualities',
                     ],
                     'name' => [
                         'uz-UZ' => 'Элита хўжаликларида етиштирилган сабзавот, полиз ва ем-хашак экинлари уруғларининг прогноз сифатини аниқлаш, хулоса бериш',
-                        'oz-OZ' => 'Elita xo‘jaliklarida yetishtirilgan sabzavot, poliz va yem-xashak ekinlari urug‘larining prognoz sifatini aniqlash, xulosa berish',
+                        'oz-OZ' => 'Elita xöjaliklarida yetiştirilgan sabzavot, poliz va yem-xaşak ekinlari uruğlarining prognoz sifatini aniqlaş, xulosa beriş',
                         'ru-RU' => 'Определение прогнозного качества семян овощных, бахчевых и кормовых культур элитных хозяйств с выдачей заключения',
                         'en' => 'Forecast quality of vegetable, melon and fodder seed from elite farms, with a report',
                     ],
                     'unit' => [
                         'uz-UZ' => '100 кг учун',
-                        'oz-OZ' => '100 kg uchun',
+                        'oz-OZ' => '100 kg uçun',
                         'ru-RU' => 'за 100 кг',
                         'en' => 'per 100 kg',
                     ],
@@ -1609,19 +1609,19 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Экинбоплик сифат кўрсаткичларини аниқлаш',
-                        'oz-OZ' => 'Ekinboplik sifat ko‘rsatkichlarini aniqlash',
+                        'oz-OZ' => 'Ekinboplik sifat körsatkiçlarini aniqlaş',
                         'ru-RU' => 'Определение посевных качеств',
                         'en' => 'Testing of sowing qualities',
                     ],
                     'name' => [
                         'uz-UZ' => 'Элита хўжаликларида етиштирилган дон, дуккакли ва мойли экинлар уруғларининг прогноз сифатини аниқлаш, хулоса бериш',
-                        'oz-OZ' => 'Elita xo‘jaliklarida yetishtirilgan don, dukkakli va moyli ekinlar urug‘larining prognoz sifatini aniqlash, xulosa berish',
+                        'oz-OZ' => 'Elita xöjaliklarida yetiştirilgan don, dukkakli va moyli ekinlar uruğlarining prognoz sifatini aniqlaş, xulosa beriş',
                         'ru-RU' => 'Определение прогнозного качества семян зерновых, бобовых и масличных культур элитных хозяйств с выдачей заключения',
                         'en' => 'Forecast quality of grain, legume and oilseed from elite farms, with a report',
                     ],
                     'unit' => [
                         'uz-UZ' => '1 тонна учун',
-                        'oz-OZ' => '1 tonna uchun',
+                        'oz-OZ' => '1 tonna uçun',
                         'ru-RU' => 'за 1 тонну',
                         'en' => 'per tonne',
                     ],
@@ -1630,19 +1630,19 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Экинбоплик сифат кўрсаткичларини аниқлаш',
-                        'oz-OZ' => 'Ekinboplik sifat ko‘rsatkichlarini aniqlash',
+                        'oz-OZ' => 'Ekinboplik sifat körsatkiçlarini aniqlaş',
                         'ru-RU' => 'Определение посевных качеств',
                         'en' => 'Testing of sowing qualities',
                     ],
                     'name' => [
                         'uz-UZ' => 'Уруғлик чигитнинг сақлаш жараёнидаги айрим кўрсаткичларини аниқлаш, хулоса бериш',
-                        'oz-OZ' => 'Urug‘lik chigitning saqlash jarayonidagi ayrim ko‘rsatkichlarini aniqlash, xulosa berish',
+                        'oz-OZ' => 'Uruğlik çigitning saqlaş jarayonidagi ayrim körsatkiçlarini aniqlaş, xulosa beriş',
                         'ru-RU' => 'Определение отдельных показателей семян хлопчатника при хранении с выдачей заключения',
                         'en' => 'Selected indicators of cotton seed in storage, with a report',
                     ],
                     'unit' => [
                         'uz-UZ' => '1 тонна учун',
-                        'oz-OZ' => '1 tonna uchun',
+                        'oz-OZ' => '1 tonna uçun',
                         'ru-RU' => 'за 1 тонну',
                         'en' => 'per tonne',
                     ],
@@ -1651,19 +1651,19 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Экинбоплик сифат кўрсаткичларини аниқлаш',
-                        'oz-OZ' => 'Ekinboplik sifat ko‘rsatkichlarini aniqlash',
+                        'oz-OZ' => 'Ekinboplik sifat körsatkiçlarini aniqlaş',
                         'ru-RU' => 'Определение посевных качеств',
                         'en' => 'Testing of sowing qualities',
                     ],
                     'name' => [
                         'uz-UZ' => 'Дон, дуккакли ва мойли экинлар уруғлик материалларининг дастлабки сифат таҳлили',
-                        'oz-OZ' => 'Don, dukkakli va moyli ekinlar urug‘lik materiallarining dastlabki sifat tahlili',
+                        'oz-OZ' => 'Don, dukkakli va moyli ekinlar uruğlik materiallarining dastlabki sifat tahlili',
                         'ru-RU' => 'Предварительный анализ качества семенного материала зерновых, бобовых и масличных культур',
                         'en' => 'Preliminary quality analysis of grain, legume and oilseed material',
                     ],
                     'unit' => [
                         'uz-UZ' => '1 тонна учун',
-                        'oz-OZ' => '1 tonna uchun',
+                        'oz-OZ' => '1 tonna uçun',
                         'ru-RU' => 'за 1 тонну',
                         'en' => 'per tonne',
                     ],
@@ -1672,19 +1672,19 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Мониторинг ўтказиш, апробация ва жамғариш тадбирларига тайёрлаш',
-                        'oz-OZ' => 'Monitoring o‘tkazish, aprobatsiya va jamg‘arish tadbirlariga tayyorlash',
+                        'oz-OZ' => 'Monitoring ötkaziş, aprobatsiya va jamğariş tadbirlariga tayyorlaş',
                         'ru-RU' => 'Мониторинг, подготовка к апробации и заготовке',
                         'en' => 'Monitoring, preparation for field inspection and procurement',
                     ],
                     'name' => [
                         'uz-UZ' => 'Уруғлик ғўза майдонларида мониторинг, апробация кўригига ва сифатли уруғлик пахта теришга тайёрлаш',
-                        'oz-OZ' => 'Urug‘lik g‘o‘za maydonlarida monitoring, aprobatsiya ko‘rigiga va sifatli urug‘lik paxta terishga tayyorlash',
+                        'oz-OZ' => 'Uruğlik ğöza maydonlarida monitoring, aprobatsiya körigiga va sifatli uruğlik paxta terişga tayyorlaş',
                         'ru-RU' => 'Мониторинг семенных посевов хлопчатника, подготовка к апробации и заготовке семян',
                         'en' => 'Monitoring of cotton seed fields, preparation for field inspection and seed procurement',
                     ],
                     'unit' => [
                         'uz-UZ' => '1 гектар учун',
-                        'oz-OZ' => '1 gektar uchun',
+                        'oz-OZ' => '1 gektar uçun',
                         'ru-RU' => 'за 1 гектар',
                         'en' => 'per hectare',
                     ],
@@ -1693,19 +1693,19 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Мониторинг ўтказиш, апробация ва жамғариш тадбирларига тайёрлаш',
-                        'oz-OZ' => 'Monitoring o‘tkazish, aprobatsiya va jamg‘arish tadbirlariga tayyorlash',
+                        'oz-OZ' => 'Monitoring ötkaziş, aprobatsiya va jamğariş tadbirlariga tayyorlaş',
                         'ru-RU' => 'Мониторинг, подготовка к апробации и заготовке',
                         'en' => 'Monitoring, preparation for field inspection and procurement',
                     ],
                     'name' => [
                         'uz-UZ' => 'Уруғлик ғалла майдонларида мониторинг, апробация кўригига ва сифатли уруғлик дон жамғаришга тайёрлаш',
-                        'oz-OZ' => 'Urug‘lik g‘alla maydonlarida monitoring, aprobatsiya ko‘rigiga va sifatli urug‘lik don jamg‘arishga tayyorlash',
+                        'oz-OZ' => 'Uruğlik ğalla maydonlarida monitoring, aprobatsiya körigiga va sifatli uruğlik don jamğarişga tayyorlaş',
                         'ru-RU' => 'Мониторинг семенных посевов зерновых, подготовка к апробации и заготовке семян',
                         'en' => 'Monitoring of grain seed fields, preparation for field inspection and seed procurement',
                     ],
                     'unit' => [
                         'uz-UZ' => '1 гектар учун',
-                        'oz-OZ' => '1 gektar uchun',
+                        'oz-OZ' => '1 gektar uçun',
                         'ru-RU' => 'за 1 гектар',
                         'en' => 'per hectare',
                     ],
@@ -1714,19 +1714,19 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Мониторинг ўтказиш, апробация ва жамғариш тадбирларига тайёрлаш',
-                        'oz-OZ' => 'Monitoring o‘tkazish, aprobatsiya va jamg‘arish tadbirlariga tayyorlash',
+                        'oz-OZ' => 'Monitoring ötkaziş, aprobatsiya va jamğariş tadbirlariga tayyorlaş',
                         'ru-RU' => 'Мониторинг, подготовка к апробации и заготовке',
                         'en' => 'Monitoring, preparation for field inspection and procurement',
                     ],
                     'name' => [
                         'uz-UZ' => 'Уруғлик картошка майдонларида мониторинг, апробация кўригига ва сифатли уруғлик жамғаришга тайёрлаш',
-                        'oz-OZ' => 'Urug‘lik kartoshka maydonlarida monitoring, aprobatsiya ko‘rigiga va sifatli urug‘lik jamg‘arishga tayyorlash',
+                        'oz-OZ' => 'Uruğlik kartoşka maydonlarida monitoring, aprobatsiya körigiga va sifatli uruğlik jamğarişga tayyorlaş',
                         'ru-RU' => 'Мониторинг семенных посевов картофеля, подготовка к апробации и заготовке семян',
                         'en' => 'Monitoring of potato seed fields, preparation for field inspection and seed procurement',
                     ],
                     'unit' => [
                         'uz-UZ' => '1 гектар учун',
-                        'oz-OZ' => '1 gektar uchun',
+                        'oz-OZ' => '1 gektar uçun',
                         'ru-RU' => 'за 1 гектар',
                         'en' => 'per hectare',
                     ],
@@ -1735,19 +1735,19 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Мониторинг ўтказиш, апробация ва жамғариш тадбирларига тайёрлаш',
-                        'oz-OZ' => 'Monitoring o‘tkazish, aprobatsiya va jamg‘arish tadbirlariga tayyorlash',
+                        'oz-OZ' => 'Monitoring ötkaziş, aprobatsiya va jamğariş tadbirlariga tayyorlaş',
                         'ru-RU' => 'Мониторинг, подготовка к апробации и заготовке',
                         'en' => 'Monitoring, preparation for field inspection and procurement',
                     ],
                     'name' => [
                         'uz-UZ' => 'Уруғлик тамаки майдонларида мониторинг, апробация кўригига ва сифатли уруғлик жамғаришга тайёрлаш',
-                        'oz-OZ' => 'Urug‘lik tamaki maydonlarida monitoring, aprobatsiya ko‘rigiga va sifatli urug‘lik jamg‘arishga tayyorlash',
+                        'oz-OZ' => 'Uruğlik tamaki maydonlarida monitoring, aprobatsiya körigiga va sifatli uruğlik jamğarişga tayyorlaş',
                         'ru-RU' => 'Мониторинг семенных посевов табака, подготовка к апробации и заготовке семян',
                         'en' => 'Monitoring of tobacco seed fields, preparation for field inspection and seed procurement',
                     ],
                     'unit' => [
                         'uz-UZ' => '1 гектар учун',
-                        'oz-OZ' => '1 gektar uchun',
+                        'oz-OZ' => '1 gektar uçun',
                         'ru-RU' => 'за 1 гектар',
                         'en' => 'per hectare',
                     ],
@@ -1756,19 +1756,19 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Мониторинг ўтказиш, апробация ва жамғариш тадбирларига тайёрлаш',
-                        'oz-OZ' => 'Monitoring o‘tkazish, aprobatsiya va jamg‘arish tadbirlariga tayyorlash',
+                        'oz-OZ' => 'Monitoring ötkaziş, aprobatsiya va jamğariş tadbirlariga tayyorlaş',
                         'ru-RU' => 'Мониторинг, подготовка к апробации и заготовке',
                         'en' => 'Monitoring, preparation for field inspection and procurement',
                     ],
                     'name' => [
                         'uz-UZ' => 'Уруғлик шоли майдонларида мониторинг, апробация кўригига ва сифатли уруғлик жамғаришга тайёрлаш',
-                        'oz-OZ' => 'Urug‘lik sholi maydonlarida monitoring, aprobatsiya ko‘rigiga va sifatli urug‘lik jamg‘arishga tayyorlash',
+                        'oz-OZ' => 'Uruğlik şoli maydonlarida monitoring, aprobatsiya körigiga va sifatli uruğlik jamğarişga tayyorlaş',
                         'ru-RU' => 'Мониторинг семенных посевов риса, подготовка к апробации и заготовке семян',
                         'en' => 'Monitoring of rice seed fields, preparation for field inspection and seed procurement',
                     ],
                     'unit' => [
                         'uz-UZ' => '1 гектар учун',
-                        'oz-OZ' => '1 gektar uchun',
+                        'oz-OZ' => '1 gektar uçun',
                         'ru-RU' => 'за 1 гектар',
                         'en' => 'per hectare',
                     ],
@@ -1777,19 +1777,19 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Мониторинг ўтказиш, апробация ва жамғариш тадбирларига тайёрлаш',
-                        'oz-OZ' => 'Monitoring o‘tkazish, aprobatsiya va jamg‘arish tadbirlariga tayyorlash',
+                        'oz-OZ' => 'Monitoring ötkaziş, aprobatsiya va jamğariş tadbirlariga tayyorlaş',
                         'ru-RU' => 'Мониторинг, подготовка к апробации и заготовке',
                         'en' => 'Monitoring, preparation for field inspection and procurement',
                     ],
                     'name' => [
                         'uz-UZ' => 'Уруғлик соя майдонларида мониторинг, апробация кўригига ва сифатли уруғлик жамғаришга тайёрлаш',
-                        'oz-OZ' => 'Urug‘lik soya maydonlarida monitoring, aprobatsiya ko‘rigiga va sifatli urug‘lik jamg‘arishga tayyorlash',
+                        'oz-OZ' => 'Uruğlik soya maydonlarida monitoring, aprobatsiya körigiga va sifatli uruğlik jamğarişga tayyorlaş',
                         'ru-RU' => 'Мониторинг семенных посевов сои, подготовка к апробации и заготовке семян',
                         'en' => 'Monitoring of soybean seed fields, preparation for field inspection and seed procurement',
                     ],
                     'unit' => [
                         'uz-UZ' => '1 гектар учун',
-                        'oz-OZ' => '1 gektar uchun',
+                        'oz-OZ' => '1 gektar uçun',
                         'ru-RU' => 'за 1 гектар',
                         'en' => 'per hectare',
                     ],
@@ -1798,19 +1798,19 @@ return [
                 [
                     'heading' => [
                         'uz-UZ' => 'Мониторинг ўтказиш, апробация ва жамғариш тадбирларига тайёрлаш',
-                        'oz-OZ' => 'Monitoring o‘tkazish, aprobatsiya va jamg‘arish tadbirlariga tayyorlash',
+                        'oz-OZ' => 'Monitoring ötkaziş, aprobatsiya va jamğariş tadbirlariga tayyorlaş',
                         'ru-RU' => 'Мониторинг, подготовка к апробации и заготовке',
                         'en' => 'Monitoring, preparation for field inspection and procurement',
                     ],
                     'name' => [
                         'uz-UZ' => 'Уруғлик маккажўхори ва жўхори майдонларида мониторинг, апробация кўригига ва сифатли уруғлик жамғаришга тайёрлаш',
-                        'oz-OZ' => 'Urug‘lik makkajo‘xori va jo‘xori maydonlarida monitoring, aprobatsiya ko‘rigiga va sifatli urug‘lik jamg‘arishga tayyorlash',
+                        'oz-OZ' => 'Uruğlik makkajöxori va jöxori maydonlarida monitoring, aprobatsiya körigiga va sifatli uruğlik jamğarişga tayyorlaş',
                         'ru-RU' => 'Мониторинг семенных посевов кукурузы и сорго, подготовка к апробации и заготовке семян',
                         'en' => 'Monitoring of maize and sorghum seed fields, preparation for field inspection and seed procurement',
                     ],
                     'unit' => [
                         'uz-UZ' => '1 гектар учун',
-                        'oz-OZ' => '1 gektar uchun',
+                        'oz-OZ' => '1 gektar uçun',
                         'ru-RU' => 'за 1 гектар',
                         'en' => 'per hectare',
                     ],
@@ -1824,13 +1824,13 @@ return [
             'slug' => 'davlat-xizmatlari',
             'title' => [
                 'uz-UZ' => 'Марказ кўрсатадиган давлат хизматлари',
-                'oz-OZ' => 'Markaz ko‘rsatadigan davlat xizmatlari',
+                'oz-OZ' => 'Markaz körsatadigan davlat xizmatlari',
                 'ru-RU' => 'Государственные услуги Центра',
                 'en' => 'Public services provided by the Center',
             ],
             'content' => [
                 'uz-UZ' => '<p>Барча хизматлар пуллик.</p><table><thead><tr><th>Хизмат</th><th>Ариза берувчилар</th><th>Шакли</th><th>Натижа</th></tr></thead><tbody><tr><td>Пахта толасини сертификатлаш</td><td>Юридик шахс</td><td>Анъанавий</td><td>Сертификат</td></tr><tr><td>Пахта момиғини сертификатлаш</td><td>Юридик шахс</td><td>Анъанавий</td><td>Сертификат</td></tr><tr><td>Момиқ пахтани сертификатлаштириш</td><td>Юридик шахс</td><td>Анъанавий</td><td>Сертификат</td></tr><tr><td>Пахта техник чигитини сертификатлаш</td><td>Жисмоний ва юридик шахслар</td><td>Анъанавий</td><td>Сертификат</td></tr><tr><td>ЯМР АМВ-1006М ускунасида ёғдорлик кўрсаткичини аниқлаш</td><td>Жисмоний ва юридик шахслар</td><td>Анъанавий</td><td>—</td></tr><tr><td>Кийим-кечак ва мебелбоп момиқ пахтани сертификатлаш</td><td>Юридик шахс</td><td>Анъанавий</td><td>Сертификат</td></tr><tr><td>Қишлоқ хўжалиги экинлари уруғларини сертификатлаш</td><td>Жисмоний ва юридик шахслар</td><td>Анъанавий ва электрон</td><td>Сертификат</td></tr><tr><td>Уруғлик пахта чигитини услубий таҳлил қилиш ва тупроқда нав тозалигини баҳолаш</td><td>Жисмоний ва юридик шахслар</td><td>Анъанавий ва электрон</td><td>Хулоса</td></tr><tr><td>Донли экинлар уруғларини услубий таҳлил қилиш ва тупроқда нав тозалигини баҳолаш</td><td>Жисмоний ва юридик шахслар</td><td>Анъанавий ва электрон</td><td>Хулоса</td></tr><tr><td>Дон ва қайта ишлашдан олинган маҳсулотларни сертификатлаш</td><td>Юридик шахс</td><td>Анъанавий</td><td>Сертификат</td></tr><tr><td>Ўлчаш ва синаш воситаларини метрологик аттестациядан ўтказиш</td><td>Жисмоний ва юридик шахслар</td><td>Анъанавий</td><td>Сертификат</td></tr><tr><td>Уруғлар, дуккакли, мойли ва бошқа дон экинларини қайта ишлашга сертификат бериш</td><td>Жисмоний ва юридик шахслар</td><td>Анъанавий ва электрон</td><td>Сертификат</td></tr><tr><td>Дон ва уни қайта ишлашдан олинган маҳсулотларни синаш</td><td>Юридик шахс</td><td>Анъанавий</td><td>Синов баённомаси</td></tr></tbody></table>',
-                'oz-OZ' => '<p>Barcha xizmatlar pullik.</p><table><thead><tr><th>Xizmat</th><th>Ariza beruvchilar</th><th>Shakli</th><th>Natija</th></tr></thead><tbody><tr><td>Paxta tolasini sertifikatlash</td><td>Yuridik shaxs</td><td>An’anaviy</td><td>Sertifikat</td></tr><tr><td>Paxta momig‘ini sertifikatlash</td><td>Yuridik shaxs</td><td>An’anaviy</td><td>Sertifikat</td></tr><tr><td>Momiq paxtani sertifikatlashtirish</td><td>Yuridik shaxs</td><td>An’anaviy</td><td>Sertifikat</td></tr><tr><td>Paxta texnik chigitini sertifikatlash</td><td>Jismoniy va yuridik shaxslar</td><td>An’anaviy</td><td>Sertifikat</td></tr><tr><td>YAMR AMV-1006M uskunasida yog‘dorlik ko‘rsatkichini aniqlash</td><td>Jismoniy va yuridik shaxslar</td><td>An’anaviy</td><td>—</td></tr><tr><td>Kiyim-kechak va mebelbop momiq paxtani sertifikatlash</td><td>Yuridik shaxs</td><td>An’anaviy</td><td>Sertifikat</td></tr><tr><td>Qishloq xo‘jaligi ekinlari urug‘larini sertifikatlash</td><td>Jismoniy va yuridik shaxslar</td><td>An’anaviy va elektron</td><td>Sertifikat</td></tr><tr><td>Urug‘lik paxta chigitini uslubiy tahlil qilish va tuproqda nav tozaligini baholash</td><td>Jismoniy va yuridik shaxslar</td><td>An’anaviy va elektron</td><td>Xulosa</td></tr><tr><td>Donli ekinlar urug‘larini uslubiy tahlil qilish va tuproqda nav tozaligini baholash</td><td>Jismoniy va yuridik shaxslar</td><td>An’anaviy va elektron</td><td>Xulosa</td></tr><tr><td>Don va qayta ishlashdan olingan mahsulotlarni sertifikatlash</td><td>Yuridik shaxs</td><td>An’anaviy</td><td>Sertifikat</td></tr><tr><td>O‘lchash va sinash vositalarini metrologik attestatsiyadan o‘tkazish</td><td>Jismoniy va yuridik shaxslar</td><td>An’anaviy</td><td>Sertifikat</td></tr><tr><td>Urug‘lar, dukkakli, moyli va boshqa don ekinlarini qayta ishlashga sertifikat berish</td><td>Jismoniy va yuridik shaxslar</td><td>An’anaviy va elektron</td><td>Sertifikat</td></tr><tr><td>Don va uni qayta ishlashdan olingan mahsulotlarni sinash</td><td>Yuridik shaxs</td><td>An’anaviy</td><td>Sinov bayonnomasi</td></tr></tbody></table>',
+                'oz-OZ' => '<p>Barça xizmatlar pullik.</p><table><thead><tr><th>Xizmat</th><th>Ariza beruvçilar</th><th>Şakli</th><th>Natija</th></tr></thead><tbody><tr><td>Paxta tolasini sertifikatlaş</td><td>Yuridik şaxs</td><td>An’anaviy</td><td>Sertifikat</td></tr><tr><td>Paxta momiğini sertifikatlaş</td><td>Yuridik şaxs</td><td>An’anaviy</td><td>Sertifikat</td></tr><tr><td>Momiq paxtani sertifikatlaştiriş</td><td>Yuridik şaxs</td><td>An’anaviy</td><td>Sertifikat</td></tr><tr><td>Paxta texnik çigitini sertifikatlaş</td><td>Jismoniy va yuridik şaxslar</td><td>An’anaviy</td><td>Sertifikat</td></tr><tr><td>YAMR AMV-1006M uskunasida yoğdorlik körsatkiçini aniqlaş</td><td>Jismoniy va yuridik şaxslar</td><td>An’anaviy</td><td>—</td></tr><tr><td>Kiyim-keçak va mebelbop momiq paxtani sertifikatlaş</td><td>Yuridik şaxs</td><td>An’anaviy</td><td>Sertifikat</td></tr><tr><td>Qişloq xöjaligi ekinlari uruğlarini sertifikatlaş</td><td>Jismoniy va yuridik şaxslar</td><td>An’anaviy va elektron</td><td>Sertifikat</td></tr><tr><td>Uruğlik paxta çigitini uslubiy tahlil qiliş va tuproqda nav tozaligini baholaş</td><td>Jismoniy va yuridik şaxslar</td><td>An’anaviy va elektron</td><td>Xulosa</td></tr><tr><td>Donli ekinlar uruğlarini uslubiy tahlil qiliş va tuproqda nav tozaligini baholaş</td><td>Jismoniy va yuridik şaxslar</td><td>An’anaviy va elektron</td><td>Xulosa</td></tr><tr><td>Don va qayta işlaşdan olingan mahsulotlarni sertifikatlaş</td><td>Yuridik şaxs</td><td>An’anaviy</td><td>Sertifikat</td></tr><tr><td>Ölçaş va sinaş vositalarini metrologik attestatsiyadan ötkaziş</td><td>Jismoniy va yuridik şaxslar</td><td>An’anaviy</td><td>Sertifikat</td></tr><tr><td>Uruğlar, dukkakli, moyli va boşqa don ekinlarini qayta işlaşga sertifikat beriş</td><td>Jismoniy va yuridik şaxslar</td><td>An’anaviy va elektron</td><td>Sertifikat</td></tr><tr><td>Don va uni qayta işlaşdan olingan mahsulotlarni sinaş</td><td>Yuridik şaxs</td><td>An’anaviy</td><td>Sinov bayonnomasi</td></tr></tbody></table>',
                 'ru-RU' => '<p>Все услуги платные.</p><table><thead><tr><th>Услуга</th><th>Заявители</th><th>Форма</th><th>Результат</th></tr></thead><tbody><tr><td>Сертификация хлопкового волокна</td><td>Юридические лица</td><td>Традиционная</td><td>Сертификат</td></tr><tr><td>Сертификация хлопкового линта</td><td>Юридические лица</td><td>Традиционная</td><td>Сертификат</td></tr><tr><td>Сертификация ваты</td><td>Юридические лица</td><td>Традиционная</td><td>Сертификат</td></tr><tr><td>Сертификация технических семян хлопчатника</td><td>Физические и юридические лица</td><td>Традиционная</td><td>Сертификат</td></tr><tr><td>Определение масличности на приборе ЯМР АМВ-1006М</td><td>Физические и юридические лица</td><td>Традиционная</td><td>—</td></tr><tr><td>Сертификация одёжной и мебельной ваты</td><td>Юридические лица</td><td>Традиционная</td><td>Сертификат</td></tr><tr><td>Сертификация семян сельскохозяйственных культур</td><td>Физические и юридические лица</td><td>Традиционная и электронная</td><td>Сертификат</td></tr><tr><td>Методический анализ посевных семян хлопчатника и грунтовая оценка сортовой чистоты</td><td>Физические и юридические лица</td><td>Традиционная и электронная</td><td>Заключение</td></tr><tr><td>Методический анализ семян зерновых культур и грунтовая оценка сортовой чистоты</td><td>Физические и юридические лица</td><td>Традиционная и электронная</td><td>Заключение</td></tr><tr><td>Сертификация зерна и продуктов его переработки</td><td>Юридические лица</td><td>Традиционная</td><td>Сертификат</td></tr><tr><td>Метрологическая аттестация средств измерений и испытаний</td><td>Физические и юридические лица</td><td>Традиционная</td><td>Сертификат</td></tr><tr><td>Сертификация переработки семян, бобовых, масличных и других зерновых культур</td><td>Физические и юридические лица</td><td>Традиционная и электронная</td><td>Сертификат</td></tr><tr><td>Испытание зерна и продуктов его переработки</td><td>Юридические лица</td><td>Традиционная</td><td>Протокол испытаний</td></tr></tbody></table>',
                 'en' => '<p>All services are paid.</p><table><thead><tr><th>Service</th><th>Applicants</th><th>Form</th><th>Result</th></tr></thead><tbody><tr><td>Certification of cotton fibre</td><td>Legal entities</td><td>In person</td><td>Certificate</td></tr><tr><td>Certification of cotton linters</td><td>Legal entities</td><td>In person</td><td>Certificate</td></tr><tr><td>Certification of cotton wool</td><td>Legal entities</td><td>In person</td><td>Certificate</td></tr><tr><td>Certification of industrial cottonseed</td><td>Individuals and legal entities</td><td>In person</td><td>Certificate</td></tr><tr><td>Oil content testing on the NMR AMV-1006M analyser</td><td>Individuals and legal entities</td><td>In person</td><td>—</td></tr><tr><td>Certification of clothing and furniture cotton wadding</td><td>Legal entities</td><td>In person</td><td>Certificate</td></tr><tr><td>Certification of crop seeds</td><td>Individuals and legal entities</td><td>In person and online</td><td>Certificate</td></tr><tr><td>Methodical analysis of cotton seed and field assessment of varietal purity</td><td>Individuals and legal entities</td><td>In person and online</td><td>Report</td></tr><tr><td>Methodical analysis of cereal seed and field assessment of varietal purity</td><td>Individuals and legal entities</td><td>In person and online</td><td>Report</td></tr><tr><td>Certification of grain and its products</td><td>Legal entities</td><td>In person</td><td>Certificate</td></tr><tr><td>Metrological attestation of measuring and testing equipment</td><td>Individuals and legal entities</td><td>In person</td><td>Certificate</td></tr><tr><td>Certification of processing of seeds, legumes, oilseeds and other grain crops</td><td>Individuals and legal entities</td><td>In person and online</td><td>Certificate</td></tr><tr><td>Testing of grain and its products</td><td>Legal entities</td><td>In person</td><td>Test report</td></tr></tbody></table>',
             ],
@@ -1839,13 +1839,13 @@ return [
             'slug' => 'portal',
             'title' => [
                 'uz-UZ' => 'Ягона портал орқали ариза бериш',
-                'oz-OZ' => 'Yagona portal orqali ariza berish',
+                'oz-OZ' => 'Yagona portal orqali ariza beriş',
                 'ru-RU' => 'Подача заявления через единый портал',
                 'en' => 'Applying through the Single Portal',
             ],
             'content' => [
                 'uz-UZ' => '<p>Вазирлар Маҳкамасининг 2022 йил 16 декабрдаги 712-сон қарорига асосан уруғларни сертификатлаш ва навдорлигини баҳолаш бўйича 4 та давлат хизмати 2023 йил 17 мартдан Ягона интерактив давлат хизматлари порталида кўрсатилади:</p><ul><li><a href="https://my.gov.uz/uz/service/709">Қишлоқ хўжалиги экинлари уруғларини сертификатлаш</a></li><li><a href="https://my.gov.uz/uz/service/713">Уруғлик пахта чигитини услубий таҳлил қилиш ва тупроқда нав тозалигини баҳолаш</a></li><li><a href="https://my.gov.uz/uz/service/714">Донли экинлар уруғларини услубий таҳлил қилиш ва тупроқда нав тозалигини баҳолаш</a></li><li><a href="https://my.gov.uz/uz/service/715">Уруғлар, дуккакли, мойли экинлар ва бошқа дон экинларини қайта ишлашни сертификатлаш</a></li></ul>',
-                'oz-OZ' => '<p>Vazirlar Mahkamasining 2022-yil 16-dekabrdagi 712-son qaroriga asosan urug‘larni sertifikatlash va navdorligini baholash bo‘yicha 4 ta davlat xizmati 2023-yil 17-martdan Yagona interaktiv davlat xizmatlari portalida ko‘rsatiladi:</p><ul><li><a href="https://my.gov.uz/uz/service/709">Qishloq xo‘jaligi ekinlari urug‘larini sertifikatlash</a></li><li><a href="https://my.gov.uz/uz/service/713">Urug‘lik paxta chigitini uslubiy tahlil qilish va tuproqda nav tozaligini baholash</a></li><li><a href="https://my.gov.uz/uz/service/714">Donli ekinlar urug‘larini uslubiy tahlil qilish va tuproqda nav tozaligini baholash</a></li><li><a href="https://my.gov.uz/uz/service/715">Urug‘lar, dukkakli, moyli ekinlar va boshqa don ekinlarini qayta ishlashni sertifikatlash</a></li></ul>',
+                'oz-OZ' => '<p>Vazirlar Mahkamasining 2022-yil 16-dekabrdagi 712-son qaroriga asosan uruğlarni sertifikatlaş va navdorligini baholaş böyiça 4 ta davlat xizmati 2023-yil 17-martdan Yagona interaktiv davlat xizmatlari portalida körsatiladi:</p><ul><li><a href="https://my.gov.uz/uz/service/709">Qişloq xöjaligi ekinlari uruğlarini sertifikatlaş</a></li><li><a href="https://my.gov.uz/uz/service/713">Uruğlik paxta çigitini uslubiy tahlil qiliş va tuproqda nav tozaligini baholaş</a></li><li><a href="https://my.gov.uz/uz/service/714">Donli ekinlar uruğlarini uslubiy tahlil qiliş va tuproqda nav tozaligini baholaş</a></li><li><a href="https://my.gov.uz/uz/service/715">Uruğlar, dukkakli, moyli ekinlar va boşqa don ekinlarini qayta işlaşni sertifikatlaş</a></li></ul>',
                 'ru-RU' => '<p>Согласно постановлению Кабинета Министров от 16 декабря 2022 года № 712, 4 государственные услуги по сертификации семян и оценке сортности с 17 марта 2023 года оказываются через Единый портал интерактивных государственных услуг:</p><ul><li><a href="https://my.gov.uz/uz/service/709">Сертификация семян сельскохозяйственных культур</a></li><li><a href="https://my.gov.uz/uz/service/713">Методический анализ посевных семян хлопчатника и грунтовая оценка сортовой чистоты</a></li><li><a href="https://my.gov.uz/uz/service/714">Методический анализ семян зерновых культур и грунтовая оценка сортовой чистоты</a></li><li><a href="https://my.gov.uz/uz/service/715">Сертификация переработки семян, бобовых, масличных и других зерновых культур</a></li></ul>',
                 'en' => '<p>Under Cabinet of Ministers Resolution No. 712 of 16 December 2022, four public services for seed certification and varietal assessment have been available on the Single Portal of Interactive Public Services since 17 March 2023:</p><ul><li><a href="https://my.gov.uz/uz/service/709">Certification of crop seeds</a></li><li><a href="https://my.gov.uz/uz/service/713">Methodical analysis of cotton seed and field assessment of varietal purity</a></li><li><a href="https://my.gov.uz/uz/service/714">Methodical analysis of cereal seed and field assessment of varietal purity</a></li><li><a href="https://my.gov.uz/uz/service/715">Certification of processing of seeds, legumes, oilseeds and other grain crops</a></li></ul>',
             ],
@@ -1854,13 +1854,13 @@ return [
             'slug' => 'onlayndogovora',
             'title' => [
                 'uz-UZ' => 'Онлайн шартнома тузиш',
-                'oz-OZ' => 'Onlayn shartnoma tuzish',
+                'oz-OZ' => 'Onlayn şartnoma tuziş',
                 'ru-RU' => 'Заключение договора онлайн',
                 'en' => 'Concluding a contract online',
             ],
             'content' => [
                 'uz-UZ' => '<p>Марказ билан шартномани <a href="https://soliqservis.uz/faktura/uz/login/index">soliqservis.uz</a> портали орқали онлайн тузиш мумкин.</p>',
-                'oz-OZ' => '<p>Markaz bilan shartnomani <a href="https://soliqservis.uz/faktura/uz/login/index">soliqservis.uz</a> portali orqali onlayn tuzish mumkin.</p>',
+                'oz-OZ' => '<p>Markaz bilan şartnomani <a href="https://soliqservis.uz/faktura/uz/login/index">soliqservis.uz</a> portali orqali onlayn tuziş mumkin.</p>',
                 'ru-RU' => '<p>Договор с Центром можно заключить онлайн через портал <a href="https://soliqservis.uz/faktura/uz/login/index">soliqservis.uz</a>.</p>',
                 'en' => '<p>You can conclude a contract with the Center online through <a href="https://soliqservis.uz/faktura/uz/login/index">soliqservis.uz</a>.</p>',
             ],
@@ -1869,13 +1869,13 @@ return [
             'slug' => 'sertinfo',
             'title' => [
                 'uz-UZ' => 'Сертификатлаштириш идоралари',
-                'oz-OZ' => 'Sertifikatlashtirish idoralari',
+                'oz-OZ' => 'Sertifikatlaştiriş idoralari',
                 'ru-RU' => 'Органы по сертификации',
                 'en' => 'Certification bodies',
             ],
             'content' => [
                 'uz-UZ' => '<h2>Пахта маҳсулотларини сертификатлаштириш идораси</h2><ul><li>Манзил: Тошкент вилояти, Қибрай тумани, Бобур МФЙ, Бобур кўчаси, 1-уй</li><li>Телефон: +998 71 244-87-50</li><li>Электрон почта: <a href="mailto:paxtasert@agroxizmat.uz">paxtasert@agroxizmat.uz</a></li></ul><h2>Қишлоқ хўжалиги экинлари уруғларини сертификатлаштириш идораси</h2><ul><li>Манзил: Тошкент вилояти, Қибрай тумани, Бобур МФЙ, Бобур кўчаси, 1-уй</li><li>Телефон: +998 71 260-49-54</li><li>Электрон почта: <a href="mailto:urugsert@agroxizmat.uz">urugsert@agroxizmat.uz</a></li></ul><h2>Дон ва уни қайта ишлаш маҳсулотларини сертификатлаштириш идораси</h2><ul><li>Манзил: Тошкент шаҳри, Шайхонтоҳур тумани, М-14 мавзеси, 27-уй</li><li>Телефон: +998 71 244-87-58</li><li>Электрон почта: <a href="mailto:donsert@agroxizmat.uz">donsert@agroxizmat.uz</a></li></ul><p><a href="/uz-UZ/centeroffice">Идоралар раҳбарлари</a></p>',
-                'oz-OZ' => '<h2>Paxta mahsulotlarini sertifikatlashtirish idorasi</h2><ul><li>Manzil: Toshkent viloyati, Qibray tumani, Bobur MFY, Bobur ko‘chasi, 1-uy</li><li>Telefon: +998 71 244-87-50</li><li>Elektron pochta: <a href="mailto:paxtasert@agroxizmat.uz">paxtasert@agroxizmat.uz</a></li></ul><h2>Qishloq xo‘jaligi ekinlari urug‘larini sertifikatlashtirish idorasi</h2><ul><li>Manzil: Toshkent viloyati, Qibray tumani, Bobur MFY, Bobur ko‘chasi, 1-uy</li><li>Telefon: +998 71 260-49-54</li><li>Elektron pochta: <a href="mailto:urugsert@agroxizmat.uz">urugsert@agroxizmat.uz</a></li></ul><h2>Don va uni qayta ishlash mahsulotlarini sertifikatlashtirish idorasi</h2><ul><li>Manzil: Toshkent shahri, Shayxontohur tumani, M-14 mavzesi, 27-uy</li><li>Telefon: +998 71 244-87-58</li><li>Elektron pochta: <a href="mailto:donsert@agroxizmat.uz">donsert@agroxizmat.uz</a></li></ul><p><a href="/oz-OZ/centeroffice">Idoralar rahbarlari</a></p>',
+                'oz-OZ' => '<h2>Paxta mahsulotlarini sertifikatlaştiriş idorasi</h2><ul><li>Manzil: Toşkent viloyati, Qibray tumani, Bobur MFY, Bobur köçasi, 1-uy</li><li>Telefon: +998 71 244-87-50</li><li>Elektron poçta: <a href="mailto:paxtasert@agroxizmat.uz">paxtasert@agroxizmat.uz</a></li></ul><h2>Qişloq xöjaligi ekinlari uruğlarini sertifikatlaştiriş idorasi</h2><ul><li>Manzil: Toşkent viloyati, Qibray tumani, Bobur MFY, Bobur köçasi, 1-uy</li><li>Telefon: +998 71 260-49-54</li><li>Elektron poçta: <a href="mailto:urugsert@agroxizmat.uz">urugsert@agroxizmat.uz</a></li></ul><h2>Don va uni qayta işlaş mahsulotlarini sertifikatlaştiriş idorasi</h2><ul><li>Manzil: Toşkent şahri, Şayxontohur tumani, M-14 mavzesi, 27-uy</li><li>Telefon: +998 71 244-87-58</li><li>Elektron poçta: <a href="mailto:donsert@agroxizmat.uz">donsert@agroxizmat.uz</a></li></ul><p><a href="/oz-OZ/centeroffice">Idoralar rahbarlari</a></p>',
                 'ru-RU' => '<h2>Орган по сертификации хлопковой продукции</h2><ul><li>Адрес: Ташкентская область, Кибрайский район, МФЙ Бобур, улица Бобура, дом 1</li><li>Телефон: +998 71 244-87-50</li><li>Электронная почта: <a href="mailto:paxtasert@agroxizmat.uz">paxtasert@agroxizmat.uz</a></li></ul><h2>Орган по сертификации семян сельскохозяйственных культур</h2><ul><li>Адрес: Ташкентская область, Кибрайский район, МФЙ Бобур, улица Бобура, дом 1</li><li>Телефон: +998 71 260-49-54</li><li>Электронная почта: <a href="mailto:urugsert@agroxizmat.uz">urugsert@agroxizmat.uz</a></li></ul><h2>Орган по сертификации зерна и продуктов его переработки</h2><ul><li>Адрес: город Ташкент, Шайхантахурский район, М-14, дом 27</li><li>Телефон: +998 71 244-87-58</li><li>Электронная почта: <a href="mailto:donsert@agroxizmat.uz">donsert@agroxizmat.uz</a></li></ul><p><a href="/ru-RU/centeroffice">Руководители органов</a></p>',
                 'en' => '<h2>Cotton product certification body</h2><ul><li>Address: 1 Bobur Street, Bobur MFY, Qibray District, Tashkent Region</li><li>Phone: +998 71 244-87-50</li><li>Email: <a href="mailto:paxtasert@agroxizmat.uz">paxtasert@agroxizmat.uz</a></li></ul><h2>Crop seed certification body</h2><ul><li>Address: 1 Bobur Street, Bobur MFY, Qibray District, Tashkent Region</li><li>Phone: +998 71 260-49-54</li><li>Email: <a href="mailto:urugsert@agroxizmat.uz">urugsert@agroxizmat.uz</a></li></ul><h2>Grain certification body</h2><ul><li>Address: 27 M-14, Shaykhontohur District, Tashkent</li><li>Phone: +998 71 244-87-58</li><li>Email: <a href="mailto:donsert@agroxizmat.uz">donsert@agroxizmat.uz</a></li></ul><p><a href="/en/centeroffice">Heads of the certification bodies</a></p>',
             ],
@@ -1899,13 +1899,13 @@ return [
             'slug' => 'uchenbiy',
             'title' => [
                 'uz-UZ' => 'Мутахассисларни тайёрлаш курслари',
-                'oz-OZ' => 'Mutaxassislarni tayyorlash kurslari',
+                'oz-OZ' => 'Mutaxassislarni tayyorlaş kurslari',
                 'ru-RU' => 'Курсы подготовки специалистов',
                 'en' => 'Training courses',
             ],
             'content' => [
                 'uz-UZ' => '<p>Марказ пахта, дон ва уруғчилик соҳаси мутахассислари учун ўқув курсларини ўтказади. Машғулотларни касбий тажрибага эга Марказ ходимлари олиб боради, тингловчиларга ўқув қўлланмалари ва меъёрий ҳужжатлар берилади. Курсларда Марказ ва филиаллар ходимлари, шунингдек шартнома асосида бошқа ташкилотлар вакиллари ўқийди.</p><h2>Йўналишлар</h2><ul><li><a href="/uploads/2019/08/pahta-sertifikacia.docx">Пахта толасини классификациялаш, сертификатлаштириш ва маркетинги (ўқув режаси)</a></li><li><a href="/uploads/2019/08/kurs-sertifikacia.docx">Озиқ-овқат ва қишлоқ хўжалиги маҳсулотларини сертификатлаштириш ҳамда инспекция назорати (ўқув режаси)</a></li><li>Тракторчи-машинистларни тайёрлаш</li></ul><ul><li><a href="/uploads/2023/04/29-123-markaz-reklama-23.pdf">2023 йилги ўқув режаси ва нархлар</a></li></ul><p><a href="https://youtu.be/9oqcKrsSPp8">Курслар ҳақида видео</a></p><h2>Маълумот учун</h2><p>Телефон: +998 90 371-88-98, электрон почта: <a href="mailto:courses@agroxizmat.uz">courses@agroxizmat.uz</a></p><h2>Лицензия ва тасдиқнома</h2><p><img src="/uploads/2019/12/licenz.jpg" alt=""></p><p><img src="/uploads/2023/04/certificate-55799.jpg" alt=""></p>',
-                'oz-OZ' => '<p>Markaz paxta, don va urug‘chilik sohasi mutaxassislari uchun o‘quv kurslarini o‘tkazadi. Mashg‘ulotlarni kasbiy tajribaga ega Markaz xodimlari olib boradi, tinglovchilarga o‘quv qo‘llanmalari va me’yoriy hujjatlar beriladi. Kurslarda Markaz va filiallar xodimlari, shuningdek shartnoma asosida boshqa tashkilotlar vakillari o‘qiydi.</p><h2>Yo‘nalishlar</h2><ul><li><a href="/uploads/2019/08/pahta-sertifikacia.docx">Paxta tolasini klassifikatsiyalash, sertifikatlashtirish va marketingi (o‘quv rejasi)</a></li><li><a href="/uploads/2019/08/kurs-sertifikacia.docx">Oziq-ovqat va qishloq xo‘jaligi mahsulotlarini sertifikatlashtirish hamda inspeksiya nazorati (o‘quv rejasi)</a></li><li>Traktorchi-mashinistlarni tayyorlash</li></ul><ul><li><a href="/uploads/2023/04/29-123-markaz-reklama-23.pdf">2023-yilgi o‘quv rejasi va narxlar</a></li></ul><p><a href="https://youtu.be/9oqcKrsSPp8">Kurslar haqida video</a></p><h2>Ma’lumot uchun</h2><p>Telefon: +998 90 371-88-98, elektron pochta: <a href="mailto:courses@agroxizmat.uz">courses@agroxizmat.uz</a></p><h2>Litsenziya va tasdiqnoma</h2><p><img src="/uploads/2019/12/licenz.jpg" alt=""></p><p><img src="/uploads/2023/04/certificate-55799.jpg" alt=""></p>',
+                'oz-OZ' => '<p>Markaz paxta, don va uruğçilik sohasi mutaxassislari uçun öquv kurslarini ötkazadi. Maşğulotlarni kasbiy tajribaga ega Markaz xodimlari olib boradi, tinglovçilarga öquv qöllanmalari va me’yoriy hujjatlar beriladi. Kurslarda Markaz va filiallar xodimlari, şuningdek şartnoma asosida boşqa taşkilotlar vakillari öqiydi.</p><h2>Yönalişlar</h2><ul><li><a href="/uploads/2019/08/pahta-sertifikacia.docx">Paxta tolasini klassifikatsiyalaş, sertifikatlaştiriş va marketingi (öquv rejasi)</a></li><li><a href="/uploads/2019/08/kurs-sertifikacia.docx">Oziq-ovqat va qişloq xöjaligi mahsulotlarini sertifikatlaştiriş hamda inspeksiya nazorati (öquv rejasi)</a></li><li>Traktorçi-maşinistlarni tayyorlaş</li></ul><ul><li><a href="/uploads/2023/04/29-123-markaz-reklama-23.pdf">2023-yilgi öquv rejasi va narxlar</a></li></ul><p><a href="https://youtu.be/9oqcKrsSPp8">Kurslar haqida video</a></p><h2>Ma’lumot uçun</h2><p>Telefon: +998 90 371-88-98, elektron poçta: <a href="mailto:courses@agroxizmat.uz">courses@agroxizmat.uz</a></p><h2>Litsenziya va tasdiqnoma</h2><p><img src="/uploads/2019/12/licenz.jpg" alt=""></p><p><img src="/uploads/2023/04/certificate-55799.jpg" alt=""></p>',
                 'ru-RU' => '<p>Центр проводит учебные курсы для специалистов хлопковой, зерновой и семеноводческой отраслей. Занятия ведут сотрудники Центра с профессиональным опытом, слушатели получают методические пособия и нормативные документы. Обучаются сотрудники Центра и филиалов, а по договору и представители других организаций.</p><h2>Направления</h2><ul><li><a href="/uploads/2019/08/pahta-sertifikacia.docx">Классификация, сертификация и маркетинг хлопкового волокна (учебный план)</a></li><li><a href="/uploads/2019/08/kurs-sertifikacia.docx">Сертификация пищевой и сельскохозяйственной продукции и инспекционный контроль (учебный план)</a></li><li>Подготовка трактористов-машинистов</li></ul><ul><li><a href="/uploads/2023/04/29-123-markaz-reklama-23.pdf">Учебный план и цены на 2023 год</a></li></ul><p><a href="https://youtu.be/9oqcKrsSPp8">Видео о курсах</a></p><h2>Контакты</h2><p>Телефон: +998 90 371-88-98, электронная почта: <a href="mailto:courses@agroxizmat.uz">courses@agroxizmat.uz</a></p><h2>Лицензия и подтверждение</h2><p><img src="/uploads/2019/12/licenz.jpg" alt=""></p><p><img src="/uploads/2023/04/certificate-55799.jpg" alt=""></p>',
                 'en' => '<p>The Center runs training courses for specialists in the cotton, grain and seed sectors. Classes are taught by experienced Center staff, and participants receive study guides and normative documents. The courses are open to staff of the Center and its branches and, by contract, to other organizations.</p><h2>Courses</h2><ul><li><a href="/uploads/2019/08/pahta-sertifikacia.docx">Classification, certification and marketing of cotton fibre (curriculum)</a></li><li><a href="/uploads/2019/08/kurs-sertifikacia.docx">Certification of food and agricultural products and inspection control (curriculum)</a></li><li>Training of tractor operators</li></ul><ul><li><a href="/uploads/2023/04/29-123-markaz-reklama-23.pdf">Curriculum and prices for 2023</a></li></ul><p><a href="https://youtu.be/9oqcKrsSPp8">Video about the courses</a></p><h2>Contact</h2><p>Phone: +998 90 371-88-98, email: <a href="mailto:courses@agroxizmat.uz">courses@agroxizmat.uz</a></p><h2>Licence and confirmation</h2><p><img src="/uploads/2019/12/licenz.jpg" alt=""></p><p><img src="/uploads/2023/04/certificate-55799.jpg" alt=""></p>',
             ],
@@ -1920,7 +1920,7 @@ return [
             ],
             'content' => [
                 'uz-UZ' => '<h2>Лаборатория қурилиши</h2><p>Қибрай туманида уруғ ва кўчатларда генетик модификацияланган организмларни ҳамда уруғларнинг экинбоплик сифатини аниқлаш марказий лабораторияси биносини қуриш бўйича тендер "Шаффоф қурилиш" миллий ахборот тизими орқали ўтказилди. Натижалар: <a href="/uploads/2022/07/protocol-8437.pdf">тендер баёни (PDF)</a>.</p><h2>Халқаро эксперт ташрифи, 2021 йил 1 апрель</h2><p>Агросаноат мажмуи ва озиқ-овқат таъминоти соҳасидаги лойиҳаларни амалга ошириш агентлиги вакиллари ва халқаро эксперт доктор Амир Хумоюн Малик уруғларнинг экинбоплик сифатини аниқлаш марказий лабораториясига ташриф буюрди. Уруғчилик лабораторияларини модернизация қилиш учун Жаҳон банки ажратган 4 млн АҚШ доллари ҳисобига олинадиган ўлчов воситалари ва синов қурилмалари рўйхатини янгилашга келишилди.</p><p><img src="/uploads/2021/04/photo2021-04-0116-01-59.jpg" alt=""></p><p><img src="/uploads/2021/04/photo2021-04-0118-15-51.jpg" alt=""></p><h2>Семинар, 2019 йил 5 декабрь</h2><p>Жаҳон банки вакиллари, Марказ раҳбарияти ва мутахассислари иштирокида уруғ синов лабораторияларини модернизация қилиш лойиҳаси муҳокама қилинди. Банк лойиҳани юқори баҳолаб, кредит ажратишга эътирози йўқлигини билдирди. <a href="/uploads/2020/01/zahon-banki-russkij.pptx">Лойиҳа тақдимоти (PPTX, рус тилида)</a>.</p>',
-                'oz-OZ' => '<h2>Laboratoriya qurilishi</h2><p>Qibray tumanida urug‘ va ko‘chatlarda genetik modifikatsiyalangan organizmlarni hamda urug‘larning ekinboplik sifatini aniqlash markaziy laboratoriyasi binosini qurish bo‘yicha tender "Shaffof qurilish" milliy axborot tizimi orqali o‘tkazildi. Natijalar: <a href="/uploads/2022/07/protocol-8437.pdf">tender bayoni (PDF)</a>.</p><h2>Xalqaro ekspert tashrifi, 2021-yil 1-aprel</h2><p>Agrosanoat majmui va oziq-ovqat ta’minoti sohasidagi loyihalarni amalga oshirish agentligi vakillari va xalqaro ekspert doktor Amir Xumoyun Malik urug‘larning ekinboplik sifatini aniqlash markaziy laboratoriyasiga tashrif buyurdi. Urug‘chilik laboratoriyalarini modernizatsiya qilish uchun Jahon banki ajratgan 4 mln AQSH dollari hisobiga olinadigan o‘lchov vositalari va sinov qurilmalari ro‘yxatini yangilashga kelishildi.</p><p><img src="/uploads/2021/04/photo2021-04-0116-01-59.jpg" alt=""></p><p><img src="/uploads/2021/04/photo2021-04-0118-15-51.jpg" alt=""></p><h2>Seminar, 2019-yil 5-dekabr</h2><p>Jahon banki vakillari, Markaz rahbariyati va mutaxassislari ishtirokida urug‘ sinov laboratoriyalarini modernizatsiya qilish loyihasi muhokama qilindi. Bank loyihani yuqori baholab, kredit ajratishga e’tirozi yo‘qligini bildirdi. <a href="/uploads/2020/01/zahon-banki-russkij.pptx">Loyiha taqdimoti (PPTX, rus tilida)</a>.</p>',
+                'oz-OZ' => '<h2>Laboratoriya qurilişi</h2><p>Qibray tumanida uruğ va köçatlarda genetik modifikatsiyalangan organizmlarni hamda uruğlarning ekinboplik sifatini aniqlaş markaziy laboratoriyasi binosini quriş böyiça tender "Şaffof quriliş" milliy axborot tizimi orqali ötkazildi. Natijalar: <a href="/uploads/2022/07/protocol-8437.pdf">tender bayoni (PDF)</a>.</p><h2>Xalqaro ekspert taşrifi, 2021-yil 1-aprel</h2><p>Agrosanoat majmui va oziq-ovqat ta’minoti sohasidagi loyihalarni amalga oşiriş agentligi vakillari va xalqaro ekspert doktor Amir Xumoyun Malik uruğlarning ekinboplik sifatini aniqlaş markaziy laboratoriyasiga taşrif buyurdi. Uruğçilik laboratoriyalarini modernizatsiya qiliş uçun Jahon banki ajratgan 4 mln AQŞ dollari hisobiga olinadigan ölçov vositalari va sinov qurilmalari röyxatini yangilaşga kelişildi.</p><p><img src="/uploads/2021/04/photo2021-04-0116-01-59.jpg" alt=""></p><p><img src="/uploads/2021/04/photo2021-04-0118-15-51.jpg" alt=""></p><h2>Seminar, 2019-yil 5-dekabr</h2><p>Jahon banki vakillari, Markaz rahbariyati va mutaxassislari iştirokida uruğ sinov laboratoriyalarini modernizatsiya qiliş loyihasi muhokama qilindi. Bank loyihani yuqori baholab, kredit ajratişga e’tirozi yöqligini bildirdi. <a href="/uploads/2020/01/zahon-banki-russkij.pptx">Loyiha taqdimoti (PPTX, rus tilida)</a>.</p>',
                 'ru-RU' => '<h2>Строительство лаборатории</h2><p>Тендер на строительство в Кибрайском районе здания центральной лаборатории по определению генно-модифицированных организмов и посевных качеств семян проведён через национальную информационную систему «Шаффоф қурилиш». Результаты: <a href="/uploads/2022/07/protocol-8437.pdf">протокол тендера (PDF)</a>.</p><h2>Визит международного эксперта, 1 апреля 2021 года</h2><p>Представители Агентства по реализации проектов в области агропромышленного комплекса и продовольственного обеспечения и международный эксперт д-р Амир Хумаюн Малик посетили центральную лабораторию по определению посевных качеств семян. Стороны договорились обновить перечень средств измерений и испытательного оборудования, закупаемых за счёт выделенных Всемирным банком 4 млн долларов США на модернизацию семенных лабораторий.</p><p><img src="/uploads/2021/04/photo2021-04-0116-01-59.jpg" alt=""></p><p><img src="/uploads/2021/04/photo2021-04-0118-15-51.jpg" alt=""></p><h2>Семинар, 5 декабря 2019 года</h2><p>Представители Всемирного банка, руководство и специалисты Центра обсудили проект модернизации семенных испытательных лабораторий. Банк высоко оценил проект и сообщил об отсутствии возражений против выделения кредита. <a href="/uploads/2020/01/zahon-banki-russkij.pptx">Презентация проекта (PPTX)</a>.</p>',
                 'en' => '<h2>Laboratory construction</h2><p>The tender for the central laboratory building in Qibray District, which will test seeds for genetically modified organisms and sowing quality, was held through the national Shaffof Qurilish system. Results: <a href="/uploads/2022/07/protocol-8437.pdf">tender record (PDF)</a>.</p><h2>International expert visit, 1 April 2021</h2><p>Representatives of the agency implementing agro-industrial and food supply projects and international expert Dr. Amir Humayun Malik visited the central seed testing laboratory. The parties agreed to update the list of measuring and testing equipment to be purchased with the USD 4 million allocated by the World Bank to modernize seed laboratories.</p><p><img src="/uploads/2021/04/photo2021-04-0116-01-59.jpg" alt=""></p><p><img src="/uploads/2021/04/photo2021-04-0118-15-51.jpg" alt=""></p><h2>Seminar, 5 December 2019</h2><p>World Bank representatives and the Center’s management and specialists discussed the project to modernize seed testing laboratories. The Bank praised the project and said it had no objection to providing a loan. <a href="/uploads/2020/01/zahon-banki-russkij.pptx">Project presentation (PPTX, in Russian)</a>.</p>',
             ],
@@ -1930,7 +1930,7 @@ return [
         [
             'title' => [
                 'uz-UZ' => 'Дон ва дон маҳсулотларини сертификатлаштириш жараёни',
-                'oz-OZ' => 'Don va don mahsulotlarini sertifikatlashtirish jarayoni',
+                'oz-OZ' => 'Don va don mahsulotlarini sertifikatlaştiriş jarayoni',
                 'ru-RU' => 'Сертификация зерна и зерновых продуктов',
                 'en' => 'Certification of grain and grain products',
             ],
@@ -1959,7 +1959,7 @@ return [
         [
             'title' => [
                 'uz-UZ' => 'Пахта ва пахта маҳсулотларини сертификатлаштириш жараёни',
-                'oz-OZ' => 'Paxta va paxta mahsulotlarini sertifikatlashtirish jarayoni',
+                'oz-OZ' => 'Paxta va paxta mahsulotlarini sertifikatlaştiriş jarayoni',
                 'ru-RU' => 'Сертификация хлопка и хлопковой продукции',
                 'en' => 'Certification of cotton and cotton products',
             ],
@@ -2011,7 +2011,7 @@ return [
         [
             'title' => [
                 'uz-UZ' => 'Уруғларни сертификатлаштириш ва намуна танлаб олиш жараёни',
-                'oz-OZ' => 'Urug‘larni sertifikatlashtirish va namuna tanlab olish jarayoni',
+                'oz-OZ' => 'Uruğlarni sertifikatlaştiriş va namuna tanlab oliş jarayoni',
                 'ru-RU' => 'Сертификация семян и отбор проб',
                 'en' => 'Seed certification and sampling',
             ],
@@ -2052,7 +2052,7 @@ return [
         [
             'title' => [
                 'uz-UZ' => 'Стандарт намуналарни танлаб олиш',
-                'oz-OZ' => 'Standart namunalarni tanlab olish',
+                'oz-OZ' => 'Standart namunalarni tanlab oliş',
                 'ru-RU' => 'Отбор стандартных образцов',
                 'en' => 'Selection of standard samples',
             ],
@@ -2095,7 +2095,7 @@ return [
         [
             'title' => [
                 'uz-UZ' => 'Марказда янги лаборатория очилиши',
-                'oz-OZ' => 'Markazda yangi laboratoriya ochilishi',
+                'oz-OZ' => 'Markazda yangi laboratoriya oçilişi',
                 'ru-RU' => 'Открытие новой лаборатории в Центре',
                 'en' => 'Opening of the Center’s new laboratory',
             ],
@@ -2105,7 +2105,7 @@ return [
         [
             'title' => [
                 'uz-UZ' => 'Қишлоқ хўжалиги экинлари уруғларини сертификатлаштириш жараёни',
-                'oz-OZ' => 'Qishloq xo‘jaligi ekinlari urug‘larini sertifikatlashtirish jarayoni',
+                'oz-OZ' => 'Qişloq xöjaligi ekinlari uruğlarini sertifikatlaştiriş jarayoni',
                 'ru-RU' => 'Процесс сертификации семян сельскохозяйственных культур',
                 'en' => 'How crop seeds are certified',
             ],
@@ -2155,7 +2155,7 @@ return [
         [
             'title' => [
                 'uz-UZ' => 'Қашқадарё вилояти филиали',
-                'oz-OZ' => 'Qashqadaryo viloyati filiali',
+                'oz-OZ' => 'Qaşqadaryo viloyati filiali',
                 'ru-RU' => 'Филиал: Кашкадарьинская область',
                 'en' => 'Kashkadarya Region branch',
             ],
@@ -2165,7 +2165,7 @@ return [
         [
             'title' => [
                 'uz-UZ' => 'Қорақалпоғистон Республикаси филиали',
-                'oz-OZ' => 'Qoraqalpog‘iston Respublikasi filiali',
+                'oz-OZ' => 'Qoraqalpoğiston Respublikasi filiali',
                 'ru-RU' => 'Филиал: Республика Каракалпакстан',
                 'en' => 'Republic of Karakalpakstan branch',
             ],
@@ -2195,7 +2195,7 @@ return [
         [
             'title' => [
                 'uz-UZ' => 'Тошкент вилояти филиали',
-                'oz-OZ' => 'Toshkent viloyati filiali',
+                'oz-OZ' => 'Toşkent viloyati filiali',
                 'ru-RU' => 'Филиал: Ташкентская область',
                 'en' => 'Tashkent Region branch',
             ],
@@ -2215,7 +2215,7 @@ return [
         [
             'title' => [
                 'uz-UZ' => 'Фарғона вилояти филиали',
-                'oz-OZ' => 'Farg‘ona viloyati filiali',
+                'oz-OZ' => 'Farğona viloyati filiali',
                 'ru-RU' => 'Филиал: Ферганская область',
                 'en' => 'Fergana Region branch',
             ],
